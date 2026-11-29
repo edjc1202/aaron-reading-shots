@@ -317,6 +317,11 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .w{border-radius:.2em;transition:background .1s}
 .w.pressing{animation:press .6s linear forwards}
 @keyframes press{from{background:rgba(79,163,224,.1)}to{background:rgba(79,163,224,.55)}}
+.mywords{display:none;flex-wrap:wrap;align-items:center;gap:.45em .6em;margin:0 1.5em 1em;padding:.55em .9em;background:rgba(255,255,255,.9);border-radius:1em;max-height:22vh;overflow-y:auto;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mywords.on{display:flex}
+.mywords .mwh{font-weight:900;color:var(--navy);font-size:.9em;margin-right:.3em}
+.mywords .mwc{background:#eef6ff;border:2px dotted var(--sky);border-radius:1em;padding:.2em .7em;font-size:.88em;line-height:1.35}
+.mywords .mwc b{color:var(--navy)}
 .w.looked{text-decoration:underline dotted var(--sky);text-decoration-thickness:.12em;text-underline-offset:.2em}
 .timeouts{background:rgba(255,255,255,.14);border-radius:2em;padding:.25em .8em;font-size:.8em;font-weight:900;white-space:nowrap}
 .timeouts.empty{opacity:.5}
@@ -553,6 +558,7 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
     <div class="card passage" id="passage"></div>
     <div class="side" id="side"></div>
   </div>
+  <div class="mywords" id="myWords"></div>
 </section>
 
 <!-- PICK -->
@@ -2047,6 +2053,7 @@ $('quitBtn').addEventListener('click', () => {
 let suppressClick = false;
 function hintMax(){ const v = Number(settings.hintMax); return isFinite(v) && v >= 0 ? v : DEF.hintMax; }
 function renderTimeouts(){
+  renderMyWords();
   const t = $('timeouts'); if (!P){ t.textContent=''; return; }
   const left = Math.max(0, hintMax() - P.timeoutsUsed);
   t.textContent = '⏸ Timeouts (words): ' + left;
@@ -2075,6 +2082,25 @@ document.addEventListener('pointerdown', e => {
   const pop = $('hintpop');
   if (pop.style.display === 'block' && !pop.contains(e.target) && !(e.target.closest && e.target.closest('.w'))) hideHint();
 });
+/* words looked up with a timeout in THIS passage: strip under the passage, English only (Ed 11/29) */
+function renderMyWords(){
+  const box = $('myWords'); if (!box) return;
+  box.innerHTML = '';
+  if (!P){ box.classList.remove('on'); return; }
+  const seen = new Set(), items = [];
+  (P.hints || []).forEach(h => {
+    if (h.result !== 'shown' && h.result !== 'aiShown') return;
+    const k = norm(h.word); if (seen.has(k)) return; seen.add(k);
+    let en = h.gloss && h.gloss.en, w = (h.gloss && h.gloss.word) || h.word;
+    if (!en){ const g = findGloss(P.p, h.word); if (g){ en = g.en; w = g.word; } }
+    if (!en){ const d = DICT[k]; if (d){ en = d.en; w = d.word || w; } }
+    if (en) items.push([w, en]);
+  });
+  if (!items.length){ box.classList.remove('on'); return; }
+  box.appendChild(el('span',{class:'mwh'}, '📒 My Words'));
+  items.forEach(([w, en]) => box.appendChild(el('span',{class:'mwc'}, el('b',null, w), ': ' + en)));
+  box.classList.add('on');
+}
 function hideHint(){ $('hintpop').style.display = 'none'; }
 function openHint(wEl){
   if (!P) return;
@@ -2113,7 +2139,7 @@ function openHint(wEl){
         if (!gl){ pop.insertBefore(el('div',{class:'hnote'}, '😅 I could not look it up right now. Try reading the sentence again! (No timeout used)'), foot); if (!prevAi) P.timeoutsUsed--; const fs = foot && foot.querySelector('span'); if (fs) fs.textContent = '⏸ Timeouts (words) left: ' + Math.max(0, hintMax() - P.timeoutsUsed); renderTimeouts(); return; }
         if (gl.pos) pop.querySelector('.hw').appendChild(el('span',{class:'hpos'}, ' ' + gl.pos));
         pop.insertBefore(el('div',{class:'hen'}, '🇺🇸 ' + gl.en), foot);
-        if (!prevAi && P){ P.hints.push({word: gl.word || key, result:'aiShown', gloss: gl, phase: P.phase === 'read' ? 'read' : 'question', at: Math.round(elapsed())}); }
+        if (!prevAi && P){ P.hints.push({word: gl.word || key, result:'aiShown', gloss: gl, phase: P.phase === 'read' ? 'read' : 'question', at: Math.round(elapsed())}); renderMyWords(); }
         document.querySelectorAll('.w').forEach(x => { if (norm(x.dataset.w) === key) x.classList.add('looked'); });
       });
     } else {
