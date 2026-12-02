@@ -322,6 +322,64 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .mywords .mwh{font-weight:900;color:var(--navy);font-size:.9em;margin-right:.3em}
 .mywords .mwc{background:#eef6ff;border:2px dotted var(--sky);border-radius:1em;padding:.2em .7em;font-size:.88em;line-height:1.35}
 .mywords .mwc b{color:var(--navy)}
+
+/* Logic Court */
+.modebtn.logic{background:#856318;box-shadow:0 .4em 0 #5E460F}
+#logic{background:var(--cream)}
+#lcMain{flex:1;min-height:0;overflow-y:auto;padding:1.2em 1.5em}
+.lcwrap{max-width:52em;margin:0 auto;display:flex;flex-direction:column;gap:1em}
+.lccard{padding:1.2em 1.5em}
+.lccard h2{color:var(--navy);margin-bottom:.4em}
+.lccard p{font-size:1.1em;font-weight:700;line-height:1.45;margin-bottom:.8em}
+.lclv{font-size:1.6em;font-weight:900;color:#856318;margin-bottom:.4em}
+.lcladder{display:grid;grid-template-columns:repeat(10,1fr);gap:.3em;margin:.4em 0 .8em}
+.lcstep{background:#F4F4F5;border-radius:.6em;padding:.35em .2em;text-align:center;font-size:.8em;color:#6E6E73}
+.lcstep b{display:block;font-size:1.3em;color:#3A3A3C}
+.lcstep.done{background:#EFE3CC}
+.lcstep.now{background:#856318;color:#fff}.lcstep.now b{color:#fff}
+.lcstep.cup::after{content:'🏆';display:block}
+.lcprog{font-weight:800;margin-bottom:.8em}
+.lccups span{display:inline-block;margin:0 .5em .5em 0;font-weight:900;color:#856318}
+.lcbtns{display:flex;gap:.8em;flex-wrap:wrap}.lcbtns .bigbtn{flex:1;min-width:12em}
+.lccard.talk{border-color:#E0B23A}
+.lctalkq{font-size:1.2em!important;color:var(--navy)}
+.lctalkbtns{display:flex;gap:.6em;margin-top:.6em;flex-wrap:wrap}
+.lctype{display:flex;justify-content:space-between;padding:.3em 0;border-bottom:1px solid #E4E4E7;font-weight:800}
+.lcplay{display:grid;grid-template-columns:55% 1fr;gap:1.2em;min-height:100%}
+.lcclues,.lcq{padding:1.2em 1.5em;overflow-y:auto}
+.lcintro{font-weight:800;color:#6E6E73;margin-bottom:.6em}
+.lclines{padding-left:1.4em;font-size:1.25em;font-weight:800;line-height:1.5}
+.lclines li{margin:.25em 0;padding:.1em .3em;border-radius:.4em}
+.lclines li.hl{background:var(--yellow-l)}
+.lclines.big{list-style:none;padding-left:0;font-size:2.2em;letter-spacing:.05em}
+.lctip{margin-top:.8em;font-size:.85em}
+.lw.looked{text-decoration:underline dotted var(--sky)}
+.lctablewrap{margin-top:.8em}
+.lctable{border-collapse:collapse;margin-top:.3em;font-size:1.05em}
+.lctable th,.lctable td{border:2px solid #E4E4E7;padding:.3em .6em;text-align:center;min-width:2.4em}
+.lctable th{background:#F4F4F5;color:#1C1C1E;text-align:center}
+.home-main{overflow-y:auto}
+.startwrap{padding:0 0 1em;gap:.7em}
+#homeMain:has(.startwrap){padding-top:.6em}
+.startwrap .modebtn{padding:.7em 1.6em}
+.startwrap .modebtn .mem{font-size:2.6em}
+.startwrap .modebtn .mbig{font-size:1.9em}
+.startwrap .unlockline{padding:0!important}
+.startwrap .modebtn.logic .mstat{font-size:1.05em}
+.moderow{width:min(34em,92%);display:flex;gap:1em}
+.moderow .modebtn{width:auto;flex:1;padding:.9em 1.1em;gap:.7em}
+.moderow .modebtn .mem{font-size:2.4em}
+.moderow .modebtn .mbig{font-size:1.5em}
+.moderow .modebtn .msmall{font-size:.85em}
+.lccell{cursor:pointer;height:2em;font-weight:900}
+.lccell.x{color:#C0392B}.lccell.o{color:#2FA36B}
+.lcqh{font-size:1.25em;color:var(--navy);margin-bottom:.7em}
+#lcFb{margin-top:.8em;display:flex;flex-direction:column;gap:.5em}
+.lctrap{font-weight:900;color:#856318}
+.lcres{font-size:1.3em;font-weight:900}.lcres.ok{color:#2FA36B}.lcres.mid{color:#856318}.lcres.no{color:#C0392B}
+.lcexp{background:#F4F4F5;border-radius:.7em;padding:.6em .8em;font-weight:700;line-height:1.4}
+.lcup{font-size:1.4em;font-weight:900;color:#856318;margin:.5em 0}
+.lcsumlist div{padding:.25em 0;font-weight:700;border-bottom:1px solid #F4F4F5}
 .w.looked{text-decoration:underline dotted var(--sky);text-decoration-thickness:.12em;text-underline-offset:.2em}
 .timeouts{background:rgba(255,255,255,.14);border-radius:2em;padding:.25em .8em;font-size:.8em;font-weight:900;white-space:nowrap}
 .timeouts.empty{opacity:.5}
@@ -584,6 +642,11 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 </section>
 
 <!-- RESULT -->
+<section id="logic" class="view">
+  <div class="topbar" id="lcTop"></div>
+  <div class="rainbow"></div>
+  <div id="lcMain"></div>
+</section>
 <section id="library" class="view">
   <div class="home-top">
     <div><h1>📚 <span>Library</span></h1><div class="sub">Passages you have read. Pick one and read it like a book.</div></div>
@@ -890,7 +953,7 @@ function updSync(){
     home.insertBefore(bar, home.firstChild);
   }
   if (ready.a && navigator.onLine && !syncing) lastSync = lastSync && (Date.now() - lastSync < 1000) ? lastSync : Date.now();
-  const n = dbAttempts.filter(a => (a.mode || 'game') === 'game').length, q = obGet().length + Object.keys(pqGet()).length;
+  const n = dbAttempts.filter(a => (a.mode || 'game') === 'game').length, q = obGet().length + Object.keys(pqGet()).length + Object.keys(lcObGet()).length;
   const off = !navigator.onLine || !ready.a;
   const t = lastSync ? new Date(lastSync) : null;
   const hm = t ? String(t.getHours()).padStart(2,'0') + ':' + String(t.getMinutes()).padStart(2,'0') : '--:--';
@@ -912,6 +975,7 @@ async function doSync(){
   try {
     try { await flushOutbox(); } catch(e){}
     try { await flushPrac(); } catch(e){}
+    try { await lcFlush(); } catch(e){}
     const s = await db.collection('attempts').orderBy('startedAt','asc').get();
     dbAttempts = s.docs.map(d => Object.assign({id:d.id}, d.data()));
     if (!ready.a){ ready.a = true; }
@@ -952,6 +1016,7 @@ window.addEventListener('offline', () => { try { updSync(); } catch(e){} });
   db.collection('milestones').onSnapshot(s => {
     milestones = {}; s.docs.forEach(d => milestones[d.id] = d.data()); if (!s.metadata.fromCache){ ready.m = true; setTimeout(checkCeremonies, 800); }
   }, () => {});
+  try { lcListen(); } catch(e){}
   db.collection('sentlab').onSnapshot(s => { sentlab = {}; s.docs.forEach(d => sentlab[d.id] = d.data()); }, () => {});
   db.collection('practiced').onSnapshot(s => {
     practiced = {}; s.docs.forEach(d => practiced[d.id] = d.data());
@@ -1084,9 +1149,11 @@ function renderHome(){
       wrap.appendChild(el('div',{class:'unlockline',style:'grid-column:1/-1;text-align:center;font-size:1.05em;font-weight:700;color:#856318;padding:.4em'},
         '🔒 Season ' + (cur + 1) + ' opens after Season ' + cur + ': Game ' + cs.made + '/' + cs.total + ' · Practice ' + cs.pdone + '/' + cs.ptotal));
     }
-    wrap.appendChild(el('button',{class:'modebtn rr', onclick: () => openRR()},
+    try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
+    const mrow = el('div',{class:'moderow'}); wrap.appendChild(mrow);
+    mrow.appendChild(el('button',{class:'modebtn rr', onclick: () => openRR()},
       el('div',{class:'mem'},'🎬'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Review Room'), el('div',{class:'msmall'},'Watch your past shots again · ' + ng + (ng === 1 ? ' game' : ' games')))));
-    wrap.appendChild(el('button',{class:'modebtn lib', onclick: openLibrary},
+    mrow.appendChild(el('button',{class:'modebtn lib', onclick: openLibrary},
       el('div',{class:'mem'},'📚'), el('div',null, el('div',{class:'mbig'},'Library'), el('div',{class:'msmall'},'Read your passages like a book · ' + libraryList().length + (libraryList().length === 1 ? ' book' : ' books')))));
     m.appendChild(wrap); return;
   }
@@ -2314,7 +2381,7 @@ function exportBackup(kind){
   const all = passages.concat(drafts);
   let data, name, type;
   if (kind === 'json'){
-    data = JSON.stringify({exportedAt: new Date().toISOString(), attempts: allAttempts.filter(a => !a._queued), practiced}, null, 1);
+    data = JSON.stringify({exportedAt: new Date().toISOString(), attempts: allAttempts.filter(a => !a._queued), practiced, milestones, logic: lcAll(), sentlab}, null, 1);
     name = 'reading-shots-backup-' + kstDay(0) + '.json'; type = 'application/json';
   } else {
     const esc = v => '"' + String(v == null ? '' : v).replace(/"/g,'""') + '"';
@@ -2336,7 +2403,7 @@ function parentBackup(b){
   b.appendChild(el('div',{class:'muted',style:'margin-bottom:.6em'}, 'Game ' + attempts.length + '회 · Practice 지문 ' + Object.keys(practiced).length + '개 기록. 시즌 종료 시마다 내려받아 보관하는 것을 권장함'));
   b.appendChild(el('button',{class:'pbtn',style:'margin:.3em .5em .3em 0', onclick:()=> exportBackup('csv')}, '⬇ 엑셀용 CSV (문항별 1행)'));
   b.appendChild(el('button',{class:'pbtn',style:'margin:.3em .5em .3em 0', onclick:()=> exportBackup('json')}, '⬇ 전체 백업 JSON'));
-  b.appendChild(el('button',{class:'pbtn',style:'margin:.3em 0;background:#6E6E73', onclick: async ()=>{ const d = JSON.stringify({exportedAt: new Date().toISOString(), attempts: allAttempts.filter(a => !a._queued), practiced, milestones}); try { await navigator.clipboard.writeText(d); toast('전체 백업 JSON 복사됨'); } catch(e){ toast('복사 실패'); } }}, '📋 백업 JSON 복사 (다운로드가 안 될 때)'));
+  b.appendChild(el('button',{class:'pbtn',style:'margin:.3em 0;background:#6E6E73', onclick: async ()=>{ const d = JSON.stringify({exportedAt: new Date().toISOString(), attempts: allAttempts.filter(a => !a._queued), practiced, milestones, logic: lcAll(), sentlab}); try { await navigator.clipboard.writeText(d); toast('전체 백업 JSON 복사됨'); } catch(e){ toast('복사 실패'); } }}, '📋 백업 JSON 복사 (다운로드가 안 될 때)'));
   const ta = el('textarea',{style:'width:100%;height:7em;margin-top:.8em;font-size:.85em',placeholder:'다른 버전에서 복사한 백업 JSON을 여기에 붙여넣기'});
   b.appendChild(el('h3',{style:'margin-top:1.2em'},'📥 기록 가져오기'));
   b.appendChild(el('div',{class:'muted'},'다른 버전(Claude 게임 ↔ 새 웹 버전)의 "📋 백업 JSON 복사" 내용을 붙여넣으면, 없는 기록만 추가함. 이미 있는 기록은 건드리지 않음.'));
@@ -2346,7 +2413,8 @@ function parentBackup(b){
     for (const a of (j.attempts || [])){ const id = a.cid || a.id; if (!id || have.has(id)) continue; const v = {}; Object.keys(a).forEach(k => { if (k[0] !== '_' && k !== 'id') v[k] = a[k]; }); v.cid = id; v.importedAt = new Date().toISOString(); try { await db.doc('attempts/' + id).set(v); na++; } catch(e){ const o = obGet(); if (!o.some(x => x.cid === id)){ o.push(v); obSet(o); } na++; } await sleep(150); }
     for (const [pid, d] of Object.entries(j.practiced || {})){ if (!d || !(d.count > 0) || pracN(pid) >= d.count) continue; await savePracticed(pid, d); np++; await sleep(150); }
     for (const [mid, d] of Object.entries(j.milestones || {})){ if (milestones[mid]) continue; try { await db.doc('milestones/' + mid).set(d); nm++; } catch(e){} await sleep(100); }
-    toast('가져오기 완료: Game ' + na + '판 · Practice ' + np + '개 · 기념 ' + nm + '개', 5000); refresh(); }}, '📥 붙여넣은 기록 가져오기'));
+    let nl = 0; for (const r of (j.logic || [])){ if (!r || !r.id || lcRecs[r.id]) continue; await lcSave(r); nl++; await sleep(120); }
+    toast('가져오기 완료: Game ' + na + '판 · Practice ' + np + '개 · 기념 ' + nm + '개 · Logic ' + nl + '건', 5000); refresh(); }}, '📥 붙여넣은 기록 가져오기'));
 }
 function parentDiag(b){
   b.appendChild(el('h2',null,'연결 진단'));
@@ -2374,7 +2442,7 @@ function parentDiag(b){
   b.appendChild(el('div',{class:'muted'}, 'UA: ' + navigator.userAgent));
 }
 function renderParent(){
-  const tabs = [['weekly','주간 리포트'],['summary','요약'],['analysis','오답 분석'],['words','단어장'],['bank','지문 은행'],['log','풀이 기록'],['settings','설정'],['backup','기록 백업'],['diag','연결 진단']];
+  const tabs = [['weekly','주간 리포트'],['summary','요약'],['analysis','오답 분석'],['words','단어장'],['bank','지문 은행'],['log','풀이 기록'],['settings','설정'],['logic','Logic Court'],['backup','기록 백업'],['diag','연결 진단']];
   const t = $('ptabs'); t.innerHTML = '';
   tabs.forEach(([k,l]) => t.appendChild(el('button',{class:'ptab' + (parentTab===k?' on':''), onclick:()=>{parentTab=k; renderParent();}}, l)));
   const b = $('pbody'); b.innerHTML = '';
@@ -2384,6 +2452,7 @@ function renderParent(){
   if (parentTab === 'bank') parentBank(b);
   if (parentTab === 'diag') parentDiag(b);
   if (parentTab === 'weekly') parentWeekly(b);
+  if (parentTab === 'logic') parentLogic(b);
   if (parentTab === 'backup') parentBackup(b);
   if (parentTab === 'log') parentLog(b);
   if (parentTab === 'settings') parentSettings(b);
@@ -2643,6 +2712,563 @@ function parentSettings(b){
     }}, '저장'), el('span')
   ));
 }
+
+/* Logic Court hand-made cases. answer = index. trap = {choiceIndex: trapName}. reason.answer = index. */
+const CT3 = ['Yes','No','Can\'t tell'];
+const LC_HAND = [
+/* ===== Lv 1 ===== */
+{id:'odd-1-1', lv:1, type:'odd', intro:'Look at the group.', lines:['🍎  🍌  🍇  🚗'], big:true, q:'Which one does not belong?', choices:['🍎','🍌','🍇','🚗'], answer:3, trap:{0:'looks',1:'looks',2:'looks'}, hint:{text:'Three of them are the same kind of thing. Which kind?'}, explain:'Apple, banana and grapes are fruits. A car is not a fruit.'},
+{id:'odd-1-2', lv:1, type:'odd', intro:'Look at the group.', lines:['🏀  ⚽  🎾  🍕'], big:true, q:'Which one does not belong?', choices:['🏀','⚽','🎾','🍕'], answer:3, hint:{text:'Which three can you play a sport with?'}, explain:'Three are balls for sports. Pizza is food.'},
+{id:'odd-1-3', lv:1, type:'odd', intro:'Look at the group.', lines:['dog,  cat,  bird,  chair'], q:'Which one does not belong?', choices:['dog','cat','bird','chair'], answer:3, hint:{text:'Which three are alive?'}, explain:'A dog, a cat and a bird are animals. A chair is not alive.'},
+{id:'ana-1-1', lv:1, type:'analogy', intro:'Find the pair that matches.', lines:['🐟 goes with 🌊 (a fish lives in water).','🐦 goes with ?'], q:'What does the bird go with?', choices:['🌳 a tree','🍔 a burger','🚗 a car'], answer:0, trap:{1:'looks',2:'looks'}, hint:{text:'Where does a bird live?'}, explain:'A fish lives in water. A bird lives in a tree.'},
+{id:'ana-1-2', lv:1, type:'analogy', intro:'Find the pair that matches.', lines:['A shoe goes on a foot.','A glove goes on a …'], q:'A glove goes on a …', choices:['hand','head','knee'], answer:0, hint:{text:'Where do you wear a glove?'}, explain:'A shoe is for a foot. A glove is for a hand.'},
+{id:'claim-1-1', lv:1, type:'claim', intro:'Read the claim.', lines:['Claim: "Leo is ready for the game."'], q:'Which sentence is a good reason?', choices:['Leo has his shoes and ball.','Leo likes the color blue.','Leo has a cat.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, hint:{text:'What do you need to be ready for a game?'}, explain:'Shoes and a ball help you get ready. The color blue and a cat do not.'},
+{id:'claim-1-2', lv:1, type:'claim', intro:'Read the claim.', lines:['Claim: "It is cold outside."'], q:'Which sentence is a good reason?', choices:['There is snow on the ground.','The TV is on.','Mom made pasta.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, hint:{text:'Which one tells us about the weather?'}, explain:'Snow tells us it is cold. The TV and pasta do not.'},
+/* ===== Lv 2 ===== */
+{id:'ct-2-1', lv:2, type:'canttell', intro:'In this story, the rule is always true.', lines:['Every player on the Tigers wears a red shirt.','Min is on the Tigers.'], q:'Does Min wear a red shirt?', choices:['Yes','No'], answer:0, trap:{1:'not'}, hint:{lines:[0,1], text:'Min is on the Tigers. What do ALL Tigers wear?'}, explain:'All Tigers wear red, and Min is a Tiger, so Min wears red.'},
+{id:'ct-2-2', lv:2, type:'canttell', intro:'In this story, the rule is always true.', lines:['If it rains, the game is inside.','Today it rains.'], q:'Is the game inside today?', choices:['Yes','No'], answer:0, hint:{lines:[0], text:'The rule says what happens when it rains.'}, explain:'It rains, so the rule says the game is inside.'},
+{id:'odd-2-1', lv:2, type:'odd', intro:'Look at the group.', lines:['Mercury,  Venus,  the Moon,  Mars'], q:'Which one does not belong?', choices:['Mercury','Venus','the Moon','Mars'], answer:2, hint:{text:'Three of them go around the Sun.'}, explain:'Mercury, Venus and Mars are planets. The Moon goes around the Earth.'},
+{id:'odd-2-2', lv:2, type:'odd', intro:'Look at the group.', lines:['Seoul,  Busan,  Jeju,  Tokyo'], q:'Which one does not belong?', choices:['Seoul','Busan','Jeju','Tokyo'], answer:3, hint:{text:'Think about countries.'}, explain:'Seoul, Busan and Jeju are in Korea. Tokyo is in Japan.'},
+{id:'ana-2-1', lv:2, type:'analogy', intro:'Find the pair that matches.', lines:['Hot is to cold','as up is to …'], q:'Up is to …', choices:['down','high','sky'], answer:0, trap:{1:'looks',2:'looks'}, hint:{text:'Hot and cold are opposites.'}, explain:'Hot and cold are opposites. The opposite of up is down.'},
+{id:'ana-2-2', lv:2, type:'analogy', intro:'Find the pair that matches.', lines:['A baby dog is a puppy.','A baby cat is a …'], q:'A baby cat is a …', choices:['kitten','calf','puppy'], answer:0, trap:{2:'looks'}, hint:{text:'What do we call a young cat?'}, explain:'A young dog is a puppy. A young cat is a kitten.'},
+{id:'claim-2-1', lv:2, type:'claim', intro:'Read the claim.', lines:['Claim: "Sam is a very fast runner."'], q:'Which sentence is the best reason?', choices:['Sam won the race at school.','Sam has new socks.','Sam likes apples.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, hint:{text:'Which one shows how fast Sam is?'}, explain:'Winning the race shows Sam is fast. Socks and apples do not show speed.'},
+/* ===== Lv 3 ===== */
+{id:'ct-3-1', lv:3, type:'canttell', intro:'In this story, the rule is always true.', lines:['Every player on the Sono team is tall.','Jay is tall.'], q:'Is Jay on the Sono team?', choices:CT3, answer:2, trap:{0:'backwards',1:'guess'}, reason:{q:'Why?', choices:['Tall people can be on other teams too.','Jay is tall, so he must be on Sono.','Short people can play on Sono.'], answer:0, trap:{1:'backwards'}}, hint:{lines:[0], text:'The rule says Sono players are tall. Does it say every tall person plays for Sono?'}, explain:'All Sono players are tall, but not all tall people are Sono players. Jay could be on another team.'},
+{id:'ct-3-2', lv:3, type:'canttell', intro:'In this story, the rule is always true.', lines:['All birds in the zoo can sing.','Coco is a bird in the zoo.'], q:'Can Coco sing?', choices:CT3, answer:0, trap:{2:'guess'}, reason:{q:'Why?', choices:['Coco is a zoo bird, and all zoo birds sing.','Coco looks happy.','Some birds are blue.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{lines:[0,1], text:'Put the two clues together.'}, explain:'All zoo birds sing. Coco is a zoo bird. So Coco can sing.'},
+{id:'ct-3-3', lv:3, type:'canttell', intro:'In this story, the rule is always true.', lines:['If you finish your homework, you can play outside.','Leo is playing outside.'], q:'Did Leo finish his homework?', choices:CT3, answer:2, trap:{0:'backwards',1:'guess'}, reason:{q:'Why?', choices:['Maybe he can play outside for another reason.','Playing outside means homework is done.','Leo never does homework.'], answer:0, trap:{1:'backwards'}}, hint:{lines:[0], text:'The rule goes one way: homework → play. Does it go the other way?'}, explain:'The rule only says homework lets you play. It does not say playing means homework is done. We can\'t tell.'},
+{id:'odd-3-1', lv:3, type:'odd', intro:'Look at the group.', lines:['iron,  gold,  oxygen,  copper'], q:'Which one does not belong?', choices:['iron','gold','oxygen','copper'], answer:2, reason:{q:'Why?', choices:['It is a gas, not a metal.','It is the most expensive.','It has the longest name.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Three are metals.'}, explain:'Iron, gold and copper are metals. Oxygen is a gas. (They are all on the periodic table!)'},
+{id:'odd-3-2', lv:3, type:'odd', intro:'Look at the group.', lines:['soccer,  basketball,  swimming,  volleyball'], q:'Which one does not belong?', choices:['soccer','basketball','swimming','volleyball'], answer:2, reason:{q:'Why?', choices:['You do not play it with a ball.','It is played outside.','It has two teams.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'What do three of them use?'}, explain:'Soccer, basketball and volleyball use a ball. Swimming does not.'},
+{id:'ana-3-1', lv:3, type:'analogy', intro:'Find the pair that matches.', lines:['Coach is to team','as teacher is to …'], q:'Teacher is to …', choices:['class','school bus','pencil'], answer:0, trap:{1:'looks',2:'looks'}, reason:{q:'What is the link?', choices:['The first one leads the group.','Both are big.','Both start with C.'], answer:0}, hint:{text:'What does a coach do for a team?'}, explain:'A coach leads a team. A teacher leads a class.'},
+{id:'claim-3-1', lv:3, type:'claim', intro:'Read the claim.', lines:['Claim: "Sleep helps you play better."'], q:'Which sentence is the best reason?', choices:['When you sleep, your body grows and gets stronger.','Some people sleep with a teddy bear.','Night comes after the evening.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, reason:{q:'Why are the other two not good reasons?', choices:['They are about sleep, but not about playing better.','They are not true.','They are too short.'], answer:0}, hint:{text:'A good reason must connect to playing better.'}, explain:'Growing stronger in sleep helps you play. The other two are true but do not explain the claim.'},
+{id:'claim-3-2', lv:3, type:'claim', intro:'Read the claim.', lines:['Claim: "Our team needs more practice."'], q:'Which sentence is the best reason?', choices:['We missed most of our free throws.','Our shirts are green.','The gym has big windows.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, reason:{q:'Why is it a good reason?', choices:['It shows a skill we are not good at yet.','It is about our team.','It is about basketball.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{text:'Which one shows something the team is not good at?'}, explain:'Missing free throws shows a skill to practice. Shirts and windows do not.'},
+/* ===== Lv 4 ===== */
+{id:'ct-4-1', lv:4, type:'canttell', intro:'In this story, the rule is always true.', lines:['No fish can walk.','Nemo is a fish.'], q:'Can Nemo walk?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Why?', choices:['No fish can walk, and Nemo is a fish.','Nemo is small.','Some animals can walk.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{lines:[0], text:'Look at the word NO.'}, explain:'No fish can walk. Nemo is a fish. So Nemo cannot walk.'},
+{id:'ct-4-2', lv:4, type:'canttell', intro:'In this story, the rule is always true.', lines:['Every robot in the lab has a chip.','Bolt has a chip.'], q:'Is Bolt a robot in the lab?', choices:CT3, answer:2, trap:{0:'backwards',1:'guess'}, reason:{q:'Why?', choices:['Other things can have chips too, like phones.','Bolt has a chip, so Bolt is a lab robot.','Chips are very small.'], answer:0, trap:{1:'backwards'}}, hint:{lines:[0], text:'Does the rule say ONLY lab robots have chips?'}, explain:'Lab robots have chips, but phones and computers have chips too. We can\'t tell what Bolt is.'},
+{id:'ct-4-3', lv:4, type:'canttell', intro:'In this story, the rule is always true.', lines:['If a team wins the final, it gets a trophy.','The Owls did not get a trophy.'], q:'Did the Owls win the final?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Why?', choices:['A winner always gets a trophy, and the Owls did not get one.','The Owls are a bad team.','Trophies are shiny.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{lines:[0,1], text:'If they had won, what would they have?'}, explain:'Winning means a trophy. No trophy means they did not win.'},
+{id:'odd-4-1', lv:4, type:'odd', intro:'Look at the group.', lines:['Samsung,  SK hynix,  TSMC,  Nike'], q:'Which one does not belong?', choices:['Samsung','SK hynix','TSMC','Nike'], answer:3, reason:{q:'Why?', choices:['It makes shoes, not computer chips.','It is from America.','It has a short name.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'What do three of these companies make?'}, explain:'Samsung, SK hynix and TSMC make computer chips. Nike makes shoes and clothes.'},
+{id:'odd-4-2', lv:4, type:'odd', intro:'Look at the group.', lines:['protein,  vitamin,  carbohydrate,  plate'], q:'Which one does not belong?', choices:['protein','vitamin','carbohydrate','plate'], answer:3, reason:{q:'Why?', choices:['It is not a nutrient in food.','It is round.','It is in the kitchen.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Three are things your body gets from food.'}, explain:'Protein, vitamins and carbohydrates are nutrients. A plate holds food but is not a nutrient.'},
+{id:'ana-4-1', lv:4, type:'analogy', intro:'Find the pair that matches.', lines:['Paris is to France','as Seoul is to …'], q:'Seoul is to …', choices:['Korea','Busan','Asia'], answer:0, trap:{1:'looks',2:'step'}, reason:{q:'What is the link?', choices:['A capital city and its country.','Two big cities.','Two places I visited.'], answer:0}, hint:{text:'Paris is the capital of France.'}, explain:'Paris is the capital of France. Seoul is the capital of Korea.'},
+{id:'ana-4-2', lv:4, type:'analogy', intro:'Find the pair that matches.', lines:['Page is to book','as player is to …'], q:'Player is to …', choices:['team','ball','coach'], answer:0, trap:{1:'looks',2:'looks'}, reason:{q:'What is the link?', choices:['A part and the whole thing it makes up.','Things you can hold.','Things that move.'], answer:0}, hint:{text:'A book is made of many pages.'}, explain:'Many pages make a book. Many players make a team.'},
+{id:'claim-4-1', lv:4, type:'claim', intro:'Read the claim.', lines:['Claim: "Temujin was a clever leader."'], q:'Which sentence is the best reason?', choices:['He made friends with leaders and joined many tribes together.','He was born more than 850 years ago.','Mongolia has wide grasslands.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, reason:{q:'Why is it a good reason?', choices:['It shows something smart he did.','It is about Mongolia.','It is a long sentence.'], answer:0, trap:{1:'offtopic'}}, hint:{text:'Which sentence shows something clever he DID?'}, explain:'Uniting tribes is a clever thing he did. His birth year and the grasslands do not show he was clever.'},
+/* ===== Lv 5 ===== */
+{id:'ct-5-1', lv:5, type:'canttell', intro:'In this story, the rules are always true.', lines:['All glorps are green.','No green thing can fly.','Zib is a glorp.'], q:'Can Zib fly?', choices:CT3, answer:1, trap:{0:'not',2:'step'}, reason:{q:'Why?', choices:['Zib is a glorp, so Zib is green, and green things cannot fly.','Glorps are funny.','Zib has no wings in the picture.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{lines:[0,1,2], text:'Make a chain: Zib → glorp → green → ?'}, explain:'Zib is a glorp. Glorps are green. Green things cannot fly. So Zib cannot fly.'},
+{id:'ct-5-2', lv:5, type:'canttell', intro:'In this story, the rules are always true.', lines:['Some players on the team are from Busan.','Mia is on the team.'], q:'Is Mia from Busan?', choices:CT3, answer:2, trap:{0:'guess',1:'guess'}, reason:{q:'Why?', choices:['SOME means not all, so Mia may or may not be from Busan.','Everyone on the team is from Busan.','Mia likes the beach.'], answer:0, trap:{1:'toofast',2:'offtopic'}}, hint:{lines:[0], text:'Look at the word SOME.'}, explain:'Only some players are from Busan. Mia might be one of them, or not. We can\'t tell.'},
+{id:'ct-5-3', lv:5, type:'canttell', intro:'In this story, the rule is always true.', lines:['If the light is green, the robot moves.','The robot is not moving.'], q:'Is the light green?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Why?', choices:['A green light always makes it move, but it is not moving.','Robots are slow.','The light might be blue.'], answer:0, trap:{1:'offtopic',2:'step'}}, hint:{lines:[0,1], text:'If the light were green, what would the robot do?'}, explain:'Green light → moving. Not moving → the light cannot be green.'},
+{id:'odd-5-1', lv:5, type:'odd', intro:'Look at the group.', lines:['World Cup,  Olympics,  Asian Games,  Super Bowl'], q:'Which one does not belong?', choices:['World Cup','Olympics','Asian Games','Super Bowl'], answer:3, reason:{q:'Why?', choices:['It is one game in one country, not teams from many countries.','It is about football.','It is in winter.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Which three bring together many countries?'}, explain:'The World Cup, Olympics and Asian Games bring many countries together. The Super Bowl is one American football game.'},
+{id:'odd-5-2', lv:5, type:'odd', intro:'Look at the group.', lines:['2,  4,  7,  10'], q:'Which number does not belong?', choices:['2','4','7','10'], answer:2, reason:{q:'Why?', choices:['It is odd. The others are even.','It is the biggest.','It has a line in it.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Think about even and odd numbers.'}, explain:'2, 4 and 10 are even. 7 is odd.'},
+{id:'ana-5-1', lv:5, type:'analogy', intro:'Find the pair that matches.', lines:['Hammer is to nail','as key is to …'], q:'Key is to …', choices:['lock','door','pocket'], answer:0, trap:{1:'step',2:'looks'}, reason:{q:'What is the link?', choices:['A tool and the thing it works on.','Things made of metal.','Things in a house.'], answer:0}, hint:{text:'A hammer hits a nail. What does a key go into?'}, explain:'A hammer works on a nail. A key works on a lock. (A door has a lock, but the key goes into the lock.)'},
+{id:'claim-5-1', lv:5, type:'claim', intro:'Read the claim.', lines:['Claim: "A ger is a good home for people who move a lot."'], q:'Which sentence is the best reason?', choices:['A ger can be taken apart and carried in a few hours.','A ger is round.','Mongolia is very cold in winter.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, reason:{q:'What does a good reason do?', choices:['It connects to the claim (moving a lot).','It is about the same topic.','It is a true fact.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{text:'The claim is about MOVING a lot.'}, explain:'Being easy to carry helps people who move. Round shape and cold winters do not explain that.'},
+{id:'claim-5-2', lv:5, type:'claim', intro:'Read the claim.', lines:['Claim: "Routines help athletes get better."'], q:'Which sentence does NOT support the claim?', choices:['Players who practice every day improve step by step.','A routine makes good habits easy to keep.','Some athletes have funny names.'], answer:2, trap:{0:'toofast',1:'toofast'}, reason:{q:'Why?', choices:['It is true, but it says nothing about getting better.','It is not true.','It is about athletes.'], answer:0}, hint:{text:'Careful: this time find the one that does NOT help.'}, explain:'Funny names have nothing to do with getting better. The other two support the claim.'},
+/* ===== Lv 6 ===== */
+{id:'ct-6-1', lv:6, type:'canttell', intro:'In this story, the rules are always true.', lines:['Every player who trains daily gets a gold star.','Jun has a gold star.','Ella does not have a gold star.'], q:'Did Ella train daily?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Why?', choices:['Daily training always gives a star, and Ella has none.','Ella is new.','Jun has a star.'], answer:0, trap:{1:'offtopic',2:'toofast'}}, hint:{lines:[0,2], text:'Which clue is about Ella?'}, explain:'Training daily → star. Ella has no star, so she did not train daily. (Jun\'s clue is a distraction.)'},
+{id:'ct-6-2', lv:6, type:'canttell', intro:'In this story, the rules are always true.', lines:['Every player who trains daily gets a gold star.','Jun has a gold star.'], q:'Did Jun train daily?', choices:CT3, answer:2, trap:{0:'backwards',1:'guess'}, reason:{q:'Why?', choices:['A star might come from something else.','A star means daily training.','Jun is fast.'], answer:0, trap:{1:'backwards',2:'offtopic'}}, hint:{lines:[0], text:'Does the rule say daily training is the ONLY way to get a star?'}, explain:'Daily training gives a star, but maybe stars come from other things too. We can\'t tell.'},
+{id:'odd-6-1', lv:6, type:'odd', intro:'Look at the group.', lines:['Earth,  Mars,  Jupiter,  Venus'], q:'Which one does not belong?', choices:['Earth','Mars','Jupiter','Venus'], answer:2, reason:{q:'Why?', choices:['It is a gas giant. The others are rocky planets.','It is far away.','It has a moon.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Think: rocky planets and gas planets.'}, explain:'Earth, Mars and Venus are rocky. Jupiter is a giant planet made mostly of gas.'},
+{id:'odd-6-2', lv:6, type:'odd', intro:'Look at the group.', lines:['Gyeongju,  Silla,  Baekje,  Goguryeo'], q:'Which one does not belong?', choices:['Gyeongju','Silla','Baekje','Goguryeo'], answer:0, reason:{q:'Why?', choices:['It is a city. The others are old kingdoms.','It is in the south.','It is the oldest.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Three are the Three Kingdoms of Korea.'}, explain:'Silla, Baekje and Goguryeo were kingdoms. Gyeongju is a city (it was Silla\'s capital).'},
+{id:'ana-6-1', lv:6, type:'analogy', intro:'Find the pair that matches.', lines:['Seed is to tree','as egg is to …'], q:'Egg is to …', choices:['chicken','nest','breakfast'], answer:0, trap:{1:'looks',2:'looks'}, reason:{q:'What is the link?', choices:['The first one grows into the second.','You find both outside.','Both are small.'], answer:0}, hint:{text:'What does a seed become?'}, explain:'A seed grows into a tree. An egg grows into a chicken.'},
+{id:'claim-6-1', lv:6, type:'claim', intro:'Two friends argue.', lines:['Min: "Our team will win, because our jerseys are new."','Leo: "Our team will win, because we practiced every day."'], q:'Whose reason is better?', choices:['Leo\'s','Min\'s','Both are the same'], answer:0, trap:{1:'offtopic',2:'toofast'}, reason:{q:'Why?', choices:['Practice changes how well you play. Jerseys do not.','Leo is older.','New things are always better.'], answer:0, trap:{1:'offtopic',2:'offtopic'}}, hint:{text:'Which reason changes how well the team plays?'}, explain:'Practice makes players better. New jerseys look nice but do not help you score.'},
+/* ===== Lv 7 ===== */
+{id:'ct-7-1', lv:7, type:'canttell', intro:'In this story, the rules are always true.', lines:['All blims are snorks.','Some snorks are pink.','Tok is a blim.'], q:'Is Tok pink?', choices:CT3, answer:2, trap:{0:'step',1:'guess'}, reason:{q:'Why?', choices:['Tok is a snork, but only SOME snorks are pink.','All snorks are pink.','Blims are never pink.'], answer:0, trap:{1:'toofast',2:'not'}}, hint:{lines:[0,1], text:'Tok is a snork. Are ALL snorks pink?'}, explain:'Tok is a blim, so Tok is a snork. But only some snorks are pink. We can\'t tell.'},
+{id:'ct-7-2', lv:7, type:'canttell', intro:'In this story, the rules are always true.', lines:['If it is a school day, Aaron wakes up at 7.','If Aaron wakes up at 7, he eats breakfast with Dad.','Today is a school day.'], q:'Does Aaron eat breakfast with Dad today?', choices:CT3, answer:0, trap:{1:'not',2:'step'}, reason:{q:'Which chain is right?', choices:['School day → wake up at 7 → breakfast with Dad','Breakfast with Dad → school day','Wake up at 7 → school day'], answer:0, trap:{1:'backwards',2:'backwards'}}, hint:{lines:[0,1,2], text:'Follow the arrows one step at a time.'}, explain:'School day → up at 7 → breakfast with Dad. Two steps, so yes.'},
+{id:'odd-7-1', lv:7, type:'odd', intro:'Look at the group.', lines:['8,  27,  64,  100'], q:'Which number does not belong?', choices:['8','27','64','100'], answer:3, reason:{q:'Why?', choices:['8 = 2×2×2, 27 = 3×3×3, 64 = 4×4×4, but 100 is not like that.','100 is even.','100 is the biggest.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Try 2×2×2 and 3×3×3.'}, explain:'8, 27 and 64 are cube numbers (2×2×2, 3×3×3, 4×4×4). 100 is 10×10, not a cube. Careful: 8, 64 and 100 are all even, so "even" is not the rule.'},
+{id:'ana-7-1', lv:7, type:'analogy', intro:'Find the pair that matches.', lines:['Mendeleev is to the periodic table','as Sejong is to …'], q:'Sejong is to …', choices:['Hangul','Seoul','a king'], answer:0, trap:{1:'looks',2:'step'}, reason:{q:'What is the link?', choices:['A person and the thing he made.','A person and his job.','A person and his city.'], answer:0, trap:{1:'step'}}, hint:{text:'What did Mendeleev make?'}, explain:'Mendeleev made the periodic table. King Sejong made Hangul. ("A king" is his job, not what he made.)'},
+{id:'claim-7-1', lv:7, type:'claim', intro:'Read the argument.', lines:['"Leo ate pizza before the game and scored 20 points.','So eating pizza makes you score more."'], q:'What is wrong with this argument?', choices:['One time is not enough to prove it.','Pizza is not healthy.','20 points is not a lot.'], answer:0, trap:{1:'offtopic',2:'offtopic'}, reason:{q:'What would be a better test?', choices:['Check many games, with and without pizza.','Ask Leo if he likes pizza.','Eat more pizza.'], answer:0, trap:{1:'offtopic',2:'toofast'}}, hint:{text:'Did it happen one time or many times?'}, explain:'One game can be luck. To test it, you need many games and compare.'},
+/* ===== Lv 8 ===== */
+{id:'ct-8-1', lv:8, type:'canttell', intro:'In this story, the rules are always true.', lines:['No player on the Owls is taller than Max.','Ria is taller than Max.'], q:'Is Ria on the Owls?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Why?', choices:['Every Owl is not taller than Max, but Ria is.','Ria is tall, so she must be an Owl.','Max is on the Owls.'], answer:0, trap:{1:'backwards',2:'offtopic'}}, hint:{lines:[0,1], text:'Could an Owl be taller than Max?'}, explain:'No Owl is taller than Max. Ria is taller than Max. So Ria cannot be an Owl.'},
+{id:'ct-8-2', lv:8, type:'canttell', intro:'In this story, the rules are always true.', lines:['Every chip from Factory A passes the test.','This chip did not pass the test.','Some chips from Factory B pass the test.'], q:'Is this chip from Factory B?', choices:CT3, answer:2, trap:{0:'step',1:'guess'}, reason:{q:'Why?', choices:['It is not from A, but it could be from B or another factory.','It failed, so it is from B.','Factory B is bad.'], answer:0, trap:{1:'toofast',2:'offtopic'}}, hint:{lines:[0,1], text:'We know it is NOT from A. Is B the only other factory?'}, explain:'Failing means it is not from Factory A. But the story never says there are only two factories. We can\'t tell.'},
+{id:'claim-8-1', lv:8, type:'claim', intro:'Read the argument.', lines:['"Everyone in my class likes the Warriors.','So everyone in Korea likes the Warriors."'], q:'What is wrong with this argument?', choices:['One class is too small to tell about a whole country.','The Warriors are not a Korean team.','Some people do not watch basketball.'], answer:0, trap:{1:'offtopic',2:'toofast'}, reason:{q:'What is this mistake called in Logic Court?', choices:['Jumping from a small group to everyone.','Using a NOT the wrong way.','Using the rule backwards.'], answer:0, trap:{1:'not',2:'backwards'}}, hint:{text:'How many people are in one class? How many in Korea?'}, explain:'A small group does not show what a whole country thinks.'},
+{id:'ana-8-1', lv:8, type:'analogy', intro:'Find the pair that matches.', lines:['Brain is to computer chip','as heart is to …'], q:'Heart is to …', choices:['pump','blood','love'], answer:0, trap:{1:'step',2:'looks'}, reason:{q:'What is the link?', choices:['A body part and a machine that does a similar job.','Things inside your body.','Things that are red.'], answer:0}, hint:{text:'A chip thinks like a brain. What machine works like a heart?'}, explain:'A chip does thinking work like a brain. A pump pushes liquid like a heart pushes blood.'},
+/* ===== Lv 9 ===== */
+{id:'ct-9-1', lv:9, type:'canttell', intro:'In this story, the rules are always true.', lines:['If a team has a coach, it practices.','If a team practices, it improves.','The Bears did not improve.'], q:'Do the Bears have a coach?', choices:CT3, answer:1, trap:{0:'not',2:'guess'}, reason:{q:'Which chain proves it?', choices:['No improving → no practice → no coach','No coach → no practice → no improving','Coach → improving'], answer:0, trap:{1:'backwards',2:'step'}}, hint:{lines:[0,1,2], text:'Go backwards along the chain from "did not improve".'}, explain:'Coach → practice → improve. The Bears did not improve, so they did not practice, so they have no coach.'},
+{id:'ct-9-2', lv:9, type:'canttell', intro:'In this story, the rules are always true.', lines:['If a team has a coach, it practices.','If a team practices, it improves.','The Lions improved.'], q:'Do the Lions have a coach?', choices:CT3, answer:2, trap:{0:'backwards',1:'guess'}, reason:{q:'Why?', choices:['A team can improve in other ways, without a coach.','Improving means they practiced with a coach.','The Lions are strong.'], answer:0, trap:{1:'backwards',2:'offtopic'}}, hint:{lines:[0,1], text:'The arrows go coach → practice → improve. Can you walk them backwards?'}, explain:'The rules go one way. Improving does not prove they had a coach. We can\'t tell.'},
+{id:'claim-9-1', lv:9, type:'claim', intro:'Read the argument.', lines:['"Ice cream sales go up in summer.','Swimming pool visits go up in summer too.','So ice cream makes people swim."'], q:'What is the best answer?', choices:['Hot weather causes both. Ice cream does not cause swimming.','It is right. Ice cream makes you want to swim.','Ice cream is cold, so it is wrong.'], answer:0, trap:{1:'toofast',2:'offtopic'}, reason:{q:'What is the hidden cause?', choices:['Hot weather','Ice cream shops','Swimming teachers'], answer:0}, hint:{text:'What makes people eat ice cream AND go swimming?'}, explain:'Two things can happen together because a third thing (hot weather) causes both.'},
+{id:'odd-9-1', lv:9, type:'odd', intro:'Look at the group.', lines:['2,  3,  5,  9,  11'], q:'Which number does not belong?', choices:['2','3','5','9','11'], answer:3, reason:{q:'Why?', choices:['9 = 3×3. The others can only be made by 1 × itself.','9 is odd.','9 is close to 10.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'Can you make the number by multiplying two smaller numbers (not 1)?'}, explain:'2, 3, 5 and 11 are prime numbers. 9 = 3 × 3, so it is not prime. ("Odd" is a trap: 3, 5 and 11 are odd too.)'},
+/* ===== Lv 10 ===== */
+{id:'ct-10-1', lv:10, type:'canttell', intro:'In this story, the rules are always true.', lines:['Every zorb is either red or blue.','No red zorb can swim.','Pix is a zorb that can swim.'], q:'Is Pix blue?', choices:CT3, answer:0, trap:{1:'not',2:'guess'}, reason:{q:'Why?', choices:['Pix can swim, so Pix is not red. The only other color is blue.','Blue things like water.','Some zorbs are blue.'], answer:0, trap:{1:'offtopic',2:'toofast'}}, hint:{lines:[0,1,2], text:'First decide: can Pix be red?'}, explain:'Red zorbs cannot swim, so Pix is not red. Every zorb is red or blue, so Pix is blue.'},
+{id:'claim-10-1', lv:10, type:'claim', intro:'Read the argument.', lines:['"Every great player I know practices free throws.','Sam practices free throws.','So Sam is a great player."'], q:'What is wrong with this argument?', choices:['It uses the rule backwards.','It uses a NOT the wrong way.','Nothing is wrong.'], answer:0, trap:{1:'not',2:'backwards'}, reason:{q:'Which example breaks the argument?', choices:['A beginner who practices free throws but is not great yet.','A great player who practices a lot.','A great player who never practices.'], answer:0, trap:{1:'toofast',2:'step'}}, hint:{text:'Great → practices. Does practices → great?'}, explain:'Great players practice, but practicing does not make you great right away. A beginner who practices breaks the argument (a counter-example).'},
+{id:'ana-10-1', lv:10, type:'analogy', intro:'Find the pair that matches.', lines:['Conductor is to orchestra','as Genghis Khan is to …'], q:'Genghis Khan is to …', choices:['the Mongol army','a horse','the grasslands'], answer:0, trap:{1:'looks',2:'looks'}, reason:{q:'What is the link?', choices:['A leader and the group he leads together.','A person and where he lived.','A person and what he rode.'], answer:0, trap:{1:'looks',2:'looks'}}, hint:{text:'What does a conductor do for an orchestra?'}, explain:'A conductor leads an orchestra so everyone works together. Genghis Khan led the Mongol army.'}
+];
+const LC_TALK = [
+  {id:'t1', q:'Is it fair if the best player always takes the last shot? Why or why not?'},
+  {id:'t2', q:'If a robot can play basketball better than people, should it join the KBL? Why?'},
+  {id:'t3', q:'Is it ever okay to break a rule? Give an example and say why.'},
+  {id:'t4', q:'Which is more important for a team: one star player or five good players? Why?'},
+  {id:'t5', q:'If you could only keep one: books or games? Give two reasons.'},
+  {id:'t6', q:'Genghis Khan built a huge empire. Was he a hero or not? What would someone on the other side say?'},
+  {id:'t7', q:'Should kids have a bedtime? Give a reason for yes and a reason for no.'},
+  {id:'t8', q:'Is a tomato a fruit or a vegetable? How can we decide?'},
+  {id:'t9', q:'If everyone in your class says something is true, does that make it true? Why?'},
+  {id:'t10', q:'What makes a good leader? Name two things and explain.'},
+  {id:'t11', q:'Should we always tell the truth, even if it makes a friend sad? Why?'},
+  {id:'t12', q:'Why do you think people made rules for sports? What would happen with no rules?'}
+];
+
+/* ===== LOGIC COURT (Ed 2026-12-03) ===== */
+const LC_LEVELS = ['', 'Rookie 1', 'Rookie 2', 'Starter 1', 'Starter 2', 'Pro 1', 'Pro 2', 'All-Star 1', 'All-Star 2', 'MVP 1', 'MVP 2'];
+const LC_TIER = lv => lv <= 2 ? 'Rookie' : lv <= 4 ? 'Starter' : lv <= 6 ? 'Pro' : lv <= 8 ? 'All-Star' : 'MVP';
+const LC_PTS = lv => lv <= 2 ? 1 : lv <= 6 ? 2 : 3;
+const LC_TYPES = {whos:['🕵️','Who\'s Who'], lineup:['📏','Line Up'], pattern:['🔢','Pattern'], canttell:['🤔','Can You Tell?'], claim:['🧱','Claim & Reason'], odd:['🧩','Odd One Out'], analogy:['🔗','Match the Pair']};
+const LC_TRAPS = {
+  backwards:['🔄 Backwards Trap','"All A are B" does not mean "all B are A".'],
+  not:['🚫 Not-Trap','You missed a NOT in a clue.'],
+  toofast:['⚡ Too-Fast Trap','You used only one clue. Use every clue.'],
+  guess:['🎯 Guess Trap','The clues do not tell us for sure. Then the answer is "Can\'t tell".'],
+  offtopic:['🌀 Off-Topic Trap','That is true, but it is not a reason for the claim.'],
+  looks:['👀 Looks-Alike Trap','It looks similar, but the rule is different.'],
+  rule:['🧮 Wrong-Rule Trap','Check the rule with every number, not just the first two.'],
+  step:['🪜 Missed-Step Trap','You needed one more step to get there.']
+};
+const LC_OB = 'rs-logic-outbox';
+let lcRecs = {}, LC = null, lcReady = false;
+function lcObGet(){ try { return JSON.parse(localStorage.getItem(LC_OB) || '{}') || {}; } catch(e){ return {}; } }
+function lcObSet(o){ try { localStorage.setItem(LC_OB, JSON.stringify(o)); } catch(e){} }
+function lcAll(){ const o = Object.assign({}, lcRecs), pend = lcObGet(); Object.keys(pend).forEach(k => { if (!o[k]) o[k] = pend[k]; }); return Object.values(o).sort((a,b) => (a.at || '').localeCompare(b.at || '')); }
+async function lcSave(rec){
+  lcRecs[rec.id] = rec; const pend = lcObGet(); pend[rec.id] = rec; lcObSet(pend);
+  if (!db) return false;
+  try { await Promise.race([db.doc('logic/' + rec.id).set(rec), new Promise((_, rj) => setTimeout(() => rj(new Error('unavailable')), 12000))]); const p2 = lcObGet(); delete p2[rec.id]; lcObSet(p2); return true; }
+  catch(e){ try { logErr('logic', e); } catch(_){} return false; }
+}
+async function lcFlush(){ const pend = lcObGet(); for (const k of Object.keys(pend)){ if (lcRecs[k] && !pend[k]._force) { const p2 = lcObGet(); delete p2[k]; lcObSet(p2); continue; } await lcSave(pend[k]); } }
+setInterval(() => { if (Object.keys(lcObGet()).length) lcFlush(); }, 30000);
+function lcListen(){
+  if (!db) return;
+  db.collection('logic').onSnapshot(s => {
+    lcRecs = {}; s.docs.forEach(d => lcRecs[d.id] = d.data());
+    if (!s.metadata.fromCache){ lcReady = true; const pend = lcObGet(), left = {}; Object.keys(pend).forEach(k => { if (!lcRecs[k]) left[k] = pend[k]; }); lcObSet(left); }
+    try { if ($('logic').classList.contains('on') && LC && LC.view === 'home') lcHome(); } catch(e){}
+    try { refresh(); } catch(e){}
+  }, () => {});
+}
+function lcDayAdd(d, n){ const t = new Date(d + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0,10); }
+function lcWeek(d){ const t = new Date(d + 'T00:00:00Z'); const day = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - day); return t.toISOString().slice(0,10); }
+
+/* ---- state replay: level, promotion window, rematch queue ---- */
+function lcState(){
+  const recs = lcAll();
+  const st = {placed: false, level: 1, start: null, win: [], best: 1, total: 0, solved: 0, rm: {}, talk: [], byType: {}, traps: {}, seen: {}, cups: [], recs};
+  recs.forEach(r => {
+    if (r.mode === 'talk'){ st.talk.push(r); return; }
+    if (r.mode === 'placementDone'){ st.placed = true; st.level = st.start = Math.max(1, Math.min(7, r.start || 1)); st.win = []; return; }
+    if (r.mode === 'levelSet'){ st.placed = true; st.level = Math.max(1, Math.min(10, r.level || 1)); st.win = []; return; }
+    st.total++; if (r.solved) st.solved++;
+    st.seen[r.key] = (st.seen[r.key] || 0) + 1;
+    const bt = st.byType[r.type] = st.byType[r.type] || {n:0, ok:0, reasonN:0, reasonOk:0};
+    bt.n++; if (r.solved) bt.ok++; if (r.reasonAsked){ bt.reasonN++; if (r.reasonOk) bt.reasonOk++; }
+    if (r.trap && !r.solved) st.traps[r.trap] = (st.traps[r.trap] || 0) + 1;
+    const rk = r.rmKey || r.key;
+    if (r.mode === 'rematch'){
+      const e = st.rm[rk]; if (e){
+        if (r.solved){ if (e.lastOk !== r.date){ e.streak++; e.lastOk = r.date; } if (e.streak >= 2) delete st.rm[rk]; else e.due = lcDayAdd(r.date, 2); }
+        else { e.streak = 0; e.lastOk = null; e.due = lcDayAdd(r.date, 1); }
+      }
+    } else if (!r.solved && r.mode !== 'placement'){
+      st.rm[rk] = {key: rk, type: r.type, lv: r.lv, gen: r.gen || null, streak: 0, lastOk: null, due: lcDayAdd(r.date, 1), n: 0};
+    }
+    if (st.rm[rk]) st.rm[rk].n++;
+    if (r.mode === 'set' && r.lv === st.level){
+      st.win.push(!!r.solved); if (st.win.length > 10) st.win.shift();
+      if (st.win.length >= 10 && st.win.filter(Boolean).length >= 8 && st.level < 10){ st.level++; st.win = []; if (st.level === 5 || st.level === 10) st.cups.push({lv: st.level, date: r.date}); }
+    }
+    st.best = Math.max(st.best, st.level);
+  });
+  const today = todayKST();
+  st.due = Object.values(st.rm).filter(e => e.due <= today);
+  st.talkThisWeek = st.talk.some(t => lcWeek(t.date) === lcWeek(today));
+  st.winOk = st.win.filter(Boolean).length;
+  const lastAt = st.win.slice(-6); st.support = lastAt.length >= 6 && lastAt.filter(Boolean).length <= 2;
+  return st;
+}
+
+/* ---- seeded random ---- */
+function lcRng(seed){ let s = (seed >>> 0) || 1; return () => { s = (s * 1664525 + 1013904223) >>> 0; return s / 4294967296; }; }
+function lcShuf(a, r){ a = a.slice(); for (let i = a.length - 1; i > 0; i--){ const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+function lcPick(a, r){ return a[Math.floor(r() * a.length)]; }
+function lcPerms(a){ if (a.length <= 1) return [a.slice()]; const out = []; a.forEach((x, i) => lcPerms(a.slice(0, i).concat(a.slice(i + 1))).forEach(p => out.push([x].concat(p)))); return out; }
+const LC_NAMES = ['Min','Leo','Sam','Mia','Jun','Ava','Ben','Yuna','Noah','Ella','Max','Ria','Theo','Hana'];
+function lcChoicesFrom(correct, pool, n, r){ const others = lcShuf(pool.filter(x => x !== correct), r).slice(0, n - 1); return lcShuf([correct].concat(others), r); }
+
+/* ---- generator: Who's Who (jersey numbers) ---- */
+function genWhos(lv, seed){
+  const r = lcRng(seed * 7919 + lv * 104729);
+  const n = lv <= 2 ? 3 : lv <= 6 ? 4 : 5;
+  const names = lcShuf(LC_NAMES, r).slice(0, n);
+  const nums = lcShuf([3,5,7,8,10,11,12,23,24,30,32,33,35], r).slice(0, n).sort((a,b)=>a-b);
+  const sol = lcShuf(nums, r); // sol[i] = number of names[i]
+  const kinds = lv <= 2 ? ['is','is','not'] : lv <= 4 ? ['is','not','not','not'] : lv <= 6 ? ['is','not','not','big','big'] : ['not','not','big','big','big','small'];
+  const pool = [];
+  names.forEach((nm, i) => {
+    pool.push({k:'is', t: nm + ' wears number ' + sol[i] + '.', ok: p => p[i] === sol[i]});
+    nums.filter(x => x !== sol[i]).forEach(x => pool.push({k:'not', t: nm + ' does not wear number ' + x + '.', ok: p => p[i] !== x}));
+    names.forEach((m, j) => { if (j !== i && sol[i] > sol[j]) { pool.push({k:'big', t: nm + '\'s number is bigger than ' + m + '\'s.', ok: p => p[i] > p[j]}); pool.push({k:'small', t: m + '\'s number is smaller than ' + nm + '\'s.', ok: p => p[j] < p[i]}); } });
+  });
+  const perms = lcPerms(nums);
+  let clues = [], cand = perms;
+  const allow = lcShuf(pool.filter(c => kinds.includes(c.k) && (lv > 4 || c.k !== 'is' || clues.length === 0)), r);
+  const minClues = lv <= 2 ? 2 : lv <= 4 ? 3 : lv <= 6 ? 3 : 4;
+  for (const c of allow){
+    if (cand.length === 1 && clues.length >= minClues) break;
+    const nc = cand.filter(c.ok);
+    if (nc.length < cand.length && nc.length >= 1){ clues.push(c); cand = nc; }
+    if (lv <= 4 && clues.filter(x => x.k === 'is').length > 1) { clues.pop(); cand = perms.filter(p => clues.every(x => x.ok(p))); }
+  }
+  if (cand.length !== 1){ for (const c of pool){ if (cand.length === 1) break; const nc = cand.filter(c.ok); if (nc.length < cand.length && nc.length){ clues.push(c); cand = nc; } } }
+  clues = lcShuf(clues, r);
+  const lastNum = lcPick(nums.filter(x => !clues.some(c => c.k === 'is' && c.t.endsWith(' ' + x + '.'))), r) || nums[0];
+  const who = names[sol.indexOf(lastNum)];
+  const other = lcPick(nums.filter(x => x !== lastNum), r), whoOther = names[sol.indexOf(other)];
+  const keyIdx = clues.map((c, i) => c.k === 'not' || c.k === 'big' || c.k === 'small' ? i : -1).filter(i => i >= 0).slice(0, 2);
+  return {key: 'g:whos:' + lv + ':' + seed, gen: {t:'whos', lv, seed}, type: 'whos', lv,
+    intro: n + ' players wear the numbers ' + nums.join(', ') + '. Each player wears one number.',
+    lines: clues.map(c => c.t), table: {rows: names, cols: nums.map(String)},
+    q: 'Who wears number ' + lastNum + '?', choices: lcShuf(names, r), answerText: who,
+    reason: {q: 'Prove it: then who wears number ' + other + '?', choices: lcShuf(names, r), answerText: whoOther},
+    hint: {lines: keyIdx, text: 'Use the table. Cross out the numbers each player can NOT have.'},
+    explain: 'Put the clues in the table one by one. Only one way works: ' + names.map((nm, i) => nm + ' = ' + sol[i]).join(', ') + '.',
+    trapFor: () => clues.some(c => c.k === 'not') ? 'not' : 'toofast'};
+}
+
+/* ---- generator: Line Up (order) ---- */
+function genLineup(lv, seed){
+  const r = lcRng(seed * 6151 + lv * 92821);
+  const n = lv <= 2 ? 3 : lv <= 5 ? 4 : 5;
+  const names = lcShuf(LC_NAMES, r).slice(0, n);
+  const dims = [['taller','shorter','tallest','shortest'],['faster','slower','fastest','slowest'],['older','younger','oldest','youngest']];
+  const [up, down, top, bot] = lcPick(dims, r);
+  const order = lcShuf(names, r); // order[0] = most
+  const edges = []; for (let i = 0; i < n - 1; i++) edges.push([order[i], order[i+1]]);
+  const indet = lv >= 7 && r() < 0.35;
+  let used = edges.slice();
+  let askNames = null;
+  if (indet){ // drop one middle edge, add a skip edge so the order is only partly known
+    const k = 1 + Math.floor(r() * (n - 2)); const a = order[k-1], c = order[k+1] || order[k];
+    used = edges.filter((e, i) => i !== k - 1 && i !== k); used.push([a, order[k]]); used.push([a, c]);
+    askNames = [order[k], c];
+  }
+  const lines = lcShuf(used, r).map(([a, b]) => (lv >= 3 && r() < 0.45) ? b + ' is ' + down + ' than ' + a + '.' : a + ' is ' + up + ' than ' + b + '.');
+  const perms = lcPerms(names).filter(p => used.every(([a, b]) => p.indexOf(a) < p.indexOf(b)));
+  let q, ans, choices;
+  if (indet && askNames){
+    const [x, y] = askNames; const xy = perms.some(p => p.indexOf(x) < p.indexOf(y)), yx = perms.some(p => p.indexOf(y) < p.indexOf(x));
+    q = 'Is ' + x + ' ' + up + ' than ' + y + '?'; choices = ['Yes','No','Can\'t tell']; ans = xy && yx ? 'Can\'t tell' : xy ? 'Yes' : 'No';
+  } else {
+    const mode = lv <= 2 ? lcPick(['top','bot'], r) : lv <= 5 ? lcPick(['top','bot','second'], r) : lcPick(['second','third','bot'], r);
+    if (mode === 'top'){ q = 'Who is the ' + top + '?'; ans = order[0]; }
+    else if (mode === 'bot'){ q = 'Who is the ' + bot + '?'; ans = order[n-1]; }
+    else if (mode === 'second'){ q = 'Who is the second ' + top + '?'; ans = order[1]; }
+    else { q = 'Who is in the middle?'; ans = order[Math.floor(n/2)]; }
+    choices = lcShuf(names, r).slice(0, Math.min(n, 4)); if (!choices.includes(ans)) choices[0] = ans; choices = lcShuf(choices, r);
+  }
+  const fullOrder = perms.length === 1 ? perms[0] : order;
+  const wrongs = []; for (let t = 0; t < 20 && wrongs.length < 2; t++){ const w = lcShuf(names, r); const s = w.join(' > '); if (s !== fullOrder.join(' > ') && !wrongs.includes(s)) wrongs.push(s); }
+  const reason = perms.length === 1 ? {q: 'Prove it: which line-up is right? (' + top + ' first)', choices: lcShuf([fullOrder.join(' > ')].concat(wrongs), r), answerText: fullOrder.join(' > ')} : null;
+  return {key: 'g:lineup:' + lv + ':' + seed, gen: {t:'lineup', lv, seed}, type: 'lineup', lv,
+    intro: 'Read the clues. Put the players in order in your head.', lines, q, choices, answerText: ans, reason,
+    hint: {lines: [], text: 'Draw a line. Put the ' + top + ' at the top and add one player at a time.'},
+    explain: indet ? 'The clues never compare ' + askNames[0] + ' and ' + askNames[1] + ' in a chain, so we can\'t tell.' : 'Join the clues like a chain: ' + order.join(' > ') + '.',
+    trapFor: (chosen) => chosen === 'Yes' || chosen === 'No' ? 'guess' : 'step'};
+}
+
+/* ---- generator: Pattern ---- */
+function genPattern(lv, seed){
+  const r = lcRng(seed * 3571 + lv * 15485863);
+  const ri = (a, b) => a + Math.floor(r() * (b - a + 1));
+  let seq, next, rule, wrongRules, lure;
+  const kinds = {1:['add1','add2'], 2:['add5','add10','add2'], 3:['sub','add3'], 4:['abc','sub','add5'], 5:['dbl','add_k'], 6:['grow','dbl'], 7:['inter','grow','x3'], 8:['inter','x3','alt'], 9:['fib','sq','alt'], 10:['fib','sq','inter2']};
+  const k = lcPick(kinds[lv] || kinds[5], r);
+  if (k.startsWith('add')){ const d = k === 'add_k' ? ri(4, 9) : Number(k.slice(3)); const s = ri(1, 9); seq = [0,1,2,3].map(i => s + i * d); next = s + 4 * d; rule = 'Add ' + d + ' each time'; wrongRules = ['Add ' + (d + 1) + ' each time', 'Double it each time']; lure = next + 1; }
+  else if (k === 'sub'){ const d = ri(2, 5), s = ri(30, 50); seq = [0,1,2,3].map(i => s - i * d); next = s - 4 * d; rule = 'Take away ' + d + ' each time'; wrongRules = ['Add ' + d + ' each time', 'Take away ' + (d + 1) + ' each time']; lure = next + d * 2; }
+  else if (k === 'abc'){ const sets = [['🏀','⚽','⚽'],['🔴','🔵','🔵','🟡'],['⭐','⭐','🌙']]; const s = lcPick(sets, r); seq = []; for (let i = 0; i < 7; i++) seq.push(s[i % s.length]); next = s[7 % s.length]; rule = 'The group ' + s.join(' ') + ' repeats'; wrongRules = ['Every other one is the same', 'The last one repeats forever']; lure = s.find(x => x !== next); }
+  else if (k === 'dbl'){ const s = ri(1, 3); seq = [0,1,2,3].map(i => s * Math.pow(2, i)); next = s * 16; rule = 'Double it each time'; wrongRules = ['Add ' + s + ' each time', 'Add 2 each time']; lure = seq[3] + (seq[3] - seq[2]); }
+  else if (k === 'x3'){ const s = ri(1, 2); seq = [0,1,2,3].map(i => s * Math.pow(3, i)); next = s * 81; rule = 'Times 3 each time'; wrongRules = ['Double it each time', 'Add 3 each time']; lure = seq[3] * 2; }
+  else if (k === 'grow'){ const s = ri(1, 10); seq = [s, s+1, s+3, s+6, s+10]; next = s + 15; rule = 'Add 1, then 2, then 3, then 4 …'; wrongRules = ['Add 4 each time', 'Double it each time']; lure = s + 14; }
+  else if (k === 'inter'){ const a = ri(1, 5), b = ri(20, 30), d = ri(2, 3); seq = [a, b, a+d, b+d, a+2*d, b+2*d]; next = a + 3*d; rule = 'Two patterns take turns, each adds ' + d; wrongRules = ['Add ' + d + ' each time', 'Numbers go up and down by chance']; lure = b + 3*d; }
+  else if (k === 'inter2'){ const a = ri(1, 4), b = ri(30, 40); seq = [a, b, a*2, b-3, a*4, b-6]; next = a*8; rule = 'One pattern doubles, the other takes away 3'; wrongRules = ['Each number doubles', 'Take away 3 each time']; lure = b - 9; }
+  else if (k === 'alt'){ const s = ri(2, 8), u = ri(3, 6), dn = ri(1, 2); seq = [s, s+u, s+u-dn, s+2*u-dn, s+2*u-2*dn]; next = s + 3*u - 2*dn; rule = 'Add ' + u + ', then take away ' + dn + ', again and again'; wrongRules = ['Add ' + (u - dn) + ' each time', 'Add ' + u + ' each time']; lure = seq[4] - dn; }
+  else if (k === 'fib'){ const a = ri(1, 3), b = ri(1, 4); seq = [a, b]; for (let i = 0; i < 4; i++) seq.push(seq.at(-1) + seq.at(-2)); next = seq.at(-1) + seq.at(-2); rule = 'Add the two numbers before it'; wrongRules = ['Double it each time', 'Add the same number each time']; lure = seq.at(-1) * 2; }
+  else { const s = ri(1, 3); seq = [0,1,2,3].map(i => (s + i) * (s + i)); next = (s + 4) * (s + 4); rule = 'Square numbers: 1×1, 2×2, 3×3 …'; wrongRules = ['Add 5 each time', 'Double it each time']; lure = seq[3] + (seq[3] - seq[2]); }
+  const nextS = String(next), opts = [nextS, String(lure)];
+  for (let t = 0; t < 10 && opts.length < 3; t++){ const c = typeof next === 'number' ? String(next + lcPick([-2,-1,2,3,5], r)) : lcPick(['🏀','⚽','🔴','🔵','🟡','⭐','🌙'], r); if (!opts.includes(c)) opts.push(c); }
+  return {key: 'g:pattern:' + lv + ':' + seed, gen: {t:'pattern', lv, seed}, type: 'pattern', lv,
+    intro: 'Find the rule. What comes next?', lines: [seq.join(',  ') + ',  ?'], big: true,
+    q: 'What comes next?', choices: lcShuf(opts, r), answerText: nextS,
+    reason: lv >= 3 ? {q: 'Prove it: what is the rule?', choices: lcShuf([rule].concat(wrongRules), r), answerText: rule} : null,
+    hint: {lines: [], text: 'Look at how each number changes to the next one. Is the change the same every time?'},
+    explain: 'The rule: ' + rule + '. So the next one is ' + nextS + '.',
+    trapFor: () => 'rule'};
+}
+const LC_GENS = {whos: genWhos, lineup: genLineup, pattern: genPattern};
+
+/* ---- item pools ---- */
+function lcHandFor(lv){ return (typeof LC_HAND !== 'undefined' ? LC_HAND : []).filter(x => x.lv === lv); }
+function lcFromHand(h){ return Object.assign({key: 'h:' + h.id, gen: null, lines: h.lines || [], intro: h.intro || ''}, h); }
+function lcTypesAt(lv){ const t = ['whos','lineup','pattern']; ['canttell','claim','odd','analogy'].forEach(x => { if (lcHandFor(lv).some(h => h.type === x)) t.push(x); }); if (lv <= 1) return t.filter(x => x !== 'canttell'); return t; }
+function lcMake(type, lv, st, salt){
+  if (LC_GENS[type]){ let seed = 1 + Math.floor(Math.random() * 90000); for (let t = 0; t < 5 && st.seen['g:' + type + ':' + lv + ':' + seed]; t++) seed++; return LC_GENS[type](lv, seed); }
+  const hs = lcHandFor(lv).filter(h => h.type === type); if (!hs.length) return LC_GENS.whos(lv, 1 + Math.floor(Math.random() * 90000));
+  const fresh = hs.filter(h => !st.seen['h:' + h.id]);
+  const pickFrom = fresh.length ? fresh : hs.slice().sort((a, b) => (st.seen['h:' + a.id] || 0) - (st.seen['h:' + b.id] || 0)).slice(0, 3);
+  return lcFromHand(pickFrom[Math.floor(Math.random() * pickFrom.length)]);
+}
+function lcRematchItem(e){
+  if (e.gen){ return Object.assign(LC_GENS[e.gen.t](e.gen.lv, e.gen.seed + 1000 * (e.n || 1)), {rmKey: e.key}); }
+  const h = (typeof LC_HAND !== 'undefined' ? LC_HAND : []).find(x => 'h:' + x.id === e.key); return h ? Object.assign(lcFromHand(h), {rmKey: e.key}) : null;
+}
+function lcBuildSet(st, mode){
+  const items = [];
+  if (mode === 'placement'){
+    [2,2,4,4,6,6,8,8].forEach((lv, i) => items.push(lcMake(['whos','lineup','pattern','canttell','claim','whos','lineup','canttell'][i], lv, st)));
+    return items;
+  }
+  if (mode === 'rematch'){ st.due.slice(0, 5).forEach(e => { const it = lcRematchItem(e); if (it) items.push(it); }); return items; }
+  st.due.slice(0, 2).forEach(e => { const it = lcRematchItem(e); if (it){ it.fromRematch = true; items.push(it); } });
+  const lv = st.level, types = lcShuf(lcTypesAt(lv), Math.random);
+  let i = 0;
+  while (items.length < 5){
+    const useLv = st.support && lv > 1 && (items.length % 2 === 1) ? lv - 1 : lv;
+    const it = lcMake(types[i % types.length], useLv, st); i++;
+    if (!items.some(x => x.key === it.key)) items.push(it);
+    if (i > 30) break;
+  }
+  return items;
+}
+
+/* ---- Logic Court UI ---- */
+function lcSpeak(text){
+  try { if (!('speechSynthesis' in window)) { toast('🔇 This screen cannot read aloud.', 2500); return false; }
+    speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = 'en-US'; u.rate = 0.9; speechSynthesis.speak(u); return true; } catch(e){ return false; }
+}
+function lcBtnHome(){
+  const st = lcState();
+  const lab = st.placed ? 'Lv ' + st.level + ' ' + LC_LEVELS[st.level] : 'Start with a placement test';
+  const due = st.due.length;
+  const prog = st.placed ? (st.level >= 10 ? 'Top level! Keep the streak going' : 'Next level: ' + st.winOk + ' / 8 cases solved (last 10)') : '8 cases to find your level';
+  return el('button',{class:'modebtn logic', onclick: () => openLogic()},
+    el('div',{class:'mem'},'⚖️'),
+    el('div',{class:'mtext'}, el('div',{class:'mbig'},'Logic Court'),
+      el('div',{class:'mstat'}, lab + (due ? ' · 🔁 Rematch ' + due : '') + (st.placed && !st.talkThisWeek ? ' · 🗣️ Talk' : '')),
+      st.placed ? el('div',{class:'mbar'}, el('i',{style:'width:' + (st.level >= 10 ? 100 : Math.round(st.winOk / 8 * 100)) + '%'})) : null,
+      el('div',{class:'msmall'}, prog)));
+}
+function openLogic(){ LC = {view: 'home'}; show('logic'); lcHome(); }
+function lcTop(title, right){
+  const t = $('lcTop'); t.innerHTML = '';
+  t.appendChild(el('button',{class:'iconbtn', onclick: () => { if (LC && LC.view === 'play' && LC.idx < LC.items.length && !confirm('Leave this set? Cases you finished are saved.')) return; try { speechSynthesis.cancel(); } catch(e){} if (LC && LC.view !== 'home') { LC = {view:'home'}; lcHome(); } else { homeMode = 'start'; show('home'); renderHome(); } }}, LC && LC.view === 'play' ? '✕' : LC && LC.view === 'done' ? '← Logic Court' : '← Home'));
+  t.appendChild(el('div',{class:'ptitle'}, title));
+  t.appendChild(el('div',{style:'flex:1'}));
+  (right || []).forEach(x => t.appendChild(x));
+}
+function lcHome(){
+  LC = {view: 'home'};
+  lcTop('⚖️ Logic Court');
+  const m = $('lcMain'); m.innerHTML = '';
+  const st = lcState();
+  const w = el('div',{class:'lcwrap'});
+  if (!st.placed){
+    w.appendChild(el('div',{class:'card lccard'},
+      el('h2',null,'⚖️ Welcome to Logic Court!'),
+      el('p',null,'Here you solve cases with clues, like a detective and a judge. First, 8 cases help us find your level. Some are easy, some are very hard. Just do your best!'),
+      el('button',{class:'bigbtn navy', onclick: () => lcStart('placement')}, '▶ Start the placement test')));
+    m.appendChild(w); return;
+  }
+  const lad = el('div',{class:'lcladder'});
+  for (let i = 1; i <= 10; i++) lad.appendChild(el('div',{class:'lcstep' + (i < st.level ? ' done' : i === st.level ? ' now' : '') + (i === 5 || i === 10 ? ' cup' : '')}, el('b',null, String(i)), el('span',null, LC_TIER(i))));
+  w.appendChild(el('div',{class:'card lccard'},
+    el('div',{class:'lclv'}, 'Lv ' + st.level + ' · ' + LC_LEVELS[st.level]),
+    lad,
+    el('div',{class:'lcprog'}, st.level >= 10 ? '🏆 MVP! You reached the top.' : 'Solve 8 of your last 10 cases to move up · now ' + st.winOk + ' / 8' + (st.win.length < 10 ? ' (' + st.win.length + ' played)' : '')),
+    st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup Lv ' + c.lv))) : null,
+    el('div',{class:'lcbtns'},
+      el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ Play 5 cases'),
+      st.due.length ? el('button',{class:'bigbtn', onclick: () => lcStart('rematch')}, '🔁 Rematch (' + st.due.length + ')') : null)));
+  const talkPrompt = lcTalkPrompt(st);
+  w.appendChild(el('div',{class:'card lccard talk'},
+    el('h3',null,'🗣️ Logic Talk with Dad' + (st.talkThisWeek ? ' · ✅ done this week' : ' · this week')),
+    el('p',{class:'lctalkq'}, talkPrompt.q),
+    el('div',{class:'muted'}, 'Say your answer out loud. Then say WHY. Dad asks: "How do you know?"'),
+    st.talkThisWeek ? null : el('div',{class:'lctalkbtns'},
+      el('button',{class:'pbtn', onclick: () => lcTalkDone(talkPrompt, 'good')}, '부모: 이유까지 잘 설명함 ✓'),
+      el('button',{class:'pbtn', style:'background:#6E6E73', onclick: () => lcTalkDone(talkPrompt, 'help')}, '부모: 도움 필요했음'))));
+  const tt = Object.keys(st.byType);
+  if (tt.length){
+    const s = el('div',{class:'card lccard'}, el('h3',null,'📊 Your case types'));
+    tt.forEach(k => { const b = st.byType[k]; s.appendChild(el('div',{class:'lctype'}, (LC_TYPES[k] || ['',''])[0] + ' ' + (LC_TYPES[k] || ['',k])[1], el('span',null, b.ok + ' / ' + b.n + ' solved'))); });
+    w.appendChild(s);
+  }
+  m.appendChild(w);
+}
+function lcTalkPrompt(st){
+  const list = typeof LC_TALK !== 'undefined' ? LC_TALK : [{id:'t0', q:'Is it fair if the best player always takes the last shot? Why or why not?'}];
+  const done = new Set(st.talk.map(t => t.talkId));
+  return list.find(t => !done.has(t.id)) || list[st.talk.length % list.length];
+}
+function lcTalkDone(p, how){
+  const now = new Date();
+  lcSave({id: 'talk-' + now.getTime(), mode: 'talk', talkId: p.id, q: p.q, how, date: todayKST(), at: now.toISOString()}).then(() => {});
+  toast(how === 'good' ? '✅ Logic Talk 기록함' : '📝 Logic Talk 기록함 (도움 필요)', 2500); setTimeout(lcHome, 300);
+}
+function lcStart(mode){
+  const st = lcState();
+  const items = lcBuildSet(st, mode);
+  if (!items.length){ toast('Nothing to play here right now.', 2500); return; }
+  LC = {view: 'play', mode, items, idx: 0, results: [], st, startLv: st.level};
+  lcCase();
+}
+function lcWordWrap(text, cls){
+  const p = el('div',{class: cls || ''});
+  String(text).split(/(\s+)/).forEach(tok => { if (/^\s+$/.test(tok) || !tok) p.appendChild(document.createTextNode(tok)); else p.appendChild(el('span',{class:'lw', 'data-w': tok}, tok)); });
+  return p;
+}
+function lcCase(){
+  const it = LC.items[LC.idx];
+  if (!it){ return lcSummary(); }
+  const lv = it.lv, pts = LC.mode === 'placement' ? 1 : LC_PTS(lv);
+  LC.cur = {it, tries: 0, t0: Date.now(), tts: 0, words: [], stage: 'answer', ans1: null, ans2: null, ansOk: false, reasonOk: null, reasonAsked: !!(it.reason && (pts >= 2 || LC.mode === 'placement') && it.reason.choices && it.reason.choices.length), pts};
+  const ty = LC_TYPES[it.type] || ['⚖️', it.type];
+  lcTop('⚖️ Case ' + (LC.idx + 1) + ' / ' + LC.items.length + ' · ' + ty[0] + ' ' + ty[1],
+    [el('div',{class:'tchip'}, LC.mode === 'placement' ? 'Placement' : (it.fromRematch || LC.mode === 'rematch') ? '🔁 Rematch' : 'Lv ' + lv + ' · ' + pts + (pts === 1 ? ' pt' : ' pts')),
+     el('button',{class:'iconbtn', onclick: () => { LC.cur.tts++; lcSpeak([it.intro].concat(it.lines || []).concat([LC.cur.stage === 'reason' ? it.reason.q : it.q]).filter(Boolean).join('. ')); }}, '🔊 Read to me')]);
+  const m = $('lcMain'); m.innerHTML = '';
+  const grid = el('div',{class:'lcplay'});
+  const left = el('div',{class:'card lcclues'});
+  if (it.intro) left.appendChild(lcWordWrap(it.intro, 'lcintro'));
+  const ol = el('ol',{class:'lclines' + (it.big ? ' big' : '')});
+  (it.lines || []).forEach((ln, i) => { const li = el('li',{'data-i': String(i)}); li.appendChild(lcWordWrap(ln)); ol.appendChild(li); });
+  left.appendChild(ol);
+  if (it.table) left.appendChild(lcTable(it.table));
+  left.appendChild(el('div',{class:'muted lctip'}, '💡 Hold a word to see what it means.'));
+  const right = el('div',{class:'card lcq', id:'lcQ'});
+  grid.appendChild(left); grid.appendChild(right); m.appendChild(grid);
+  lcAsk();
+}
+function lcTable(tb){
+  const t = el('table',{class:'lctable'});
+  const hr = el('tr',null, el('th',null,'')); tb.cols.forEach(c => hr.appendChild(el('th',null, c))); t.appendChild(hr);
+  tb.rows.forEach(rw => { const tr = el('tr',null, el('th',null, rw)); tb.cols.forEach(() => { const td = el('td',{class:'lccell'}, ''); td.addEventListener('click', () => { td.textContent = td.textContent === '' ? '✕' : td.textContent === '✕' ? '⭕' : ''; td.className = 'lccell' + (td.textContent === '✕' ? ' x' : td.textContent === '⭕' ? ' o' : ''); }); tr.appendChild(td); }); t.appendChild(tr); });
+  return el('div',{class:'lctablewrap'}, el('div',{class:'muted'}, 'Tap a box: ✕ = no, ⭕ = yes'), t);
+}
+function lcAsk(){
+  const c = LC.cur, it = c.it, q = $('lcQ'); q.innerHTML = '';
+  const isR = c.stage === 'reason', Q = isR ? it.reason : it;
+  q.appendChild(el('h3',{class:'lcqh'}, isR ? '🧠 ' + Q.q : '❓ ' + Q.q));
+  const box = el('div',{class:'choices'});
+  Q.choices.forEach((ch, i) => box.appendChild(el('button',{class:'choice', onclick: () => lcPickAns(i)}, el('span',{class:'L'}, 'ABCDE'[i]), el('span',null, ch))));
+  q.appendChild(box);
+  q.appendChild(el('div',{id:'lcFb'}));
+}
+function lcAnsIdx(Q){ return Q.answerText != null ? Q.choices.indexOf(Q.answerText) : Q.answer; }
+function lcPickAns(i){
+  const c = LC.cur, it = c.it, isR = c.stage === 'reason', Q = isR ? it.reason : it;
+  const ok = i === lcAnsIdx(Q), btns = [...document.querySelectorAll('#lcQ .choice')], fb = $('lcFb');
+  if (isR){
+    c.reasonOk = ok; c.reasonChosen = Q.choices[i];
+    btns.forEach((b, j) => { b.disabled = true; if (j === lcAnsIdx(Q)) b.classList.add('right'); else if (j === i) b.classList.add('wrong'); });
+    return lcFinish(ok ? null : (Q.trap && Q.trap[i]) || (it.reasonTrap) || 'step');
+  }
+  c.tries++;
+  if (c.tries === 1) c.ans1 = Q.choices[i]; else c.ans2 = Q.choices[i];
+  if (ok){
+    btns.forEach((b, j) => { b.disabled = true; if (j === i) b.classList.add('right'); });
+    c.ansOk = true;
+    if (c.reasonAsked){
+      fb.innerHTML = ''; fb.appendChild(el('div',{class:'hint'}, c.tries === 1 ? '✅ Yes! Now prove it.' : '✅ Good fix! Now prove it.'));
+      setTimeout(() => { c.stage = 'reason'; lcAsk(); }, 900); return;
+    }
+    return lcFinish(null);
+  }
+  const trap = (it.trap && it.trap[i]) || (it.trapFor ? it.trapFor(Q.choices[i]) : 'toofast');
+  c.trap1 = c.trap1 || trap;
+  btns[i].classList.add('wrong'); btns[i].disabled = true;
+  if (c.tries === 1){
+    fb.innerHTML = '';
+    fb.appendChild(el('div',{class:'hint warn'}, '🤔 Not yet. ' + (it.hint && it.hint.text ? it.hint.text : 'Read each clue again.')));
+    if (LC_TRAPS[trap]) fb.appendChild(el('div',{class:'lctrap'}, 'Watch out: ' + LC_TRAPS[trap][0]));
+    (it.hint && it.hint.lines || []).forEach(k => { const li = document.querySelector('.lclines li[data-i="' + k + '"]'); if (li) li.classList.add('hl'); });
+    return;
+  }
+  btns.forEach((b, j) => { b.disabled = true; if (j === lcAnsIdx(Q)) b.classList.add('right'); });
+  lcFinish(trap);
+}
+function lcFinish(trap){
+  const c = LC.cur, it = c.it, now = new Date();
+  const solved = c.ansOk && c.tries === 1 && (!c.reasonAsked || c.reasonOk === true);
+  let points = 0;
+  if (c.ansOk && (!c.reasonAsked || c.reasonOk)) points = c.tries === 1 ? c.pts : c.pts / 2;
+  const mode = LC.mode === 'placement' ? 'placement' : (LC.mode === 'rematch' || it.fromRematch) ? 'rematch' : 'set';
+  const rec = {id: 'lc-' + now.getTime() + '-' + Math.floor(Math.random() * 1000), mode, key: it.key, rmKey: it.rmKey || it.key, gen: it.gen || null, type: it.type, lv: it.lv,
+    date: todayKST(), at: now.toISOString(), sec: Math.round((Date.now() - c.t0) / 1000), tries: c.tries, ansOk: c.ansOk, ans1: c.ans1, ans2: c.ans2 || null,
+    reasonAsked: c.reasonAsked, reasonOk: c.reasonAsked ? !!c.reasonOk : null, solved, points, maxPoints: c.pts, trap: solved ? null : (trap || c.trap1 || (c.reasonAsked && !c.reasonOk ? 'step' : null)),
+    tts: c.tts, words: c.words, q: it.q};
+  LC.results.push(rec); lcSave(rec);
+  const fb = $('lcFb'); fb.innerHTML = '';
+  const head = solved ? '🎯 Case solved!' : c.ansOk && c.reasonAsked && !c.reasonOk ? '🟡 Right answer, but the proof missed.' : c.ansOk ? '👍 Solved on the second try.' : '❌ Case closed. Let\'s learn it.';
+  fb.appendChild(el('div',{class:'lcres ' + (solved ? 'ok' : c.ansOk ? 'mid' : 'no')}, head));
+  if (!solved && rec.trap && LC_TRAPS[rec.trap]) fb.appendChild(el('div',{class:'lctrap'}, LC_TRAPS[rec.trap][0] + ': ' + LC_TRAPS[rec.trap][1]));
+  if (it.explain) fb.appendChild(el('div',{class:'lcexp'}, '📖 ' + it.explain));
+  if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '🔁 This case will come back in Rematch.'));
+  fb.appendChild(el('button',{class:'bigbtn navy', style:'margin-top:.6em', onclick: () => { LC.idx++; lcCase(); }}, LC.idx + 1 < LC.items.length ? 'Next case ▶' : 'See results ▶'));
+}
+function lcSummary(){
+  const R = LC.results, n = R.length, ok = R.filter(r => r.solved).length;
+  lcTop('⚖️ Logic Court · Results');
+  const m = $('lcMain'); m.innerHTML = '';
+  const w = el('div',{class:'lcwrap'});
+  if (LC.mode === 'placement'){
+    const by = {}; R.forEach(r => { (by[r.lv] = by[r.lv] || []).push(r.solved); });
+    let start = 1; for (const t of [2,4,6,8]){ const sv = (by[t] || []).filter(Boolean).length; if (sv >= 2) start = t + 1; else { if (sv === 1) start = t; break; } }
+    start = Math.max(1, Math.min(7, start));
+    lcSave({id: 'place-' + Date.now(), mode: 'placementDone', start, date: todayKST(), at: new Date().toISOString(), solved: ok, total: n});
+    w.appendChild(el('div',{class:'card lccard'}, el('h2',null,'🏁 Placement done!'), el('p',null, 'You solved ' + ok + ' of ' + n + ' cases.'), el('div',{class:'lclv'}, 'Your level: Lv ' + start + ' · ' + LC_LEVELS[start]),
+      el('button',{class:'bigbtn navy', onclick: () => lcHome()}, 'Go to Logic Court ▶')));
+  } else {
+    const before = LC.startLv, after = lcState().level;
+    w.appendChild(el('div',{class:'card lccard'},
+      el('h2',null, ok === n ? '🔥 Perfect court day!' : ok >= n - 1 ? '💪 Great thinking!' : '🌱 Every case makes you sharper'),
+      el('p',null, 'Solved ' + ok + ' / ' + n + ' · Points ' + R.reduce((s, r) => s + r.points, 0) + ' / ' + R.reduce((s, r) => s + r.maxPoints, 0)),
+      after > before ? el('div',{class:'lcup'}, '⬆️ LEVEL UP! Lv ' + after + ' · ' + LC_LEVELS[after] + ((after === 5 || after === 10) ? ' · 🏆 Logic Cup!' : '')) : null,
+      el('div',{class:'lcsumlist'}, R.map(r => el('div',null, (r.solved ? '✅ ' : '❌ ') + (LC_TYPES[r.type] || ['',''])[0] + ' ' + r.q + (r.trap && !r.solved && LC_TRAPS[r.trap] ? ' · ' + LC_TRAPS[r.trap][0] : '')))),
+      el('div',{class:'lcbtns'}, el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ 5 more cases'), el('button',{class:'bigbtn ghost', onclick: () => lcHome()}, 'Logic Court home'))));
+  }
+  m.appendChild(w);
+  LC.view = 'done';
+}
+/* long-press word lookup inside Logic Court (English only, counted) */
+(function(){
+  let timer = null, tgt = null;
+  document.addEventListener('pointerdown', e => {
+    const w = e.target.closest && e.target.closest('#logic .lw'); if (!w) return;
+    tgt = w; clearTimeout(timer);
+    timer = setTimeout(() => {
+      const raw = tgt.dataset.w, k = norm(raw), d = (typeof DICT !== 'undefined' && (DICT[k] || DICT[raw.toLowerCase()])) || glossAnywhere(raw);
+      if (LC && LC.cur && !LC.cur.words.includes(k)) LC.cur.words.push(k);
+      toast(d && d.en ? '📒 ' + (d.word || k) + ': ' + d.en : '📒 ' + k + ': read the sentence again and guess!', 4000);
+      tgt.classList.add('looked');
+    }, 600);
+  });
+  ['pointerup','pointercancel','pointerleave'].forEach(ev => document.addEventListener(ev, () => clearTimeout(timer)));
+})();
+/* parent view */
+function parentLogic(b){
+  const st = lcState();
+  b.appendChild(el('h3',null,'⚖️ Logic Court'));
+  if (!st.placed && !st.total){ b.appendChild(el('div',{class:'muted'},'아직 기록 없음 (배치 테스트 전)')); return; }
+  b.appendChild(el('div',null, '현재 레벨: Lv ' + st.level + ' ' + LC_LEVELS[st.level] + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 최근 10건 중 해결 ' + st.winOk + '건 (8건이면 승급)'));
+  b.appendChild(el('div',null, '전체 ' + st.total + '건 중 해결 ' + st.solved + '건' + (st.total ? ' (' + Math.round(st.solved / st.total * 100) + '%)' : '') + ' · Rematch 대기 ' + Object.keys(st.rm).length + '건 (오늘 ' + st.due.length + '건)'));
+  const tb = el('table',{class:'ptable'}); tb.appendChild(el('tr',null, el('th',null,'유형'), el('th',null,'해결'), el('th',null,'이유 정답')));
+  Object.keys(st.byType).forEach(k => { const x = st.byType[k]; tb.appendChild(el('tr',null, el('td',null, (LC_TYPES[k] || ['',k])[1]), el('td',null, x.ok + ' / ' + x.n), el('td',null, x.reasonN ? x.reasonOk + ' / ' + x.reasonN : '-'))); });
+  b.appendChild(tb);
+  const tr = Object.entries(st.traps).sort((a, c) => c[1] - a[1]);
+  b.appendChild(el('h4',{style:'margin-top:.8em'},'함정별 오답'));
+  b.appendChild(el('div',null, tr.length ? tr.map(([k, v]) => (LC_TRAPS[k] ? LC_TRAPS[k][0] : k) + ' ' + v + '회').join(' · ') : '없음'));
+  const wl = st.recs.filter(r => r.words && r.words.length).length, tl = st.recs.filter(r => r.tts > 0).length;
+  b.appendChild(el('div',{class:'muted',style:'margin-top:.4em'}, '단어 확인을 쓴 문항 ' + wl + '건 · 읽어주기를 쓴 문항 ' + tl + '건 (영어 부담 참고용)'));
+  b.appendChild(el('h4',{style:'margin-top:.8em'},'Logic Talk'));
+  b.appendChild(el('div',null, st.talk.length ? st.talk.slice(-6).map(t => t.date + ' ' + (t.how === 'good' ? '✓' : '도움') + ' · ' + t.q).join('\n') : '아직 없음'));
+  const lvBox = el('div',{style:'margin-top:.8em'}, '부모: 레벨 직접 지정 ');
+  const sel = el('select',null); for (let i = 1; i <= 10; i++) sel.appendChild(el('option',{value:String(i)}, 'Lv ' + i)); sel.value = String(st.level);
+  lvBox.appendChild(sel); lvBox.appendChild(el('button',{class:'pbtn', onclick: () => { lcSave({id: 'lvset-' + Date.now(), mode: 'levelSet', level: Number(sel.value), date: todayKST(), at: new Date().toISOString()}); toast('레벨 변경: Lv ' + sel.value, 2500); setTimeout(() => renderParent(), 300); }}, '적용'));
+  b.appendChild(lvBox);
+}
+
 </script>
 </body>
 </html>
