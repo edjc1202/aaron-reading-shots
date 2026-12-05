@@ -347,6 +347,11 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .lctype{display:flex;justify-content:space-between;padding:.3em 0;border-bottom:1px solid #E4E4E7;font-weight:800}
 .lcplay{display:grid;grid-template-columns:55% 1fr;gap:1.2em;min-height:100%}
 .lcclues,.lcq{padding:1.2em 1.5em;overflow-y:auto}
+.lcpaper{background:#FFF3C4;border:2px dashed #C4922F;border-radius:.7em;padding:.5em .8em;margin-bottom:.7em;font-weight:900;color:#5E460F;font-size:1.05em}
+.lcrevrow{display:flex;justify-content:space-between;gap:1em;width:100%;text-align:left;padding:.45em .3em;border-bottom:1px solid #E4E4E7;font-weight:700;background:none;border-left:0;border-right:0;border-top:0;font-size:1em;cursor:pointer}
+.lcrevrow small{color:#6E6E73}
+.lcch{padding:.35em .6em;border-radius:.5em;margin:.2em 0;border:2px solid #E4E4E7;font-weight:700}
+.lcch.right{border-color:#2FA36B;background:#E8F7EF}.lcch.wrong{border-color:#C0392B;background:#FDECEA}
 .lcintro{font-weight:800;color:#6E6E73;margin-bottom:.6em}
 .lclines{padding-left:1.4em;font-size:1.25em;font-weight:800;line-height:1.5}
 .lclines li{margin:.25em 0;padding:.1em .3em;border-radius:.4em}
@@ -359,7 +364,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .lctable th,.lctable td{border:2px solid #E4E4E7;padding:.3em .6em;text-align:center;min-width:2.4em}
 .lctable th{background:#F4F4F5;color:#1C1C1E;text-align:center}
 .home-main{overflow-y:auto}
-.startwrap{padding:0 0 1em;gap:.7em}
+.startwrap{padding:0 0 1em;gap:1.05em}
 #homeMain:has(.startwrap){padding-top:.6em}
 .startwrap .modebtn{padding:.7em 1.6em}
 .startwrap .modebtn .mem{font-size:2.6em}
@@ -1154,12 +1159,12 @@ function renderHome(){
       wrap.appendChild(el('div',{class:'unlockline',style:'grid-column:1/-1;text-align:center;font-size:1.05em;font-weight:700;color:#856318;padding:.4em'},
         '🔒 Season ' + (cur + 1) + ' opens after Season ' + cur + ': Game ' + cs.made + '/' + cs.total + ' · Practice ' + cs.pdone + '/' + cs.ptotal + (teaserOpen(cur + 1) ? ' · 🎬 Trailer is open!' : ' · 🎬 Trailer at ' + teaserInfo().need + '/' + teaserInfo().tot)));
     }
-    try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
     const mrow = el('div',{class:'moderow'}); wrap.appendChild(mrow);
     mrow.appendChild(el('button',{class:'modebtn rr', onclick: () => openRR()},
       el('div',{class:'mem'},'🎬'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Review Room'), el('div',{class:'msmall'},'Watch your past shots again · ' + ng + (ng === 1 ? ' game' : ' games')))));
     mrow.appendChild(el('button',{class:'modebtn lib', onclick: openLibrary},
       el('div',{class:'mem'},'📚'), el('div',null, el('div',{class:'mbig'},'Library'), el('div',{class:'msmall'},'Read your passages like a book · ' + libraryList().length + (libraryList().length === 1 ? ' book' : ' books')))));
+    try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
     m.appendChild(wrap); return;
   }
 
@@ -3020,6 +3025,20 @@ function lcRematchItem(e){
   if (e.gen){ return Object.assign(LC_GENS[e.gen.t](e.gen.lv, e.gen.seed + 1000 * (e.n || 1)), {rmKey: e.key}); }
   const h = (typeof LC_HAND !== 'undefined' ? LC_HAND : []).find(x => 'h:' + x.id === e.key); return h ? Object.assign(lcFromHand(h), {rmKey: e.key}) : null;
 }
+const LC_NEXT = 'rs-lc-next';
+function lcDesc(it){ return it.gen ? {gen: it.gen} : {hand: String(it.key).replace(/^h:/, '')}; }
+function lcFromDesc(d){ try { if (d.gen) return LC_GENS[d.gen.t](d.gen.lv, d.gen.seed); const h = (typeof LC_HAND !== 'undefined' ? LC_HAND : []).find(x => x.id === d.hand); return h ? lcFromHand(h) : null; } catch(e){ return null; } }
+function lcFresh(st){
+  const items = [], lv = st.level, types = lcShuf(lcTypesAt(lv), Math.random); let i = 0;
+  while (items.length < 5 && i < 30){ const useLv = st.support && lv > 1 && (items.length % 2 === 1) ? lv - 1 : lv; const it = lcMake(types[i % types.length], useLv, st); i++; if (!items.some(x => x.key === it.key)) items.push(it); }
+  return items;
+}
+function lcNextGet(st, renew){
+  let c = null; try { c = JSON.parse(localStorage.getItem(LC_NEXT) || 'null'); } catch(e){}
+  if (!renew && c && c.level === st.level && Array.isArray(c.items) && c.items.length >= 5){ const its = c.items.map(lcFromDesc).filter(Boolean); if (its.length >= 5) return its; }
+  const its = lcFresh(st); try { localStorage.setItem(LC_NEXT, JSON.stringify({level: st.level, items: its.map(lcDesc), at: new Date().toISOString()})); } catch(e){}
+  return its;
+}
 function lcBuildSet(st, mode){
   const items = [];
   if (mode === 'placement'){
@@ -3028,14 +3047,8 @@ function lcBuildSet(st, mode){
   }
   if (mode === 'rematch'){ st.due.slice(0, 5).forEach(e => { const it = lcRematchItem(e); if (it) items.push(it); }); return items; }
   st.due.slice(0, 2).forEach(e => { const it = lcRematchItem(e); if (it){ it.fromRematch = true; items.push(it); } });
-  const lv = st.level, types = lcShuf(lcTypesAt(lv), Math.random);
-  let i = 0;
-  while (items.length < 5){
-    const useLv = st.support && lv > 1 && (items.length % 2 === 1) ? lv - 1 : lv;
-    const it = lcMake(types[i % types.length], useLv, st); i++;
-    if (!items.some(x => x.key === it.key)) items.push(it);
-    if (i > 30) break;
-  }
+  const nx = lcNextGet(st);
+  nx.slice(0, 5 - items.length).forEach(it => items.push(it));
   return items;
 }
 
@@ -3052,14 +3065,14 @@ function lcBtnHome(){
   return el('button',{class:'modebtn logic', onclick: () => openLogic()},
     el('div',{class:'mem'},'⚖️'),
     el('div',{class:'mtext'}, el('div',{class:'mbig'},'Logic Court'),
-      el('div',{class:'mstat'}, lab + (due ? ' · 🔁 Rematch ' + due : '') + (st.placed && !st.talkThisWeek ? ' · 🗣️ Talk' : '')),
+      el('div',{class:'mstat'}, lab + (due ? ' · 🔁 Rematch ' + due : '')),
       st.placed ? el('div',{class:'mbar'}, el('i',{style:'width:' + (st.level >= 10 ? 100 : Math.round(st.winOk / 8 * 100)) + '%'})) : null,
       el('div',{class:'msmall'}, prog)));
 }
 function openLogic(){ LC = {view: 'home'}; show('logic'); lcHome(); }
 function lcTop(title, right){
   const t = $('lcTop'); t.innerHTML = '';
-  t.appendChild(el('button',{class:'iconbtn', onclick: () => { if (LC && LC.view === 'play' && LC.idx < LC.items.length && !confirm('Leave this set? Cases you finished are saved.')) return; try { speechSynthesis.cancel(); } catch(e){} if (LC && LC.view !== 'home') { LC = {view:'home'}; lcHome(); } else { homeMode = 'start'; show('home'); renderHome(); } }}, LC && LC.view === 'play' ? '✕' : LC && LC.view === 'done' ? '← Logic Court' : '← Home'));
+  t.appendChild(el('button',{class:'iconbtn', onclick: () => { if (LC && LC.view === 'play' && LC.idx < LC.items.length && !confirm('Leave this set? Cases you finished are saved.')) return; try { speechSynthesis.cancel(); } catch(e){} if (LC && LC.view !== 'home') { LC = {view:'home'}; lcHome(); } else { homeMode = 'start'; show('home'); renderHome(); } }}, LC && LC.view === 'play' ? '✕' : LC && (LC.view === 'done' || String(LC.view).startsWith('review')) ? '← Logic Court' : '← Home'));
   t.appendChild(el('div',{class:'ptitle'}, title));
   t.appendChild(el('div',{style:'flex:1'}));
   (right || []).forEach(x => t.appendChild(x));
@@ -3086,15 +3099,8 @@ function lcHome(){
     st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup Lv ' + c.lv))) : null,
     el('div',{class:'lcbtns'},
       el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ Play 5 cases'),
-      st.due.length ? el('button',{class:'bigbtn', onclick: () => lcStart('rematch')}, '🔁 Rematch (' + st.due.length + ')') : null)));
-  const talkPrompt = lcTalkPrompt(st);
-  w.appendChild(el('div',{class:'card lccard talk'},
-    el('h3',null,'🗣️ Logic Talk with Dad' + (st.talkThisWeek ? ' · ✅ done this week' : ' · this week')),
-    el('p',{class:'lctalkq'}, talkPrompt.q),
-    el('div',{class:'muted'}, 'Say your answer out loud. Then say WHY. Dad asks: "How do you know?"'),
-    st.talkThisWeek ? null : el('div',{class:'lctalkbtns'},
-      el('button',{class:'pbtn', onclick: () => lcTalkDone(talkPrompt, 'good')}, '부모: 이유까지 잘 설명함 ✓'),
-      el('button',{class:'pbtn', style:'background:#6E6E73', onclick: () => lcTalkDone(talkPrompt, 'help')}, '부모: 도움 필요했음'))));
+      st.due.length ? el('button',{class:'bigbtn', onclick: () => lcStart('rematch')}, '🔁 Rematch (' + st.due.length + ')') : null,
+      st.total ? el('button',{class:'bigbtn ghost', onclick: () => lcReview()}, '📒 My Cases (' + st.total + ')') : null)));
   const tt = Object.keys(st.byType);
   if (tt.length){
     const s = el('div',{class:'card lccard'}, el('h3',null,'📊 Your case types'));
@@ -3117,6 +3123,7 @@ function lcStart(mode){
   const st = lcState();
   const items = lcBuildSet(st, mode);
   if (!items.length){ toast('Nothing to play here right now.', 2500); return; }
+  if (mode === 'set'){ try { localStorage.removeItem(LC_NEXT); } catch(e){} }
   LC = {view: 'play', mode, items, idx: 0, results: [], st, startLv: st.level};
   lcCase();
 }
@@ -3124,6 +3131,14 @@ function lcWordWrap(text, cls){
   const p = el('div',{class: cls || ''});
   String(text).split(/(\s+)/).forEach(tok => { if (/^\s+$/.test(tok) || !tok) p.appendChild(document.createTextNode(tok)); else p.appendChild(el('span',{class:'lw', 'data-w': tok}, tok)); });
   return p;
+}
+function lcPaperTip(it){
+  const n = (it.table && it.table.rows.length) || 0, L = it.lv;
+  if (it.type === 'whos' && L >= 3) return '✏️ Paper helps! Use the table below: tap ✕ for NO and ⭕ for YES. You can also draw the same table on paper.';
+  if (it.type === 'lineup' && (L >= 3 || (it.lines || []).length >= 3)) return '✏️ Get paper! Write the names in a line, one clue at a time. Put the biggest at the top.';
+  if (it.type === 'pattern' && L >= 5) return '✏️ Get paper! Write the numbers in a row and the jump between each pair (like +2, ×2).';
+  if ((it.type === 'canttell' || it.type === 'claim') && L >= 6 && (it.lines || []).length >= 3) return '✏️ Get paper! Draw an arrow for each rule (A → B), then follow the arrows.';
+  return null;
 }
 function lcCase(){
   const it = LC.items[LC.idx];
@@ -3137,6 +3152,7 @@ function lcCase(){
   const m = $('lcMain'); m.innerHTML = '';
   const grid = el('div',{class:'lcplay'});
   const left = el('div',{class:'card lcclues'});
+  const tip = lcPaperTip(it); if (tip) left.appendChild(el('div',{class:'lcpaper'}, tip));
   if (it.intro) left.appendChild(lcWordWrap(it.intro, 'lcintro'));
   const ol = el('ol',{class:'lclines' + (it.big ? ' big' : '')});
   (it.lines || []).forEach((ln, i) => { const li = el('li',{'data-i': String(i)}); li.appendChild(lcWordWrap(ln)); ol.appendChild(li); });
@@ -3238,6 +3254,54 @@ function lcSummary(){
   m.appendChild(w);
   LC.view = 'done';
 }
+/* ---- review: past cases (kid) and upcoming set (parent) ---- */
+function lcItemOf(r){ if (r.gen) return lcFromDesc({gen: r.gen}); if (String(r.key || '').startsWith('h:')) return lcFromDesc({hand: r.key.slice(2)}); return null; }
+function lcDetail(it, rec, ko){
+  const box = el('div',{class:'card lccard'});
+  if (!it){ box.appendChild(el('div',{class:'muted'}, ko ? '문항 내용을 찾을 수 없음' : 'This case cannot be shown.')); return box; }
+  const ty = LC_TYPES[it.type] || ['⚖️', it.type];
+  box.appendChild(el('h3',null, ty[0] + ' ' + ty[1] + ' · Lv ' + it.lv));
+  const tip = lcPaperTip(it); if (tip) box.appendChild(el('div',{class:'lcpaper'}, tip));
+  if (it.intro) box.appendChild(el('div',{class:'lcintro'}, it.intro));
+  const ol = el('ol',{class:'lclines' + (it.big ? ' big' : '')}); (it.lines || []).forEach(x => ol.appendChild(el('li',null, x))); box.appendChild(ol);
+  const qs = [[it.q, it.choices, lcAnsIdx(it), rec ? [rec.ans1, rec.ans2] : []]];
+  const rq = it.reason && it.reason.choices && it.reason.choices.length ? it.reason : null;
+  if (rq) qs.push(['🧠 ' + rq.q, rq.choices, lcAnsIdx(rq), rec && rec.reasonAsked ? [rec.reasonOk ? rq.choices[lcAnsIdx(rq)] : '__wrong__'] : []]);
+  qs.forEach(([q, ch, ai, picked]) => {
+    box.appendChild(el('div',{class:'lcqh',style:'margin-top:.6em'}, '❓ ' + q));
+    ch.forEach((c, i) => { const mine = picked.includes(c); box.appendChild(el('div',{class:'lcch' + (i === ai ? ' right' : mine ? ' wrong' : '')}, (i === ai ? '✅ ' : mine ? '❌ ' : '') + c + (mine ? (ko ? '  ← 동빈 선택' : '  ← your answer') : ''))); });
+    if (picked.includes('__wrong__')) box.appendChild(el('div',{class:'muted'}, ko ? '이유 단계에서 오답' : 'Your proof answer was not right.'));
+  });
+  if (it.explain) box.appendChild(el('div',{class:'lcexp',style:'margin-top:.6em'}, '📖 ' + it.explain));
+  return box;
+}
+function lcReview(){
+  LC = {view: 'review'};
+  lcTop('📒 My Cases');
+  const m = $('lcMain'); m.innerHTML = '';
+  const w = el('div',{class:'lcwrap'});
+  const recs = lcAll().filter(r => ['set','rematch','placement'].includes(r.mode)).reverse();
+  if (!recs.length){ w.appendChild(el('div',{class:'card lccard'}, 'No cases yet.')); m.appendChild(w); return; }
+  const card = el('div',{class:'card lccard'}, el('h3',null, 'Tap a case to see it again'));
+  let day = '';
+  recs.slice(0, 150).forEach(r => {
+    if (r.date !== day){ day = r.date; card.appendChild(el('div',{style:'margin-top:.6em;font-weight:900;color:#856318'}, '📅 ' + day)); }
+    const ty = LC_TYPES[r.type] || ['⚖️', r.type];
+    card.appendChild(el('button',{class:'lcrevrow', onclick: () => { LC = {view: 'reviewOne'}; lcTop('📒 My Cases'); const mm = $('lcMain'); mm.innerHTML = ''; const ww = el('div',{class:'lcwrap'}); ww.appendChild(el('button',{class:'bigbtn ghost', onclick: () => lcReview()}, '← Back to my cases')); ww.appendChild(lcDetail(lcItemOf(r), r, false)); mm.appendChild(ww); }},
+      el('span',null, (r.solved ? '✅ ' : '❌ ') + ty[0] + ' ' + (r.q || ty[1])), el('small',null, 'Lv ' + r.lv + (r.mode === 'rematch' ? ' · 🔁' : r.mode === 'placement' ? ' · placement' : ''))));
+  });
+  w.appendChild(card); m.appendChild(w);
+}
+function parentLogicPreview(b){
+  const st = lcState();
+  b.appendChild(el('h4',{style:'margin-top:1em'}, '다음 세트 미리보기 (Lv ' + st.level + ')'));
+  b.appendChild(el('div',{class:'muted'}, '동빈이가 다음에 "Play 5 cases"를 누르면 아래 문항이 그대로 출제됨. Rematch 기한이 된 문항(최대 2개)이 있으면 앞에 먼저 붙음.'));
+  const due = st.due.slice(0, 2).map(e => lcRematchItem(e)).filter(Boolean);
+  const nx = lcNextGet(st);
+  const list = due.map(x => Object.assign(x, {_rm: true})).concat(nx.slice(0, 5 - due.length));
+  list.forEach((it, i) => { const d = lcDetail(it, null, true); d.insertBefore(el('div',{style:'font-weight:900;color:#856318'}, (i + 1) + '번' + (it._rm ? ' · Rematch' : '')), d.firstChild); b.appendChild(d); });
+  b.appendChild(el('button',{class:'pbtn', style:'margin-top:.6em', onclick: () => { lcNextGet(st, true); renderParent(); }}, '🔄 다른 문항으로 새로 뽑기'));
+}
 /* long-press word lookup inside Logic Court (English only, counted) */
 (function(){
   let timer = null, tgt = null;
@@ -3268,12 +3332,11 @@ function parentLogic(b){
   b.appendChild(el('div',null, tr.length ? tr.map(([k, v]) => (LC_TRAPS[k] ? LC_TRAPS[k][0] : k) + ' ' + v + '회').join(' · ') : '없음'));
   const wl = st.recs.filter(r => r.words && r.words.length).length, tl = st.recs.filter(r => r.tts > 0).length;
   b.appendChild(el('div',{class:'muted',style:'margin-top:.4em'}, '단어 확인을 쓴 문항 ' + wl + '건 · 읽어주기를 쓴 문항 ' + tl + '건 (영어 부담 참고용)'));
-  b.appendChild(el('h4',{style:'margin-top:.8em'},'Logic Talk'));
-  b.appendChild(el('div',null, st.talk.length ? st.talk.slice(-6).map(t => t.date + ' ' + (t.how === 'good' ? '✓' : '도움') + ' · ' + t.q).join('\n') : '아직 없음'));
   const lvBox = el('div',{style:'margin-top:.8em'}, '부모: 레벨 직접 지정 ');
   const sel = el('select',null); for (let i = 1; i <= 10; i++) sel.appendChild(el('option',{value:String(i)}, 'Lv ' + i)); sel.value = String(st.level);
   lvBox.appendChild(sel); lvBox.appendChild(el('button',{class:'pbtn', onclick: () => { lcSave({id: 'lvset-' + Date.now(), mode: 'levelSet', level: Number(sel.value), date: todayKST(), at: new Date().toISOString()}); toast('레벨 변경: Lv ' + sel.value, 2500); setTimeout(() => renderParent(), 300); }}, '적용'));
   b.appendChild(lvBox);
+  parentLogicPreview(b);
 }
 
 </script>
