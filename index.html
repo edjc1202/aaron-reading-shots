@@ -1086,6 +1086,11 @@ function career(){
   return {pts, titles, rank: RANKS[r], rankIdx: r, next, toNext: next ? next[1] - pts : 0, passages: new Set(attempts.map(a => a.passageId)).size};
 }
 function seasonLocked(x){ return x > currentSeason(); }
+/* trailer: next season's titles show once the current season is 5 items from done (S2: 25 of 30). Ed 12/5 */
+const TEASER_LEFT = 5;
+function teaserInfo(){ const c = currentSeason(), st = seasonStats(c), tot = st.total + st.ptotal, done = st.made + st.pdone; return {c, done, need: Math.max(0, tot - TEASER_LEFT), tot}; }
+function teaserOpen(x){ const c = currentSeason(); if (x <= c) return true; if (x > c + 1) return false; const t = teaserInfo(); return t.done >= t.need; }
+function teaserMsg(){ const t = teaserInfo(); return '🎬 Season ' + (t.c + 1) + ' trailer opens at ' + t.need + ' / ' + t.tot + ' (now ' + t.done + ' / ' + t.tot + ')'; }
 function lockMsg(){ const c = currentSeason(), st = seasonStats(c); toast('🔒 Finish Season ' + c + ' first! (시즌 ' + c + '을 먼저 마치고 오세요) · Game ' + st.made + '/' + st.total + ' · Practice ' + st.pdone + '/' + st.ptotal, 4000); }
 function currentSeason(){ const ss = seasonList(); for (const s of ss){ if (!seasonStats(s).done) return s; } return ss[ss.length-1] || 1; }
 let viewSeason = null;
@@ -1147,7 +1152,7 @@ function renderHome(){
     const ng = attempts.length;
     if (seasonList().some(x => x > cur) || pracSeasons().some(x => x > cur)){
       wrap.appendChild(el('div',{class:'unlockline',style:'grid-column:1/-1;text-align:center;font-size:1.05em;font-weight:700;color:#856318;padding:.4em'},
-        '🔒 Season ' + (cur + 1) + ' opens after Season ' + cur + ': Game ' + cs.made + '/' + cs.total + ' · Practice ' + cs.pdone + '/' + cs.ptotal));
+        '🔒 Season ' + (cur + 1) + ' opens after Season ' + cur + ': Game ' + cs.made + '/' + cs.total + ' · Practice ' + cs.pdone + '/' + cs.ptotal + (teaserOpen(cur + 1) ? ' · 🎬 Trailer is open!' : ' · 🎬 Trailer at ' + teaserInfo().need + '/' + teaserInfo().tot)));
     }
     try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
     const mrow = el('div',{class:'moderow'}); wrap.appendChild(mrow);
@@ -1166,6 +1171,7 @@ function renderHome(){
     el('div',{class:'bline'}, '🏀 ' + st.made + ' / ' + st.total + ' tiles' + (st.reb ? ' · 💪 Rebounds ' + st.reb : '')),
     el('div',{class:'bbar'}, el('i',{style:'width:' + (st.total ? st.made/st.total*100 : 0) + '%'}))
   );
+  if (s > cur && !teaserOpen(s)) board.appendChild(el('div',{class:'bnote'}, teaserMsg()));
   if (s > cur) board.appendChild(el('div',{class:'bnote'}, '🔒 Season ' + s + ' opens when Season ' + cur + ' is done (Game ' + seasonStats(cur).made + '/' + seasonStats(cur).total + ' · Practice ' + seasonStats(cur).pdone + '/' + seasonStats(cur).ptotal + ')'));
   else if (st.gameDone && !st.done) board.appendChild(el('div',{class:'bnote'}, '🏀 All Game tiles made! Finish Practice (' + st.pdone + '/' + st.ptotal + ') to win Season ' + s + '.'));
   if (st.done) board.appendChild(el('div',{class:'bnote'}, '🏆 Season ' + s + ' champion! ' + (seasonList().some(x => x > s) ? 'Season ' + (s+1) + ' is open.' : 'Dad is making Season ' + (s+1) + '.')));
@@ -1176,10 +1182,10 @@ function renderHome(){
     const d = LEVELS[L];
     const tiles = el('div',{class:'trow'});
     row.forEach(p => {
-      const locked = p.status === 'draft' && !p._approved, sl = s > cur;
-      const t = tileState(p.id), sym = locked ? ['🔒','Coming soon'] : sl ? ['🔒','Locked'] : TILE[t.state], tp = topicOf(p);
+      const locked = p.status === 'draft' && !p._approved, sl = s > cur, hid = sl && !teaserOpen(s);
+      const t = tileState(p.id), sym = locked ? ['🔒','Coming soon'] : hid ? ['🎬','Trailer soon'] : sl ? ['🔒','Locked'] : TILE[t.state], tp = topicOf(p);
       tiles.appendChild(el('button',{class:'tile ' + (locked || sl ? 'locked' : t.state), disabled: locked, onclick:()=>{ if (sl){ lockMsg(); return; } practiceMode = false; startPlay(p); }},
-        el('div',{class:'ttl'}, el('span',{class:'tcat'}, '(' + tp[2] + ')'), ' ' + (p.short || p.title)),
+        el('div',{class:'ttl'}, el('span',{class:'tcat'}, hid ? '(?)' : '(' + tp[2] + ')'), ' ' + (hid ? '? ? ?' : (p.short || p.title))),
         el('div',{class:'tst'}, sym[0] + ' ' + sym[1] + (t.best && !locked ? ' · ' + t.best.correct + '/5' : ''))));
     });
     map.appendChild(el('div',{class:'lrow'}, el('div',{class:'llab',style:'color:' + d.color}, d.em + ' ' + d.en, el('small',null, d.lex)), tiles));
@@ -1232,6 +1238,7 @@ function renderPick(){
   const pss = pracSeasons();
   if (pss.length > 1) m.appendChild(el('div',{class:'rrtabs'}, pss.map(x => el('button',{class:'rrtab' + (((pracView && pss.includes(pracView)) ? pracView : practiceSeason()) === x ? ' on' : ''), onclick:()=>{ pracView = x; pickTopic = null; renderPick(); }}, 'Season ' + x + (seasonLocked(x) ? ' 🔒' : '')))));
   m.appendChild(el('div',{class:'practice on'}, '🏋️ Practice · Season ' + ((pracView && pss.includes(pracView)) ? pracView : practiceSeason()) + ' practice passages. Scores are not recorded, only a ✔ for finished passages.'));
+  { const vs = (pracView && pss.includes(pracView)) ? pracView : practiceSeason(); if (seasonLocked(vs) && !teaserOpen(vs)){ m.appendChild(el('div',{class:'card',style:'padding:1.2em 1.5em;font-weight:800;font-size:1.2em;text-align:center'}, teaserMsg())); return; } }
   if (!pickLevel) return;
   const d = LEVELS[pickLevel], list = pool().filter(p => lvlOf(p) === pickLevel);
   m.appendChild(el('h2',{class:'pickh'}, '② Pick a topic for your ' + d.en));
@@ -2818,7 +2825,7 @@ const LC_TRAPS = {
   step:['🪜 Missed-Step Trap','You needed one more step to get there.']
 };
 const LC_OB = 'rs-logic-outbox';
-let lcRecs = {}, LC = null, lcReady = false;
+let lcRecs = {}, LC = null, lcReady = false, lcServer = new Set();
 function lcObGet(){ try { return JSON.parse(localStorage.getItem(LC_OB) || '{}') || {}; } catch(e){ return {}; } }
 function lcObSet(o){ try { localStorage.setItem(LC_OB, JSON.stringify(o)); } catch(e){} }
 function lcAll(){ const o = Object.assign({}, lcRecs), pend = lcObGet(); Object.keys(pend).forEach(k => { if (!o[k]) o[k] = pend[k]; }); return Object.values(o).sort((a,b) => (a.at || '').localeCompare(b.at || '')); }
@@ -2828,13 +2835,13 @@ async function lcSave(rec){
   try { await Promise.race([db.doc('logic/' + rec.id).set(rec), new Promise((_, rj) => setTimeout(() => rj(new Error('unavailable')), 12000))]); const p2 = lcObGet(); delete p2[rec.id]; lcObSet(p2); return true; }
   catch(e){ try { logErr('logic', e); } catch(_){} return false; }
 }
-async function lcFlush(){ const pend = lcObGet(); for (const k of Object.keys(pend)){ if (lcRecs[k] && !pend[k]._force) { const p2 = lcObGet(); delete p2[k]; lcObSet(p2); continue; } await lcSave(pend[k]); } }
+async function lcFlush(){ const pend = lcObGet(); for (const k of Object.keys(pend)){ if (lcServer.has(k)) { const p2 = lcObGet(); delete p2[k]; lcObSet(p2); continue; } await lcSave(pend[k]); } }
 setInterval(() => { if (Object.keys(lcObGet()).length) lcFlush(); }, 30000);
 function lcListen(){
   if (!db) return;
   db.collection('logic').onSnapshot(s => {
     lcRecs = {}; s.docs.forEach(d => lcRecs[d.id] = d.data());
-    if (!s.metadata.fromCache){ lcReady = true; const pend = lcObGet(), left = {}; Object.keys(pend).forEach(k => { if (!lcRecs[k]) left[k] = pend[k]; }); lcObSet(left); }
+    if (!s.metadata.fromCache){ lcReady = true; lcServer = new Set(s.docs.map(d => d.id)); const pend = lcObGet(), left = {}; Object.keys(pend).forEach(k => { if (!lcRecs[k]) left[k] = pend[k]; }); lcObSet(left); }
     try { if ($('logic').classList.contains('on') && LC && LC.view === 'home') lcHome(); } catch(e){}
     try { refresh(); } catch(e){}
   }, () => {});
