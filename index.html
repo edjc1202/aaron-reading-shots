@@ -364,7 +364,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .lctable th,.lctable td{border:2px solid #E4E4E7;padding:.3em .6em;text-align:center;min-width:2.4em}
 .lctable th{background:#F4F4F5;color:#1C1C1E;text-align:center}
 .home-main{overflow-y:auto}
-.startwrap{padding:0 0 1em;gap:1.05em}
+.startwrap{padding:0 0 1em;gap:2.1em}
 #homeMain:has(.startwrap){padding-top:.6em}
 .startwrap .modebtn{padding:.7em 1.6em}
 .startwrap .modebtn .mem{font-size:2.6em}
@@ -571,7 +571,12 @@ table.box tr.rush td{color:#B5651D}
 .tile .tst{font-size:.62em;font-weight:900;margin-top:.25em;opacity:.8}
 .tile.made{background:rgba(242,140,40,.28);border-color:var(--orange)}
 .tile.rebound{background:rgba(47,163,107,.3);border-color:var(--green)}
-.tile.chance{background:rgba(255,216,77,.18);border-color:var(--yellow)}
+.tile.chance{background:rgba(255,216,77,.35);border-color:#E0A800;border-width:4px;animation:rbpulse 1.6s ease-in-out infinite}
+@keyframes rbpulse{0%,100%{box-shadow:0 0 0 0 rgba(224,168,0,.55)}50%{box-shadow:0 0 0 .45em rgba(224,168,0,0)}}
+.rbline{width:min(34em,92%);display:flex;flex-direction:column;align-items:flex-start;gap:.15em;padding:.6em 1.2em;border-radius:1em;border:3px solid #E0A800;background:#FFF3C4;color:#5E460F;cursor:pointer;text-align:left;animation:rbpulse 1.6s ease-in-out infinite}
+.rbline b{font-size:1.4em;color:#1C1C1E}
+.rbline span{font-weight:800;font-size:1.05em}
+.rbtip{margin:.6em auto;max-width:40em;padding:.6em .9em;border-radius:.7em;background:#FFF3C4;border:2px dashed #C4922F;color:#5E460F;font-weight:800}
 .tile.locked{opacity:.4}
 .legend2{margin-top:.8em;font-size:.72em;font-weight:800;opacity:.75}
 .toast{position:absolute;left:50%;bottom:2em;transform:translateX(-50%);background:var(--navy);color:#fff;padding:.7em 1.4em;border-radius:.8em;font-weight:800;display:none;z-index:9}
@@ -1157,6 +1162,10 @@ function renderHome(){
     const mbar = (n, t) => el('div',{class:'mbar'}, el('i',{style:'width:' + (t ? Math.round(n/t*100) : 0) + '%'}));
     wrap.appendChild(el('button',{class:'modebtn game', onclick:()=>{ homeMode = 'game'; practiceMode = false; renderHome(); }},
       el('div',{class:'mem'},'🏀'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Game'), el('div',{class:'mstat'}, 'Season ' + cur + ' · ' + cs.pts + ' PTS · 🏀 ' + cs.made + ' / ' + cs.total + ' tiles'), mbar(cs.made, cs.total), el('div',{class:'msmall'}, cr.rank[2] + ' ' + cr.rank[0] + ' · Career ' + cr.pts + ' PTS' + (cr.titles ? ' · 🏆×' + cr.titles : '') + (cr.next ? ' · ' + cr.toNext + ' to ' + cr.next[0] : '')))));
+    try { const ch = cs.all.filter(p => tileState(p.id).state === 'chance');
+      if (ch.length) wrap.appendChild(el('button',{class:'rbline', onclick:()=>{ viewSeason = cur; homeMode = 'game'; practiceMode = false; renderHome(); }},
+        el('b',null,'🔁 Rebound chance: ' + ch.length + (ch.length === 1 ? ' tile' : ' tiles')),
+        el('span',null, ch.map(p => p.short || p.title).slice(0, 3).join(' · ') + (ch.length > 3 ? ' …' : '') + '  →  Tap to try again!'))); } catch(e){}
     wrap.appendChild(el('button',{class:'modebtn prac', onclick:()=>{ practiceMode = true; openPick(); }},
       el('div',{class:'mem'},'🏋️'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Practice'), el('div',{class:'mstat'}, 'Season ' + practiceSeason() + ' · ✔ ' + pd + ' / ' + pl.length + ' done'), mbar(pd, pl.length), el('div',{class:'msmall'},'Pick any shot & topic · scores not recorded'))));
     const ng = attempts.length;
@@ -2024,12 +2033,13 @@ function renderResult(r, state, code){
     const ts = TILE[r.tileAfter] || TILE.chance;
     const big = r.tileAfter === 'rebound' && r.tileBefore === 'chance' ? '💪 REBOUND! You came back and made it!'
       : r.tileAfter === 'made' && r.tileBefore === 'open' ? '🏀 Made! Tile conquered!'
-      : r.tileAfter === 'chance' ? '🔁 Rebound chance! You can try this tile again.'
+      : r.tileAfter === 'chance' ? '🔁 Rebound chance! This tile is waiting for you on the map.'
       : head;
     c.appendChild(el('div',{class:'rhead'}, big));
     c.appendChild(el('div',{class:'bscore',style:'justify-content:center'}, el('b',null,'+' + r.points), el('span',null,'  →  Season ' + r.season + ': ' + r.seasonPtsAfter + ' PTS')));
     if (r.tileBefore === 'made' || r.tileBefore === 'rebound') c.appendChild(el('div',{class:'muted',style:'font-weight:800'}, 'This tile was already conquered. Only your best score counts for the season.'));
-    else if (r.tileBefore === 'chance' && r.tileAfter === 'chance') c.appendChild(el('div',{class:'muted',style:'font-weight:800'}, 'Only your best score on a tile counts for the season. Keep trying!'));
+    if (r.tileAfter === 'chance') c.appendChild(el('div',{class:'rbtip'}, '💡 How to rebound: read the passage again slowly, check the proof sentences, then tap the 🔁 yellow tile on the map. Make 4 of 5 to turn it into 💪 Rebound!'));
+    if (r.tileBefore === 'chance' && r.tileAfter === 'chance') c.appendChild(el('div',{class:'muted',style:'font-weight:800'}, 'Only your best score on a tile counts for the season. Keep trying!'));
   } else c.appendChild(el('div',{class:'rhead'}, head));
   c.appendChild(el('div',{class:'rgrid'},
     el('div',{class:'stat'}, el('b',null, r.correct + ' / ' + r.total), el('span',null,'Shots made')),
