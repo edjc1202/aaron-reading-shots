@@ -572,6 +572,9 @@ table.box tr.rush td{color:#B5651D}
 .tile.made{background:rgba(242,140,40,.28);border-color:var(--orange)}
 .tile.rebound{background:rgba(47,163,107,.3);border-color:var(--green)}
 .tile.chance{background:rgba(255,216,77,.35);border-color:#E0A800;border-width:4px;animation:rbpulse 1.6s ease-in-out infinite}
+
+.tile.chance.wait{animation:none;background:rgba(255,216,77,.15);border-style:dashed;border-width:3px;opacity:.85}
+.rbline.wait{animation:none;background:#FFF8E1;border-style:dashed}
 @keyframes rbpulse{0%,100%{box-shadow:0 0 0 0 rgba(224,168,0,.55)}50%{box-shadow:0 0 0 .45em rgba(224,168,0,0)}}
 .rbline{width:min(34em,92%);display:flex;flex-direction:column;align-items:flex-start;gap:.15em;padding:.6em 1.2em;border-radius:1em;border:3px solid #E0A800;background:#FFF3C4;color:#5E460F;cursor:pointer;text-align:left;animation:rbpulse 1.6s ease-in-out infinite}
 .rbline b{font-size:1.4em;color:#1C1C1E}
@@ -1105,6 +1108,9 @@ const TEASER_LEFT = 5;
 function teaserInfo(){ const c = currentSeason(), st = seasonStats(c), tot = st.total + st.ptotal, done = st.made + st.pdone; return {c, done, need: Math.max(0, tot - TEASER_LEFT), tot}; }
 function teaserOpen(x){ const c = currentSeason(); if (x <= c) return true; if (x > c + 1) return false; const t = teaserInfo(); return t.done >= t.need; }
 function teaserMsg(){ const t = teaserInfo(); return '🎬 Season ' + (t.c + 1) + ' trailer opens at ' + t.need + ' / ' + t.tot + ' (now ' + t.done + ' / ' + t.tot + ')'; }
+function rbDay(iso){ try { return new Date(new Date(iso).getTime() + 9*3600*1000).toISOString().slice(0,10); } catch(e){ return ''; } }
+function rbWait(pid){ const t = tileState(pid); if (t.state !== 'chance') return false; const at = attempts.filter(a => a.passageId === pid); const last = at.reduce((m, a) => String(a.startedAt || '') > m ? String(a.startedAt || '') : m, ''); return !!last && rbDay(last) >= todayKST(); }
+function rbWaitMsg(){ toast('⏳ Rebound tomorrow! Read the passage again today (Library), then come back tomorrow. (내일 다시 도전할 수 있어요)', 4000); }
 function lockMsg(){ const c = currentSeason(), st = seasonStats(c); toast('🔒 Finish Season ' + c + ' first! (시즌 ' + c + '을 먼저 마치고 오세요) · Game ' + st.made + '/' + st.total + ' · Practice ' + st.pdone + '/' + st.ptotal, 4000); }
 function currentSeason(){ const ss = seasonList(); for (const s of ss){ if (!seasonStats(s).done) return s; } return ss[ss.length-1] || 1; }
 let viewSeason = null;
@@ -1163,9 +1169,13 @@ function renderHome(){
     wrap.appendChild(el('button',{class:'modebtn game', onclick:()=>{ homeMode = 'game'; practiceMode = false; renderHome(); }},
       el('div',{class:'mem'},'🏀'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Game'), el('div',{class:'mstat'}, 'Season ' + cur + ' · ' + cs.pts + ' PTS · 🏀 ' + cs.made + ' / ' + cs.total + ' tiles'), mbar(cs.made, cs.total), el('div',{class:'msmall'}, cr.rank[2] + ' ' + cr.rank[0] + ' · Career ' + cr.pts + ' PTS' + (cr.titles ? ' · 🏆×' + cr.titles : '') + (cr.next ? ' · ' + cr.toNext + ' to ' + cr.next[0] : '')))));
     try { const ch = cs.all.filter(p => tileState(p.id).state === 'chance');
-      if (ch.length) wrap.appendChild(el('button',{class:'rbline', onclick:()=>{ viewSeason = cur; homeMode = 'game'; practiceMode = false; renderHome(); }},
-        el('b',null,'🔁 Rebound chance: ' + ch.length + (ch.length === 1 ? ' tile' : ' tiles')),
-        el('span',null, ch.map(p => p.short || p.title).slice(0, 3).join(' · ') + (ch.length > 3 ? ' …' : '') + '  →  Tap to try again!'))); } catch(e){}
+      const rdy = ch.filter(p => !rbWait(p.id)), wtl = ch.filter(p => rbWait(p.id));
+      if (rdy.length) wrap.appendChild(el('button',{class:'rbline', onclick:()=>{ viewSeason = cur; homeMode = 'game'; practiceMode = false; renderHome(); }},
+        el('b',null,'🔁 Rebound chance: ' + rdy.length + (rdy.length === 1 ? ' tile' : ' tiles')),
+        el('span',null, rdy.map(p => p.short || p.title).slice(0, 3).join(' · ') + (rdy.length > 3 ? ' …' : '') + '  →  Tap to try again!' + (wtl.length ? '  (⏳ ' + wtl.length + ' more tomorrow)' : ''))));
+      else if (wtl.length) wrap.appendChild(el('button',{class:'rbline wait', onclick:()=> rbWaitMsg()},
+        el('b',null,'⏳ Rebound tomorrow: ' + wtl.length + (wtl.length === 1 ? ' tile' : ' tiles')),
+        el('span',null, wtl.map(p => p.short || p.title).slice(0, 3).join(' · ') + (wtl.length > 3 ? ' …' : '') + '  →  Read it again today in the Library!'))); } catch(e){}
     wrap.appendChild(el('button',{class:'modebtn prac', onclick:()=>{ practiceMode = true; openPick(); }},
       el('div',{class:'mem'},'🏋️'), el('div',{class:'mtext'}, el('div',{class:'mbig'},'Practice'), el('div',{class:'mstat'}, 'Season ' + practiceSeason() + ' · ✔ ' + pd + ' / ' + pl.length + ' done'), mbar(pd, pl.length), el('div',{class:'msmall'},'Pick any shot & topic · scores not recorded'))));
     const ng = attempts.length;
@@ -1202,15 +1212,15 @@ function renderHome(){
     const tiles = el('div',{class:'trow'});
     row.forEach(p => {
       const locked = p.status === 'draft' && !p._approved, sl = s > cur, hid = sl && !teaserOpen(s);
-      const t = tileState(p.id), sym = locked ? ['🔒','Coming soon'] : hid ? ['🎬','Trailer soon'] : sl ? ['🔒','Locked'] : TILE[t.state], tp = topicOf(p);
-      tiles.appendChild(el('button',{class:'tile ' + (locked || sl ? 'locked' : t.state), disabled: locked, onclick:()=>{ if (sl){ lockMsg(); return; } practiceMode = false; startPlay(p); }},
+      const t = tileState(p.id), wt = !sl && !locked && rbWait(p.id), sym = locked ? ['🔒','Coming soon'] : hid ? ['🎬','Trailer soon'] : sl ? ['🔒','Locked'] : wt ? ['⏳','Rebound tomorrow'] : TILE[t.state], tp = topicOf(p);
+      tiles.appendChild(el('button',{class:'tile ' + (locked || sl ? 'locked' : t.state + (wt ? ' wait' : '')), disabled: locked, onclick:()=>{ if (sl){ lockMsg(); return; } if (wt){ rbWaitMsg(); return; } practiceMode = false; startPlay(p); }},
         el('div',{class:'ttl'}, el('span',{class:'tcat'}, hid ? '(?)' : '(' + tp[2] + ')'), ' ' + (hid ? '? ? ?' : (p.short || p.title))),
         el('div',{class:'tst'}, sym[0] + ' ' + sym[1] + (t.best && !locked ? ' · ' + t.best.correct + '/5' : ''))));
     });
     map.appendChild(el('div',{class:'lrow'}, el('div',{class:'llab',style:'color:' + d.color}, d.em + ' ' + d.en, el('small',null, d.lex)), tiles));
   });
   board.appendChild(map);
-  board.appendChild(el('div',{class:'legend2'}, '⬜ Open · 🏀 Made (4+ of 5) · 🔁 Rebound chance · 💪 Rebound · 🔒 Coming soon'));
+  board.appendChild(el('div',{class:'legend2'}, '⬜ Open · 🏀 Made (4+ of 5) · ⏳ Rebound tomorrow · 🔁 Rebound chance · 💪 Rebound · 🔒 Coming soon'));
   left.appendChild(el('button',{class:'iconbtn backhome', onclick:()=>{ homeMode = 'start'; renderHome(); }}, '← Home'));
   left.appendChild(board);
 
@@ -2033,12 +2043,12 @@ function renderResult(r, state, code){
     const ts = TILE[r.tileAfter] || TILE.chance;
     const big = r.tileAfter === 'rebound' && r.tileBefore === 'chance' ? '💪 REBOUND! You came back and made it!'
       : r.tileAfter === 'made' && r.tileBefore === 'open' ? '🏀 Made! Tile conquered!'
-      : r.tileAfter === 'chance' ? '🔁 Rebound chance! This tile is waiting for you on the map.'
+      : r.tileAfter === 'chance' ? '🔁 Rebound chance tomorrow! This tile will wait for you.'
       : head;
     c.appendChild(el('div',{class:'rhead'}, big));
     c.appendChild(el('div',{class:'bscore',style:'justify-content:center'}, el('b',null,'+' + r.points), el('span',null,'  →  Season ' + r.season + ': ' + r.seasonPtsAfter + ' PTS')));
     if (r.tileBefore === 'made' || r.tileBefore === 'rebound') c.appendChild(el('div',{class:'muted',style:'font-weight:800'}, 'This tile was already conquered. Only your best score counts for the season.'));
-    if (r.tileAfter === 'chance') c.appendChild(el('div',{class:'rbtip'}, '💡 How to rebound: read the passage again slowly, check the proof sentences, then tap the 🔁 yellow tile on the map. Make 4 of 5 to turn it into 💪 Rebound!'));
+    if (r.tileAfter === 'chance') c.appendChild(el('div',{class:'rbtip'}, '💡 How to rebound: today, read the passage again slowly in the 📚 Library and look at the proof sentences. Tomorrow, tap the 🔁 yellow tile on the map. Make 4 of 5 to turn it into 💪 Rebound!'));
     if (r.tileBefore === 'chance' && r.tileAfter === 'chance') c.appendChild(el('div',{class:'muted',style:'font-weight:800'}, 'Only your best score on a tile counts for the season. Keep trying!'));
   } else c.appendChild(el('div',{class:'rhead'}, head));
   c.appendChild(el('div',{class:'rgrid'},
