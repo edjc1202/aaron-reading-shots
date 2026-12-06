@@ -576,6 +576,10 @@ table.box tr.rush td{color:#B5651D}
 .legend2{margin-top:.8em;font-size:.72em;font-weight:800;opacity:.75}
 .toast{position:absolute;left:50%;bottom:2em;transform:translateX(-50%);background:var(--navy);color:#fff;padding:.7em 1.4em;border-radius:.8em;font-weight:800;display:none;z-index:9}
 body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
+.rankbadge{display:inline-flex;flex-direction:column;align-items:flex-start;vertical-align:middle;margin-left:.5em;padding:.15em .7em .2em;border-radius:.6em;background:#FFD54A;color:#1C1C1E;border:3px solid #fff;box-shadow:0 0 0 2px #C4922F;line-height:1.05}
+.home-top h1 .rankbadge,.rankbadge b{color:#1C1C1E}
+.rankbadge b{font-size:.62em;letter-spacing:.04em}
+.rankbadge small{font-size:.32em;font-weight:800;color:#5E460F}
 </style>
 </head>
 <body>
@@ -584,7 +588,7 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 <section id="home" class="view on">
   <div class="home-top">
     <div>
-      <h1>Aaron's <span>Reading Shots</span> 🏀</h1>
+      <h1>Aaron's <span>Reading Shots</span> 🏀 <span id="rankBadge" class="rankbadge" style="display:none"></span></h1>
       <div class="sub">Look → Think → Shoot → Check. Make every tile on the season map!</div>
     </div>
     <div class="sp"></div>
@@ -1137,6 +1141,7 @@ function renderHome(){
     if (canWrite === false) wrap.appendChild(el('div',{class:'wwarn'}, '⚠️ This sign-in can\'t save Game shots. Sign in to claude.ai with Dad\'s account.'));
     const qn = obGet().length; if (qn) wrap.appendChild(el('div',{class:'wwarn'}, '📥 ' + qn + ' shot(s) waiting to upload. They will upload when the connection is back.'));
     const cr = career();
+    try { const rb = $('rankBadge'); if (rb){ rb.innerHTML = ''; rb.appendChild(el('b',null, cr.rank[2] + ' ' + cr.rank[0].toUpperCase())); rb.appendChild(el('small',null, cr.pts + ' PTS' + (cr.next ? ' · ' + cr.toNext + ' to ' + cr.next[2] + ' ' + cr.next[0] : ''))); rb.style.display = ''; } } catch(e){}
     const raf = el('div',{class:'rafters'});
     const lg = {};
     seasonList().filter(x => x <= cur).forEach(x => (lg[seasonLeague(x)] = lg[seasonLeague(x)] || []).push(x));
