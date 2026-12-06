@@ -1,5 +1,224 @@
 [
  {
+  "id": "S3-G1-00",
+  "title": "Guam: Where America's Day Begins",
+  "short": "Guam",
+  "topic": "country",
+  "level": 1,
+  "paragraphs": [
+   [
+    "Guam is a small island in the western Pacific Ocean.",
+    "It is about four hours away from Korea by plane.",
+    "The island is only about 48 kilometers long, so you can drive around it in one day.",
+    "The island is warm all year, so people can swim even in December.",
+    "Guam belongs to the United States, but it is very far from the mainland."
+   ],
+   [
+    "Guam has a famous saying: \"Where America's Day Begins.\"",
+    "This is because Guam is west of the International Date Line.",
+    "The sun rises there before it rises anywhere else in America.",
+    "So when it is still Christmas Eve in New York, it is already Christmas morning in Guam."
+   ],
+   [
+    "The first people on Guam are called the Chamorro.",
+    "They came by boat more than 3,500 years ago.",
+    "They built their houses on top of tall stone pillars called latte stones.",
+    "Each latte stone has a round cap on top, like a big stone mushroom.",
+    "Latte stones are found only in the Mariana Islands, so they are a symbol of Guam.",
+    "Chamorro people still say \"Hafa Adai\" to greet their friends."
+   ],
+   [
+    "Today, many families visit Guam for its blue sea.",
+    "Tumon Bay has white sand, calm water, and bright coral reefs.",
+    "Visitors can snorkel and watch colorful fish swim right next to them.",
+    "Many tall hotels stand in a long line along the bay.",
+    "In the evening, people walk on the beach and watch the sun go down over the sea.",
+    "If you visit, try saying \"Hafa Adai\" to the people you meet!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Guam is a cold island where people ski in December.",
+     "Guam is a warm U.S. island with old Chamorro culture and a beautiful sea.",
+     "Guam is the biggest state in the United States.",
+     "Guam is famous only for its tall hotels."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage talks about Guam's warm weather, its saying, the Chamorro people and latte stones, and Tumon Bay."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did the Chamorro people build their houses on?",
+    "choices": [
+     "On boats in the bay",
+     "On coral reefs",
+     "On tall stone pillars called latte stones",
+     "On top of tall hotels"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "Paragraph 3 says the Chamorro built their houses on top of tall stone pillars called latte stones."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT true about Guam?",
+    "choices": [
+     "It is about four hours from Korea by plane.",
+     "It belongs to the United States.",
+     "It is warm all year.",
+     "It is east of the International Date Line."
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "Paragraph 2 says Guam is WEST of the International Date Line, not east."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why is Guam called the place \"Where America's Day Begins\"?",
+    "choices": [
+     "Because the sun rises in Guam before anywhere else in America, since it is west of the Date Line",
+     "Because people in Guam wake up very early",
+     "Because Guam has the most hotels in America",
+     "Because Guam is the closest island to New York"
+    ],
+    "answer": 0,
+    "evidence": [
+     7,
+     8
+    ],
+    "explain": "Paragraph 2 says Guam is west of the International Date Line, so the sun rises there first in all of America. That is why a new day starts in Guam first."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"symbol\" in paragraph 3?",
+    "choices": [
+     "a sign that stands for something",
+     "a kind of food",
+     "a loud noise",
+     "a small boat"
+    ],
+    "answer": 0,
+    "evidence": [
+     14
+    ],
+    "explain": "A symbol is a sign or picture that stands for something. Latte stones stand for Guam.",
+    "target": [
+     "symbol"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "island",
+    "forms": [
+     "island",
+     "islands"
+    ],
+    "pos": "noun",
+    "en": "An island is land with water all around it.",
+    "ko": "섬"
+   },
+   {
+    "word": "mainland",
+    "forms": [
+     "mainland"
+    ],
+    "pos": "noun",
+    "en": "The mainland is the main, biggest part of a country.",
+    "ko": "본토"
+   },
+   {
+    "word": "date line",
+    "forms": [
+     "Date Line"
+    ],
+    "pos": "noun",
+    "en": "The International Date Line is a pretend line on the map where the date changes.",
+    "ko": "날짜변경선"
+   },
+   {
+    "word": "pillar",
+    "forms": [
+     "pillars",
+     "pillar"
+    ],
+    "pos": "noun",
+    "en": "A pillar is a tall, strong post that holds something up.",
+    "ko": "기둥"
+   },
+   {
+    "word": "symbol",
+    "forms": [
+     "symbol"
+    ],
+    "pos": "noun",
+    "en": "A symbol is a sign that stands for something.",
+    "ko": "상징"
+   },
+   {
+    "word": "greet",
+    "forms": [
+     "greet"
+    ],
+    "pos": "verb",
+    "en": "To greet means to say hello to someone.",
+    "ko": "인사하다"
+   },
+   {
+    "word": "coral reef",
+    "forms": [
+     "coral reefs"
+    ],
+    "pos": "noun",
+    "en": "A coral reef is a rocky place in the sea made by tiny sea animals.",
+    "ko": "산호초"
+   },
+   {
+    "word": "snorkel",
+    "forms": [
+     "snorkel"
+    ],
+    "pos": "verb",
+    "en": "To snorkel means to swim with a mask and a breathing tube to look under the water.",
+    "ko": "스노클링하다"
+   }
+  ],
+  "summary": "Guam is a warm U.S. island in the western Pacific, about four hours from Korea. Because it is west of the International Date Line, America's day begins there. The Chamorro people built houses on latte stones, and today visitors enjoy the coral reefs of Tumon Bay.",
+  "factNotes": [
+   "Guam: U.S. territory, western Pacific, motto 'Where America's Day Begins' (west of the Date Line) -> https://en.wikipedia.org/wiki/Guam",
+   "About four hours by plane from Japan and major Asian cities -> https://www.nationthailand.com/business/30389043",
+   "Chamorros settled over 3,500 years ago by boat -> https://kids.nationalgeographic.com/geography/u-s-states-and-territories/article/guam",
+   "Latte stones: pillars with capstone, found only in the Mariana Islands; Hafa Adai greeting -> https://kids.kiddle.co/Guam",
+   "Guam about 30 miles (48 km) long -> https://www.britannica.com/place/Guam",
+   "Christmas Eve NY vs Christmas morning Guam: Guam UTC+10 is 15 hours ahead of New York (EST) -> computed"
+  ],
+  "season": 3,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-06",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (Ed 소재 메모 2026-12-06)"
+ },
+ {
   "id": "S3-G1-01",
   "title": "Why Muscles Love a Good Stretch",
   "short": "Stretch It Out",
@@ -1597,41 +1816,39 @@
   "source": "Claude 작성"
  },
  {
-  "id": "S3-G1-09",
-  "title": "The Orange Bridge Called Golden Gate",
-  "short": "Golden Gate Bridge",
-  "topic": "country",
-  "level": 1,
+  "id": "S3-G2-00",
+  "title": "Dusit: The Hotel Named After a Town in Heaven",
+  "short": "Dusit Hotels",
+  "topic": "people",
+  "level": 2,
   "paragraphs": [
    [
-    "In San Francisco, a giant orange bridge reaches across the water.",
-    "It is called the Golden Gate Bridge.",
-    "Every day, thousands of cars, bikes, and walkers cross it.",
-    "It is one of the most photographed bridges in the world.",
-    "Tourists stand at the lookout points for hours to take the perfect picture."
+    "In 1948, a young woman in Bangkok, Thailand, had a big dream.",
+    "Her name was Chanut Piyaoui, and she wanted to build a wonderful hotel.",
+    "Her first hotel, called the Princess, had only 30 rooms.",
+    "However, it was the first modern hotel in Bangkok with a swimming pool."
    ],
    [
-    "The bridge was finished in 1937 after about four years of hard work.",
-    "It connects the city of San Francisco to the land to the north.",
-    "When it opened, it was the longest suspension bridge in the world.",
-    "In a suspension bridge, the road hangs from thick cables.",
-    "Those cables are held up by two tall towers that rise high above the water.",
-    "The towers are 746 feet tall, which is taller than a 60-story building."
+    "Chanut kept working hard, and her dream grew bigger every year.",
+    "In 1970, she opened the Dusit Thani hotel near a large park in Bangkok.",
+    "At that time, it was the tallest building in the whole city.",
+    "The name came from King Rama VI, who once built a tiny model town in 1918.",
+    "He called it Dusit Thani, which means \"town in heaven\" in Thai."
    ],
    [
-    "Here is a surprising fact: the bridge is not golden at all.",
-    "It is named after the Golden Gate, the narrow strait under the bridge.",
-    "Its color is called International Orange.",
-    "The color was chosen because it looks good with the hills and sky.",
-    "It is also easy for ships to see, even in thick fog."
+    "Chanut believed that guests should feel like they are visiting a friend's home.",
+    "Workers at Dusit hotels greet guests with a wai, the Thai way of saying hello.",
+    "To make a wai, you press your palms together and bow your head a little.",
+    "Thai food, fresh flowers, and calm colors help every guest feel welcome.",
+    "Chanut also opened a school in 1993 to train young people to work in hotels."
    ],
    [
-    "San Francisco gets a lot of fog, especially in summer.",
-    "Sometimes only the tops of the towers poke out above the clouds.",
-    "The whole bridge is about 1.7 miles long.",
-    "Painters work on it all the time to protect the steel from salty air.",
-    "When one job is finished, they often start again at the other end.",
-    "Today, the Golden Gate Bridge is a symbol of San Francisco and of the whole state of California."
+    "Little by little, Dusit grew from one small hotel into a big company.",
+    "Today, it runs dozens of hotels and resorts in many countries around the world.",
+    "One of them, the Dusit Thani Guam Resort, opened on Tumon Bay in 2015.",
+    "With 30 floors, it became the tallest building on the island of Guam.",
+    "Its very first guest checked in on June 30 of that year.",
+    "Chanut led her company until she was in her nineties, and she showed that big things can start small."
    ]
   ],
   "questions": [
@@ -1639,163 +1856,218 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is this passage mainly about?",
+    "prompt": "What is the main idea of the passage?",
     "choices": [
-     "The Golden Gate Bridge, its history, and its famous color",
-     "How to paint a house orange",
-     "Why San Francisco has so much fog",
-     "How ships travel in the ocean"
+     "Chanut Piyaoui started with one small hotel and grew Dusit into a big hotel company.",
+     "King Rama VI built many hotels in Bangkok.",
+     "The Princess Hotel was the tallest building in Thailand.",
+     "Guam has the most hotels in the world."
     ],
     "answer": 0,
     "evidence": [],
-    "explain": "The passage explains when the bridge was built, how it works, its name, and its color."
+    "explain": "The passage tells how Chanut started with a 30-room hotel and built Dusit into a company with hotels around the world."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "When was the Golden Gate Bridge finished?",
+    "prompt": "What does \"Dusit Thani\" mean in Thai?",
     "choices": [
-     "In 1837",
-     "In 1973",
-     "In 2007",
-     "In 1937"
+     "Big hotel",
+     "Town in heaven",
+     "Princess of Bangkok",
+     "Tall building"
     ],
-    "answer": 3,
+    "answer": 1,
     "evidence": [
-     6
+     9
     ],
-    "explain": "Paragraph 2 says the bridge was finished in 1937."
+    "explain": "Paragraph 2 says Dusit Thani means \"town in heaven\" in Thai."
    },
    {
     "qid": "q3",
     "type": "not",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the Golden Gate Bridge?",
+    "prompt": "Which is NOT true about Chanut's first hotel, the Princess?",
     "choices": [
-     "Its road hangs from thick cables.",
-     "It is about 1.7 miles long.",
-     "It is painted gold.",
-     "It has two tall towers."
+     "It was in Bangkok.",
+     "It had only 30 rooms.",
+     "It had a swimming pool.",
+     "It was the tallest building in the city."
     ],
-    "answer": 2,
+    "answer": 3,
     "evidence": [
-     12,
-     14
+     3,
+     4
     ],
-    "explain": "Paragraph 3 says the bridge is not golden at all. Its color is International Orange."
+    "explain": "The Princess was small, with only 30 rooms. The tallest building was the Dusit Thani hotel, opened later in 1970."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "Why is it important that ships can see the bridge in fog?",
+    "prompt": "What do the Dusit Thani hotel in Bangkok and the Dusit Thani Guam Resort have in common?",
     "choices": [
-     "So sailors can take better photos",
-     "So ships do not crash into it",
-     "So ships can go faster",
-     "So the fog goes away"
+     "Both had only 30 rooms.",
+     "Both were built by King Rama VI.",
+     "Both were the tallest building in their place when they opened.",
+     "Both are in Thailand."
     ],
-    "answer": 1,
+    "answer": 2,
     "evidence": [
-     17,
-     16
+     7,
+     18
     ],
-    "explain": "San Francisco has a lot of fog. A bright color helps ships see the bridge so they can stay safe and not hit it."
+    "explain": "Paragraph 2 says the Bangkok hotel was the tallest building in the city in 1970. Paragraph 4 says the Guam resort became the tallest building on Guam."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"connects\" in paragraph 2?",
+    "prompt": "Which can replace the word \"greet\" in paragraph 3?",
     "choices": [
-     "joins",
-     "breaks",
-     "hides",
-     "colors"
+     "say goodbye to",
+     "say hello to",
+     "clean up after",
+     "run away from"
     ],
-    "answer": 0,
+    "answer": 1,
     "evidence": [
-     7
+     11
     ],
-    "explain": "The bridge \"connects\" the city to the land to the north, which means it joins them.",
+    "explain": "To greet someone means to say hello to them. A wai is the Thai way of saying hello.",
     "target": [
-     "connects"
+     "greet"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "suspension bridge",
+    "word": "modern",
     "forms": [
-     "suspension bridge",
-     "suspension"
+     "modern"
     ],
-    "pos": "noun",
-    "en": "A suspension bridge has a road that hangs from cables.",
-    "ko": "현수교"
+    "pos": "adjective",
+    "en": "Modern means new and using the latest ideas.",
+    "ko": "현대적인"
    },
    {
-    "word": "cable",
+    "word": "heaven",
     "forms": [
-     "cables",
-     "cable"
+     "heaven"
     ],
     "pos": "noun",
-    "en": "A cable is a very thick, strong rope made of wire.",
-    "ko": "케이블, 강철 줄"
+    "en": "Heaven is a perfect, happy place above the sky in many stories and beliefs.",
+    "ko": "천국, 하늘나라"
    },
    {
-    "word": "tower",
+    "word": "guest",
     "forms": [
-     "towers",
-     "tower"
+     "guests",
+     "guest"
     ],
     "pos": "noun",
-    "en": "A tower is a tall, narrow building or structure.",
-    "ko": "탑"
+    "en": "A guest is a person who visits or stays at a hotel or a home.",
+    "ko": "손님"
    },
    {
-    "word": "strait",
+    "word": "palm",
     "forms": [
-     "strait"
+     "palms"
     ],
     "pos": "noun",
-    "en": "A strait is a narrow path of water between two lands.",
-    "ko": "해협"
+    "en": "Your palm is the inside part of your hand.",
+    "ko": "손바닥"
    },
    {
-    "word": "fog",
+    "word": "bow",
     "forms": [
-     "fog"
+     "bow"
     ],
-    "pos": "noun",
-    "en": "Fog is a cloud close to the ground that is hard to see through.",
-    "ko": "안개"
+    "pos": "verb",
+    "en": "To bow means to bend your head or body forward to show respect.",
+    "ko": "고개 숙여 인사하다"
    },
    {
-    "word": "steel",
+    "word": "resort",
     "forms": [
-     "steel"
+     "resorts",
+     "Resort"
     ],
     "pos": "noun",
-    "en": "Steel is a very strong metal made from iron.",
-    "ko": "강철"
+    "en": "A resort is a hotel where people go to rest and have fun.",
+    "ko": "리조트, 휴양지"
+   },
+   {
+    "word": "dozens",
+    "forms": [
+     "dozens"
+    ],
+    "pos": "noun",
+    "en": "Dozens means many, more than twenty or so.",
+    "ko": "수십 개"
    }
   ],
-  "summary": "The Golden Gate Bridge in San Francisco was finished in 1937 and was then the world's longest suspension bridge. It is named after the Golden Gate strait, not its color. Its International Orange paint looks good with nature and helps ships see it in fog.",
+  "sentenceLab": [
+   {
+    "sid": 8,
+    "chunks": [
+     "The name",
+     "came from King Rama VI,",
+     "who once built",
+     "a tiny model town",
+     "in 1918."
+    ],
+    "core": "The name came from King Rama VI.",
+    "easy": "The name came from King Rama VI. In 1918, he built a tiny model town.",
+    "ko": "그 이름은 1918년에 작은 모형 마을을 만들었던 라마 6세 국왕에게서 왔다.",
+    "tip": "who 이하는 King Rama VI가 어떤 사람인지 설명하는 말이에요.",
+    "choices": [
+     "King Rama VI built the Dusit Thani hotel in 1918.",
+     "The hotel's name came from a king who built a tiny model town in 1918.",
+     "The model town was named after the hotel."
+    ],
+    "answer": 1,
+    "text": "The name came from King Rama VI, who once built a tiny model town in 1918."
+   },
+   {
+    "sid": 10,
+    "chunks": [
+     "Chanut believed",
+     "that guests should feel",
+     "like they are visiting",
+     "a friend's home."
+    ],
+    "core": "Chanut believed something.",
+    "easy": "Chanut had an idea. Guests should feel like they are at a friend's house.",
+    "ko": "차눗은 손님들이 친구 집에 놀러 온 것처럼 느껴야 한다고 믿었다.",
+    "tip": "that 이하가 Chanut이 믿은 내용이에요.",
+    "choices": [
+     "Chanut wanted guests to feel at home, like visiting a friend.",
+     "Chanut visited her friends' homes every day.",
+     "Guests had to bring a friend to the hotel."
+    ],
+    "answer": 0,
+    "text": "Chanut believed that guests should feel like they are visiting a friend's home."
+   }
+  ],
+  "summary": "In 1948, Chanut Piyaoui started the 30-room Princess Hotel in Bangkok. In 1970 she opened the Dusit Thani, named after King Rama VI's model town meaning \"town in heaven.\" Dusit grew into a company with hotels around the world, including the Dusit Thani Guam Resort, opened in 2015.",
   "factNotes": [
-   "Opened May 1937 after construction began January 1933; longest suspension bridge when completed; connects San Francisco to Marin County -> https://www.britannica.com/topic/Golden-Gate-Bridge",
-   "Name from Golden Gate strait not color; International Orange chosen to complement setting and be visible in fog -> https://goldengate.org/exhibits/facts-and-figures-about-the-bridge",
-   "Total length 1.7 miles; towers 746 ft -> https://www.nationalgeographic.com/travel/article/the-icon-golden-gate-bridge"
+   "Founded 1948 by Thanpuying Chanut Piyaoui; first hotel Princess, 30 rooms, first modern hotel in Bangkok with a swimming pool -> https://en.wikipedia.org/wiki/Dusit_International",
+   "Dusit Thani = 'town in heaven', from King Rama VI's 1918 model city -> https://www.dusit-international.com/en/about-dusit/our-story",
+   "Dusit Thani Bangkok 1970, tallest building at the time, near Lumphini Park -> https://so04.tci-thaijo.org/index.php/NCRJ/article/download/241266/174571",
+   "Dusit Thani College 1993; Chanut chair until 2014, died 2020 aged 97 -> https://en.wikipedia.org/wiki/Chanut_Piyaoui",
+   "Dusit Thani Guam Resort opened 2015 on Tumon Bay, 30 floors, tallest building on the island -> https://www.leisureopportunities.co.uk/news/Investor-Tanota-Partners-opens-Dusit-Thani-Guam-Resort-with-design-by-O.A.-Coloma/316501",
+   "Guam resort first guest checked in June 30, 2015 -> https://au.travmedia.com/showPRPreview/dusit-thani-guam-resort-announces-soft-opening",
+   "Wai greeting (palms together, slight bow) is general Thai custom; Dusit staff greeting with wai is reasonable general statement"
   ],
   "season": 3,
   "league": "Rookie League",
   "pool": "game",
-  "dateAdded": "2026-12-03",
+  "dateAdded": "2026-12-06",
   "status": "approved",
-  "lexileEst": "약 600~700L (추정)",
-  "source": "Claude 작성"
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (Ed 소재 메모 2026-12-06)"
  },
  {
   "id": "S3-G2-01",
@@ -3047,257 +3319,6 @@
     ],
     "answer": 2,
     "text": "Several letters from soldiers also describe games of football played with a real ball or even a tin can."
-   }
-  ],
-  "season": 3,
-  "league": "Rookie League",
-  "pool": "game",
-  "dateAdded": "2026-12-03",
-  "status": "approved",
-  "lexileEst": "약 700~800L (추정)",
-  "source": "Claude 작성"
- },
- {
-  "id": "S3-G2-06",
-  "title": "Nvidia: The Chips That Help AI Think",
-  "short": "Nvidia's AI Chips",
-  "topic": "science",
-  "level": 2,
-  "paragraphs": [
-   [
-    "In 1993, three friends met at a small restaurant in California and sketched out a dream.",
-    "They wanted to build computer chips that could draw amazing 3D pictures for video games.",
-    "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child.",
-    "Together, they started a company called Nvidia."
-   ],
-   [
-    "At first, Nvidia focused on games.",
-    "In 1999, it released a chip it called the world's first GPU, which stands for graphics processing unit.",
-    "A regular computer chip, called a CPU, is like one very smart worker who solves problems one after another.",
-    "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time.",
-    "This was perfect for games, where millions of dots on the screen must change color every second."
-   ],
-   [
-    "Years later, scientists made a surprising discovery.",
-    "Teaching artificial intelligence, or AI, also needs a huge number of small math problems to be solved at once.",
-    "In 2012, a team used Nvidia GPUs to train a program that could recognize objects in photos far better than earlier programs.",
-    "After that, more and more AI researchers began using GPUs."
-   ],
-   [
-    "Today, large AI systems that answer questions, translate languages, and help doctors are often trained on thousands of Nvidia chips working together.",
-    "Nvidia designs these chips, but factories run by other companies, such as TSMC in Taiwan, usually build them.",
-    "Because so many companies want them, Nvidia became one of the most valuable companies in the world.",
-    "Its story shows how a tool made for fun can end up changing science and technology."
-   ]
-  ],
-  "questions": [
-   {
-    "qid": "q1",
-    "type": "main",
-    "difficulty": 2,
-    "prompt": "What is the main idea of the passage?",
-    "choices": [
-     "Jensen Huang was born in California.",
-     "CPUs are always better than GPUs.",
-     "Nvidia's chips, first made for games, became important for training AI.",
-     "Video games are the only use for computer chips."
-    ],
-    "answer": 2,
-    "evidence": [],
-    "explain": "The passage explains how Nvidia started with game chips and how GPUs became key tools for AI."
-   },
-   {
-    "qid": "q2",
-    "type": "fact",
-    "difficulty": 1,
-    "prompt": "What does GPU stand for?",
-    "choices": [
-     "Great power unit",
-     "Graphics processing unit",
-     "Game playing unit",
-     "General program unit"
-    ],
-    "answer": 1,
-    "evidence": [
-     6
-    ],
-    "explain": "Paragraph 2 says GPU stands for graphics processing unit."
-   },
-   {
-    "qid": "q3",
-    "type": "not",
-    "difficulty": 3,
-    "prompt": "Which is NOT true according to the passage?",
-    "choices": [
-     "Nvidia usually builds all of its chips in its own factories.",
-     "Nvidia was started by three friends in 1993.",
-     "A GPU solves many small problems at the same time.",
-     "In 2012, a team used Nvidia GPUs to train an AI program."
-    ],
-    "answer": 0,
-    "evidence": [
-     15
-    ],
-    "explain": "Paragraph 4 says factories run by other companies, such as TSMC, usually build Nvidia's chips."
-   },
-   {
-    "qid": "q4",
-    "type": "inference",
-    "difficulty": 3,
-    "prompt": "Why are GPUs good for both games and AI?",
-    "choices": [
-     "Both need only one very smart worker.",
-     "Both were invented in 2012.",
-     "Both work without electricity.",
-     "Both need many small math problems solved at the same time."
-    ],
-    "answer": 3,
-    "evidence": [
-     8,
-     11
-    ],
-    "explain": "A GPU works like thousands of workers at once. Games and AI both need many small problems solved at the same time."
-   },
-   {
-    "qid": "q5",
-    "type": "vocab",
-    "difficulty": 2,
-    "prompt": "Which can replace the word \"recognize\" in paragraph 3?",
-    "choices": [
-     "paint",
-     "hide",
-     "identify",
-     "sell"
-    ],
-    "answer": 2,
-    "evidence": [
-     12
-    ],
-    "explain": "To \"recognize\" objects means to know what they are, or identify them.",
-    "target": [
-     "recognize"
-    ]
-   }
-  ],
-  "glossary": [
-   {
-    "word": "sketch",
-    "forms": [
-     "sketched"
-    ],
-    "pos": "verb",
-    "en": "To sketch means to draw or plan something quickly.",
-    "ko": "대략 그리다, 구상하다"
-   },
-   {
-    "word": "chip",
-    "forms": [
-     "chips",
-     "chip"
-    ],
-    "pos": "noun",
-    "en": "A chip is a tiny part that does the thinking in a computer.",
-    "ko": "칩, 반도체"
-   },
-   {
-    "word": "release",
-    "forms": [
-     "released"
-    ],
-    "pos": "verb",
-    "en": "To release means to make something available to people.",
-    "ko": "출시하다"
-   },
-   {
-    "word": "artificial intelligence",
-    "forms": [
-     "artificial intelligence"
-    ],
-    "pos": "noun",
-    "en": "Artificial intelligence is when computers learn and think like people.",
-    "ko": "인공지능"
-   },
-   {
-    "word": "researcher",
-    "forms": [
-     "researchers",
-     "researcher"
-    ],
-    "pos": "noun",
-    "en": "A researcher is a person who studies something carefully.",
-    "ko": "연구자"
-   },
-   {
-    "word": "valuable",
-    "forms": [
-     "valuable"
-    ],
-    "pos": "adjective",
-    "en": "Valuable means worth a lot of money.",
-    "ko": "가치 있는"
-   },
-   {
-    "word": "discovery",
-    "forms": [
-     "discovery"
-    ],
-    "pos": "noun",
-    "en": "A discovery is finding something new.",
-    "ko": "발견"
-   }
-  ],
-  "summary": "Nvidia was founded in 1993 by Jensen Huang and two friends to make 3D graphics chips for games. In 1999 it released a GPU, which solves many small problems at once. Researchers later found GPUs are great for training AI, so Nvidia became one of the world's most valuable companies.",
-  "factNotes": [
-   "Founded April 1993 by Jensen Huang, Chris Malachowsky, Curtis Priem; sketched at a Denny's; aim 3D graphics for gaming -> https://builtin.com/articles/what-is-nvidia",
-   "1999 GeForce 256 described as world's first GPU -> https://www.nvidia.com/object/1999_timeline.html",
-   "2012 AlexNet trained on Nvidia GPUs, breakthrough in image recognition -> https://www.aol.com/nvidia-chipmaker-evolved-gaming-startup-140140804.html",
-   "Jensen Huang born in Taiwan (1963), moved to US as a child -> https://en.wikipedia.org/wiki/Jensen_Huang",
-   "Nvidia is fabless; chips manufactured by TSMC -> https://en.wikipedia.org/wiki/Nvidia",
-   "Note: news in 2026 reports Huang stepping down as CEO; passage avoids current-role claims"
-  ],
-  "sentenceLab": [
-   {
-    "sid": 3,
-    "chunks": [
-     "One of them",
-     "was Jensen Huang,",
-     "who had been born in Taiwan",
-     "and moved to the United States",
-     "as a child."
-    ],
-    "core": "One of them was Jensen Huang.",
-    "easy": "One friend was Jensen Huang. He was born in Taiwan and moved to America when he was a child.",
-    "ko": "그들 중 한 명은 대만에서 태어나 어린 시절 미국으로 이주한 젠슨 황이었다.",
-    "tip": "who 이하는 Jensen Huang이 어떤 사람인지 설명하는 말이에요.",
-    "choices": [
-     "Jensen Huang moved to Taiwan from the United States as a child.",
-     "All three friends were born in Taiwan.",
-     "One of the friends, Jensen Huang, was born in Taiwan and moved to America as a child."
-    ],
-    "answer": 2,
-    "text": "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child."
-   },
-   {
-    "sid": 8,
-    "chunks": [
-     "A GPU,",
-     "however,",
-     "is like thousands of simple workers",
-     "who each solve",
-     "a tiny part of a problem",
-     "at the same time."
-    ],
-    "core": "A GPU is like workers.",
-    "easy": "A GPU is different. It is like thousands of workers. Each one solves a small part of a problem at the same time.",
-    "ko": "하지만 GPU는 각자가 문제의 아주 작은 부분을 동시에 푸는 수천 명의 단순한 일꾼과 같다.",
-    "tip": "however는 앞 문장의 CPU와 대조할 때 쓰는 말이에요.",
-    "choices": [
-     "A GPU is like many workers each solving a small part at the same time.",
-     "A GPU is one smart worker who solves problems one by one.",
-     "A GPU needs thousands of people to work."
-    ],
-    "answer": 0,
-    "text": "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time."
    }
   ],
   "season": 3,
