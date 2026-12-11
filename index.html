@@ -605,6 +605,9 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 .rlme{margin-top:.3em;background:#FFD54A;color:#1C1C1E;border-radius:.4em;padding:.15em .45em;font-weight:900;font-size:.8em;display:inline-block}
 .rlstep.next{border-color:#DFAE4A;border-style:dashed}
 .rlstep.far{opacity:.45}
+.lghead{display:flex;align-items:baseline;gap:.7em;border-bottom:2px solid #E4E4E7;padding-bottom:.25em;margin-bottom:.1em}
+.lghead b{font-weight:900;color:#856318;letter-spacing:.08em;font-size:.95em}
+.lghead span{font-size:.72em;color:#6E6E73;font-weight:700}
 .lgtrack{display:flex;align-items:flex-start;justify-content:space-between;gap:.2em;margin-bottom:.4em}
 .lgstop{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
 .lgarrow{font-size:.72em;font-weight:900;color:#C0392B;min-height:1.2em;white-space:nowrap}
@@ -1188,6 +1191,7 @@ function renderHome(){
     const cr = career();
     const raf = el('div',{class:'rafters'});
     try { const curL = seasonLeague(cur), ci = Math.max(0, LEAGUES.indexOf(curL));
+      raf.appendChild(el('div',{class:'lghead'}, el('b',null,'MY LEAGUE'), el('span',null,'How hard the passages are')));
       const tr = el('div',{class:'lgtrack'});
       LEAGUES.forEach((L, i) => { const nm = L.replace(' League','');
         tr.appendChild(el('div',{class:'lgstop' + (i < ci ? ' past' : i === ci ? ' now' : i === ci + 1 ? ' next' : '')},
