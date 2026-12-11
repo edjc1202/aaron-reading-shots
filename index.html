@@ -588,6 +588,39 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 .home-top h1 .rankbadge,.rankbadge b{color:#1C1C1E}
 .rankbadge b{font-size:.62em;letter-spacing:.04em}
 .rankbadge small{font-size:.32em;font-weight:800;color:#5E460F}
+
+.homerow{grid-column:1/-1;display:flex;justify-content:center;align-items:flex-start;gap:2.5em;width:100%}
+.homerow .startwrap{flex:0 1 38em}
+.rankladder{flex:none;width:15em;position:sticky;top:.4em;background:#16233A;border-radius:1em;padding:.8em .8em 1em;color:#fff;display:flex;flex-direction:column;gap:.35em;margin-top:.6em}
+.rlhead{font-weight:900;color:#DFAE4A;letter-spacing:.08em;font-size:.95em;text-align:center}
+.rlsub{font-size:.72em;text-align:center;color:#C8C8CC;margin-bottom:.3em}
+.rlstep{position:relative;overflow:hidden;border-radius:.6em;padding:.55em .7em;min-height:3.4em;background:#2A3A55;border:2px solid #2A3A55}
+.rlfill{position:absolute;left:0;right:0;bottom:0;background:#C4922F;opacity:.85}
+.rlstep>*:not(.rlfill){position:relative}
+.rlname{font-weight:900;font-size:1.05em}
+.rlpts{font-size:.75em;color:#C8C8CC;font-weight:700}
+.rlstep.done .rlfill{background:#856318;opacity:.9}
+.rlstep.now{border-color:#FFD54A;box-shadow:0 0 0 3px rgba(255,213,74,.35)}
+.rlstep.now .rlpts{color:#fff}
+.rlme{margin-top:.3em;background:#FFD54A;color:#1C1C1E;border-radius:.4em;padding:.15em .45em;font-weight:900;font-size:.8em;display:inline-block}
+.rlstep.next{border-color:#DFAE4A;border-style:dashed}
+.rlstep.far{opacity:.45}
+.lgtrack{display:flex;align-items:flex-start;justify-content:space-between;gap:.2em;margin-bottom:.4em}
+.lgstop{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;min-width:0}
+.lgarrow{font-size:.72em;font-weight:900;color:#C0392B;min-height:1.2em;white-space:nowrap}
+.lgchip{width:100%;box-sizing:border-box;border-radius:.6em;padding:.35em .2em;font-weight:900;font-size:.85em;background:#E4E4E7;color:#6E6E73;border:2px solid #E4E4E7}
+.lgstop.now .lgchip{background:#16233A;color:#DFAE4A;border-color:#C4922F}
+.lgstop.past .lgchip{background:#856318;color:#fff;border-color:#856318}
+.lgstop.next .lgchip{background:#fff;color:#856318;border:2px dashed #C4922F}
+.lglex{font-size:.62em;color:#6E6E73;font-weight:700;margin-top:.15em}
+.lgnote{font-size:.6em;color:#856318;font-weight:900;min-height:1em}
+.lgsep{color:#C8C8CC;font-size:.7em;padding-top:2.3em}
+.rlsteps{display:flex;flex-direction:column;gap:.35em}
+body.pt .homerow{flex-direction:column;align-items:center}
+body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
+body.pt .rlsteps{flex-direction:row-reverse}
+body.pt .rlstep{flex:1;min-width:0;padding:.45em .4em;font-size:.85em}
+body.pt .rlme{font-size:.75em}
 </style>
 </head>
 <body>
@@ -1094,6 +1127,7 @@ function seasonStats(s){
 }
 const RANKS = [['Rookie',0,'🌱'],['Starter',400,'⭐'],['All-Star',1500,'🌟'],['MVP',3000,'👑'],['Hall of Famer',5000,'🏛️']];
 const LEAGUES = ['Rookie League','Junior League','High School League','College League','Pro League'];
+const LEAGUE_LEX = ['600~900L','700~1,000L','800~1,100L','900~1,200L','1,000~1,300L'];
 function seasonLeague(s){ const p = gameAll().find(x => seasonOf(x) === s && x.league); return p ? p.league : 'Rookie League'; }
 function career(){
   const ss = seasonList(); let pts = 0, titles = 0;
@@ -1152,8 +1186,17 @@ function renderHome(){
     if (canWrite === false) wrap.appendChild(el('div',{class:'wwarn'}, '⚠️ This sign-in can\'t save Game shots. Sign in to claude.ai with Dad\'s account.'));
     const qn = obGet().length; if (qn) wrap.appendChild(el('div',{class:'wwarn'}, '📥 ' + qn + ' shot(s) waiting to upload. They will upload when the connection is back.'));
     const cr = career();
-    try { const rb = $('rankBadge'); if (rb){ rb.innerHTML = ''; rb.appendChild(el('b',null, cr.rank[2] + ' ' + cr.rank[0].toUpperCase())); rb.appendChild(el('small',null, cr.pts + ' PTS' + (cr.next ? ' · ' + cr.toNext + ' to ' + cr.next[2] + ' ' + cr.next[0] : ''))); rb.style.display = ''; } } catch(e){}
     const raf = el('div',{class:'rafters'});
+    try { const curL = seasonLeague(cur), ci = Math.max(0, LEAGUES.indexOf(curL));
+      const tr = el('div',{class:'lgtrack'});
+      LEAGUES.forEach((L, i) => { const nm = L.replace(' League','');
+        tr.appendChild(el('div',{class:'lgstop' + (i < ci ? ' past' : i === ci ? ' now' : i === ci + 1 ? ' next' : '')},
+          el('div',{class:'lgarrow'}, i === ci ? '▼ You are here' : ''),
+          el('div',{class:'lgchip'}, nm),
+          el('div',{class:'lglex'}, LEAGUE_LEX[i]),
+          el('div',{class:'lgnote'}, i === ci + 1 ? 'Next: 2 seasons + 85%' : '')));
+        if (i < LEAGUES.length - 1) tr.appendChild(el('div',{class:'lgsep'}, '▶')); });
+      raf.appendChild(tr); } catch(e){}
     const lg = {};
     seasonList().filter(x => x <= cur).forEach(x => (lg[seasonLeague(x)] = lg[seasonLeague(x)] || []).push(x));
     Object.keys(lg).forEach(L => {
@@ -1189,7 +1232,17 @@ function renderHome(){
     mrow.appendChild(el('button',{class:'modebtn lib', onclick: openLibrary},
       el('div',{class:'mem'},'📚'), el('div',null, el('div',{class:'mbig'},'Library'), el('div',{class:'msmall'},'Read your passages like a book · ' + libraryList().length + (libraryList().length === 1 ? ' book' : ' books')))));
     try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
-    m.appendChild(wrap); return;
+    const row = el('div',{class:'homerow'}); row.appendChild(wrap);
+    try { const lad = el('div',{class:'rankladder'}, el('div',{class:'rlhead'}, 'MY PLAYER RANK'), el('div',{class:'rlsub'}, 'Career points from Game')), steps = el('div',{class:'rlsteps'}); lad.appendChild(steps);
+      RANKS.slice().reverse().forEach(R => { const i = RANKS.indexOf(R), nx = RANKS[i + 1];
+        const pct = i < cr.rankIdx ? 100 : i === cr.rankIdx ? (nx ? Math.min(100, Math.round((cr.pts - R[1]) / (nx[1] - R[1]) * 100)) : 100) : 0;
+        steps.appendChild(el('div',{class:'rlstep' + (i < cr.rankIdx ? ' done' : i === cr.rankIdx ? ' now' : i === cr.rankIdx + 1 ? ' next' : ' far')},
+          el('div',{class:'rlfill', style:'height:' + pct + '%'}),
+          el('div',{class:'rlname'}, R[2] + ' ' + R[0]),
+          el('div',{class:'rlpts'}, R[1].toLocaleString() + (nx ? '~' : '+')),
+          i === cr.rankIdx ? el('div',{class:'rlme'}, '🏀 ' + cr.pts.toLocaleString() + ' PTS' + (nx ? ' · ' + cr.toNext.toLocaleString() + ' to ' + nx[0] : '')) : null)); });
+      row.appendChild(lad); } catch(e){}
+    m.appendChild(row); return;
   }
 
   const left = el('div',{class:'hcol'});
@@ -2840,8 +2893,8 @@ const LC_TALK = [
 ];
 
 /* ===== LOGIC COURT (Ed 2026-12-03) ===== */
-const LC_LEVELS = ['', 'Rookie 1', 'Rookie 2', 'Starter 1', 'Starter 2', 'Pro 1', 'Pro 2', 'All-Star 1', 'All-Star 2', 'MVP 1', 'MVP 2'];
-const LC_TIER = lv => lv <= 2 ? 'Rookie' : lv <= 4 ? 'Starter' : lv <= 6 ? 'Pro' : lv <= 8 ? 'All-Star' : 'MVP';
+const LC_LEVELS = ['', '', '', '', '', '', '', '', '', '', ''];
+const LC_TIER = lv => lv <= 2 ? 'Easy' : lv <= 4 ? 'Steady' : lv <= 6 ? 'Tricky' : lv <= 8 ? 'Tough' : 'Expert';
 const LC_PTS = lv => lv <= 2 ? 1 : lv <= 6 ? 2 : 3;
 const LC_TYPES = {whos:['🕵️','Who\'s Who'], lineup:['📏','Line Up'], pattern:['🔢','Pattern'], canttell:['🤔','Can You Tell?'], claim:['🧱','Claim & Reason'], odd:['🧩','Odd One Out'], analogy:['🔗','Match the Pair']};
 const LC_TRAPS = {
@@ -3084,7 +3137,7 @@ function lcSpeak(text){
 }
 function lcBtnHome(){
   const st = lcState();
-  const lab = st.placed ? 'Lv ' + st.level + ' ' + LC_LEVELS[st.level] : 'Start with a placement test';
+  const lab = st.placed ? 'Court Lv ' + st.level + ' · ' + LC_TIER(st.level) : 'Start with a placement test';
   const due = st.due.length;
   const prog = st.placed ? (st.level >= 10 ? 'Top level! Keep the streak going' : 'Next level: ' + st.winOk + ' / 8 cases solved (last 10)') : '8 cases to find your level';
   return el('button',{class:'modebtn logic', onclick: () => openLogic()},
@@ -3118,7 +3171,7 @@ function lcHome(){
   const lad = el('div',{class:'lcladder'});
   for (let i = 1; i <= 10; i++) lad.appendChild(el('div',{class:'lcstep' + (i < st.level ? ' done' : i === st.level ? ' now' : '') + (i === 5 || i === 10 ? ' cup' : '')}, el('b',null, String(i)), el('span',null, LC_TIER(i))));
   w.appendChild(el('div',{class:'card lccard'},
-    el('div',{class:'lclv'}, 'Lv ' + st.level + ' · ' + LC_LEVELS[st.level]),
+    el('div',{class:'lclv'}, 'Court Lv ' + st.level + ' · ' + LC_TIER(st.level)),
     lad,
     el('div',{class:'lcprog'}, st.level >= 10 ? '🏆 MVP! You reached the top.' : 'Solve 8 of your last 10 cases to move up · now ' + st.winOk + ' / 8' + (st.win.length < 10 ? ' (' + st.win.length + ' played)' : '')),
     st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup Lv ' + c.lv))) : null,
@@ -3265,14 +3318,14 @@ function lcSummary(){
     let start = 1; for (const t of [2,4,6,8]){ const sv = (by[t] || []).filter(Boolean).length; if (sv >= 2) start = t + 1; else { if (sv === 1) start = t; break; } }
     start = Math.max(1, Math.min(7, start));
     lcSave({id: 'place-' + Date.now(), mode: 'placementDone', start, date: todayKST(), at: new Date().toISOString(), solved: ok, total: n});
-    w.appendChild(el('div',{class:'card lccard'}, el('h2',null,'🏁 Placement done!'), el('p',null, 'You solved ' + ok + ' of ' + n + ' cases.'), el('div',{class:'lclv'}, 'Your level: Lv ' + start + ' · ' + LC_LEVELS[start]),
+    w.appendChild(el('div',{class:'card lccard'}, el('h2',null,'🏁 Placement done!'), el('p',null, 'You solved ' + ok + ' of ' + n + ' cases.'), el('div',{class:'lclv'}, 'Your level: Court Lv ' + start + ' · ' + LC_TIER(start)),
       el('button',{class:'bigbtn navy', onclick: () => lcHome()}, 'Go to Logic Court ▶')));
   } else {
     const before = LC.startLv, after = lcState().level;
     w.appendChild(el('div',{class:'card lccard'},
       el('h2',null, ok === n ? '🔥 Perfect court day!' : ok >= n - 1 ? '💪 Great thinking!' : '🌱 Every case makes you sharper'),
       el('p',null, 'Solved ' + ok + ' / ' + n + ' · Points ' + R.reduce((s, r) => s + r.points, 0) + ' / ' + R.reduce((s, r) => s + r.maxPoints, 0)),
-      after > before ? el('div',{class:'lcup'}, '⬆️ LEVEL UP! Lv ' + after + ' · ' + LC_LEVELS[after] + ((after === 5 || after === 10) ? ' · 🏆 Logic Cup!' : '')) : null,
+      after > before ? el('div',{class:'lcup'}, '⬆️ LEVEL UP! Court Lv ' + after + ' · ' + LC_TIER(after) + ((after === 5 || after === 10) ? ' · 🏆 Logic Cup!' : '')) : null,
       el('div',{class:'lcsumlist'}, R.map(r => el('div',null, (r.solved ? '✅ ' : '❌ ') + (LC_TYPES[r.type] || ['',''])[0] + ' ' + r.q + (r.trap && !r.solved && LC_TRAPS[r.trap] ? ' · ' + LC_TRAPS[r.trap][0] : '')))),
       el('div',{class:'lcbtns'}, el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ 5 more cases'), el('button',{class:'bigbtn ghost', onclick: () => lcHome()}, 'Logic Court home'))));
   }
@@ -3347,7 +3400,7 @@ function parentLogic(b){
   const st = lcState();
   b.appendChild(el('h3',null,'⚖️ Logic Court'));
   if (!st.placed && !st.total){ b.appendChild(el('div',{class:'muted'},'아직 기록 없음 (배치 테스트 전)')); return; }
-  b.appendChild(el('div',null, '현재 레벨: Lv ' + st.level + ' ' + LC_LEVELS[st.level] + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 최근 10건 중 해결 ' + st.winOk + '건 (8건이면 승급)'));
+  b.appendChild(el('div',null, '현재 레벨: Court Lv ' + st.level + ' (' + LC_TIER(st.level) + ')' + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 최근 10건 중 해결 ' + st.winOk + '건 (8건이면 승급)'));
   b.appendChild(el('div',null, '전체 ' + st.total + '건 중 해결 ' + st.solved + '건' + (st.total ? ' (' + Math.round(st.solved / st.total * 100) + '%)' : '') + ' · Rematch 대기 ' + Object.keys(st.rm).length + '건 (오늘 ' + st.due.length + '건)'));
   const tb = el('table',{class:'ptable'}); tb.appendChild(el('tr',null, el('th',null,'유형'), el('th',null,'해결'), el('th',null,'이유 정답')));
   Object.keys(st.byType).forEach(k => { const x = st.byType[k]; tb.appendChild(el('tr',null, el('td',null, (LC_TYPES[k] || ['',k])[1]), el('td',null, x.ok + ' / ' + x.n), el('td',null, x.reasonN ? x.reasonOk + ' / ' + x.reasonN : '-'))); });
