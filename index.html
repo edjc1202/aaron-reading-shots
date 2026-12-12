@@ -1129,9 +1129,9 @@ function seasonStats(s){
   const gameDone = all.length > 0 && made === all.length;
   return {all, pts, made, reb, total: all.length, gameDone, ptotal: pall.length, pdone, done: gameDone && pdone === pall.length};
 }
-/* player ranks (Ed 12/12): Grand Master gets one ★ per 2,500 PTS after 7,000 */
-const RANKS = [['Rookie',0,'🌱'],['Starter',400,'⭐'],['Rising Star',700,'🚀'],['Captain',1000,'🎖️'],['MVP',1400,'🏅'],['All-Star',1800,'🌟'],['Champion',2400,'🏆'],['National Team',3100,'🇰🇷','You made the NATIONAL TEAM!'],['Superstar',4000,'💫'],['Master',5200,'💎'],['Grand Master',7000,'🐐']];
-const GM_STEP = 2500;
+/* player ranks (Ed 12/12, hurdles x1.5, Grand Master 10,000): one ★ per 4,000 PTS after Grand Master. A rank already celebrated is never taken away. */
+const RANKS = [['Rookie',0,'🌱'],['Starter',600,'⭐'],['Rising Star',1000,'🚀'],['Captain',1500,'🎖️'],['MVP',2100,'🏅'],['All-Star',2700,'🌟'],['Champion',3600,'🏆'],['National Team',4700,'🇰🇷','You made the NATIONAL TEAM!'],['Superstar',6000,'💫'],['Master',7800,'💎'],['Grand Master',10000,'🐐']];
+const GM_STEP = 4000;
 const LEAGUES = ['Rookie League','Junior League','High School League','College League','Pro League'];
 const LEAGUE_LEX = ['600~900L','700~1,000L','800~1,100L','900~1,200L','1,000~1,300L'];
 function seasonLeague(s){ const p = gameAll().find(x => seasonOf(x) === s && x.league); return p ? p.league : 'Rookie League'; }
@@ -1139,6 +1139,7 @@ function career(){
   const ss = seasonList(); let pts = 0, titles = 0;
   ss.forEach(s => { const st = seasonStats(s); pts += st.pts; if (st.done) titles++; });
   let r = 0; RANKS.forEach((x, i) => { if (pts >= x[1]) r = i; });
+  try { RANKS.forEach((x, i) => { if (i > r && i < RANKS.length - 1 && msSeen(i === 1 ? 'rank-1' : 'rank-' + x[0])) r = i; }); } catch(e){}
   let rank = RANKS[r], next = RANKS[r + 1], stars = 0;
   if (r === RANKS.length - 1){ stars = Math.floor((pts - rank[1]) / GM_STEP); if (stars) rank = [rank[0] + ' ' + '★'.repeat(stars), rank[1] + stars * GM_STEP, rank[2]]; next = [RANKS[r][0] + ' ' + '★'.repeat(stars + 1), RANKS[r][1] + (stars + 1) * GM_STEP, rank[2]]; }
   return {pts, titles, rank, rankIdx: r, stars, next, toNext: next ? next[1] - pts : 0, passages: new Set(attempts.map(a => a.passageId)).size};
@@ -1246,7 +1247,7 @@ function renderHome(){
       const show = RANKS.map((R, i) => i).filter(i => (i >= lo && i <= hi) || i === top);
       show.slice().reverse().forEach((i, k, arr) => { const R0 = RANKS[i], R = i === cr.rankIdx ? cr.rank : R0, nx = i === cr.rankIdx ? cr.next : RANKS[i + 1];
         if (k > 0 && arr[k - 1] - i > 1) steps.appendChild(el('div',{class:'rlgap'}, '⋮  ' + (arr[k - 1] - i - 1) + ' more'));
-        const pct = i < cr.rankIdx ? 100 : i === cr.rankIdx ? (nx ? Math.min(100, Math.round((cr.pts - R[1]) / (nx[1] - R[1]) * 100)) : 100) : 0;
+        const pct = i < cr.rankIdx ? 100 : i === cr.rankIdx ? (nx ? Math.max(0, Math.min(100, Math.round((cr.pts - R[1]) / (nx[1] - R[1]) * 100))) : 100) : 0;
         steps.appendChild(el('div',{class:'rlstep' + (i < cr.rankIdx ? ' done' : i === cr.rankIdx ? ' now' : i === cr.rankIdx + 1 ? ' next' : ' far')},
           el('div',{class:'rlfill', style:'height:' + pct + '%'}),
           el('div',{class:'rlname'}, R[2] + ' ' + R[0]),
