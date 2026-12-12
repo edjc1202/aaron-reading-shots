@@ -605,6 +605,9 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 .rlme{margin-top:.3em;background:#FFD54A;color:#1C1C1E;border-radius:.4em;padding:.15em .45em;font-weight:900;font-size:.8em;display:inline-block}
 .rlstep.next{border-color:#DFAE4A;border-style:dashed}
 .rlstep.far{opacity:.45}
+.rlstep:not(.now){min-height:0;padding:.32em .7em;display:flex;justify-content:space-between;align-items:baseline;gap:.4em}
+.rlstep:not(.now) .rlname{font-size:.92em}
+.rlstep:not(.now) .rlpts{font-size:.72em;white-space:nowrap}
 .rlgap{text-align:center;color:#C8C8CC;font-weight:900;font-size:.8em;padding:.1em 0}
 .lghead{display:flex;align-items:baseline;gap:.7em;border-bottom:2px solid #E4E4E7;padding-bottom:.25em;margin-bottom:.1em}
 .lghead b{font-weight:900;color:#856318;letter-spacing:.08em;font-size:.95em}
@@ -1244,14 +1247,14 @@ function renderHome(){
     const row = el('div',{class:'homerow'}); row.appendChild(wrap);
     try { const lad = el('div',{class:'rankladder'}, el('div',{class:'rlhead'}, 'MY PLAYER RANK'), el('div',{class:'rlsub'}, 'Career points from Game')), steps = el('div',{class:'rlsteps'}); lad.appendChild(steps);
       const lo = Math.max(0, cr.rankIdx - 2), hi = Math.min(RANKS.length - 1, cr.rankIdx + 3), top = RANKS.length - 1;
-      const show = RANKS.map((R, i) => i).filter(i => (i >= lo && i <= hi) || i === top);
+      const show = RANKS.map((R, i) => i);
       show.slice().reverse().forEach((i, k, arr) => { const R0 = RANKS[i], R = i === cr.rankIdx ? cr.rank : R0, nx = i === cr.rankIdx ? cr.next : RANKS[i + 1];
         if (k > 0 && arr[k - 1] - i > 1) steps.appendChild(el('div',{class:'rlgap'}, '⋮  ' + (arr[k - 1] - i - 1) + ' more'));
         const pct = i < cr.rankIdx ? 100 : i === cr.rankIdx ? (nx ? Math.max(0, Math.min(100, Math.round((cr.pts - R[1]) / (nx[1] - R[1]) * 100))) : 100) : 0;
         steps.appendChild(el('div',{class:'rlstep' + (i < cr.rankIdx ? ' done' : i === cr.rankIdx ? ' now' : i === cr.rankIdx + 1 ? ' next' : ' far')},
           el('div',{class:'rlfill', style:'height:' + pct + '%'}),
           el('div',{class:'rlname'}, R[2] + ' ' + R[0]),
-          el('div',{class:'rlpts'}, R[1].toLocaleString() + (i === top ? '+ · ★ every ' + GM_STEP.toLocaleString() : '~')),
+          el('div',{class:'rlpts'}, R[1].toLocaleString() + (i === top ? (i === cr.rankIdx ? '+ · ★ every ' + GM_STEP.toLocaleString() : '+') : '~')),
           i === cr.rankIdx ? el('div',{class:'rlme'}, '🏀 ' + cr.pts.toLocaleString() + ' PTS' + (nx ? ' · ' + cr.toNext.toLocaleString() + ' to ' + nx[0] : '')) : null)); });
       row.appendChild(lad); } catch(e){}
     m.appendChild(row); return;
