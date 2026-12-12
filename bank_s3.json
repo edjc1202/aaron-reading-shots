@@ -5503,47 +5503,47 @@
   "reservedFrom": "S2-P1-08"
  },
  {
-  "id": "S3-P2-01",
-  "title": "Magnets: The Push and Pull Around Us",
-  "short": "Magnets: Push and Pull",
-  "topic": "science",
+  "id": "S3-P2-00",
+  "title": "Is Krampus Real?",
+  "short": "Is Krampus Real?",
+  "topic": "history",
   "season": 3,
   "league": "Rookie League",
   "pool": "practice",
   "level": 2,
-  "dateAdded": "2026-12-03",
-  "status": "reserve",
+  "dateAdded": "2026-12-12",
+  "status": "approved",
   "lexileEst": "약 700~800L (추정)",
-  "source": "Claude 작성",
+  "source": "Claude 작성 (Ed 소재 메모 2026-12-12, 동빈이 질문)",
   "paragraphs": [
    [
-    "Hold two magnets close, and you can feel an invisible force.",
-    "Every magnet has two ends, called the north pole and the south pole.",
-    "When a north pole meets a south pole, they attract each other and snap together.",
-    "When two north poles meet, they push apart as if they were arguing.",
-    "Scientists sum it up with a simple rule: opposite poles pull, and like poles push."
+    "Every December, children in Austria hear stories about a strange visitor named Krampus.",
+    "He is a furry creature with long horns, a long red tongue, and a jingling bell.",
+    "Some kids hear about him and ask a very good question.",
+    "Is Krampus real, or is he just a story?",
+    "To find the answer, we need to look at where his story comes from."
    ],
    [
-    "A compass is a perfect tool to demonstrate this rule.",
-    "Its needle is a thin magnet that can spin freely.",
-    "No matter how you turn the compass, the needle's north end swings around to point north.",
-    "Hikers carry compasses to find their way through thick forests.",
-    "But what is pulling on that needle?"
+    "Krampus comes from old folk tales told in the Alps.",
+    "The Alps are tall, snowy mountains in Austria and southern Germany.",
+    "In these stories, he travels with Saint Nicholas, a kind man who brings gifts to children.",
+    "They visit on the night of December 5, which people still call Krampus Night.",
+    "Saint Nicholas gives treats to good children, while grumpy Krampus reminds everyone to behave."
    ],
    [
-    "Surprisingly, Earth itself is a giant magnet.",
-    "Deep inside our planet, a layer of hot, liquid iron is always moving.",
-    "This flowing metal carries electrical currents, which create a magnetic field around the whole planet.",
-    "Because opposite poles attract, the magnetic pole near the top of the world must actually be a south pole!",
-    "That is why the north end of a compass needle is drawn toward it.",
-    "This pole also wanders, and it has drifted up to 55 kilometers in a single year."
+    "Many people think his name comes from an old German word that means \"claw.\"",
+    "Nobody has ever found a real Krampus, his footprints, or his bones.",
+    "That is because Krampus is a character in a legend, just like dragons and trolls in fairy tales.",
+    "A legend is a story that people tell again and again for hundreds of years."
    ],
    [
-    "People can also build magnets that switch on and off.",
-    "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet.",
-    "Scrapyards hang huge electromagnets from cranes to lift old cars.",
-    "When the worker cuts the power, the magnet stops pulling and releases its load with a crash.",
-    "From compass needles to giant cranes, magnets connect our daily lives to hidden forces of nature."
+    "Today, Krampus is mostly part of a winter festival called the Krampus Run.",
+    "Grown-ups put on furry costumes and carved wooden masks.",
+    "Then they march through the streets, shaking loud bells.",
+    "Under every costume is just a person.",
+    "Many of them even take off their masks to smile and wave hello.",
+    "So when you hear a strange story, ask who told it first and whether anyone has real proof.",
+    "That simple question can turn a scary story into an interesting piece of history!"
    ]
   ],
   "questions": [
@@ -5551,218 +5551,216 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is this passage mainly about?",
+    "prompt": "What is the main idea of the passage?",
     "choices": [
-     "How magnets push and pull, and how Earth acts like a giant magnet",
-     "How to build a compass at home",
-     "Why scrapyards collect old cars",
-     "How hikers find their way in the forest"
+     "Krampus is a real animal that lives in the Alps.",
+     "Krampus is a character from old legends, and today people dress up as him at a festival.",
+     "Saint Nicholas lives in Austria with Krampus.",
+     "Children in Austria get no gifts in December."
     ],
-    "answer": 0,
+    "answer": 1,
     "evidence": [],
-    "explain": "The passage explains magnet poles, why a compass points north, Earth as a magnet, and electromagnets."
+    "explain": "The passage explains that Krampus comes from old stories, that no real Krampus has been found, and that people now dress up as him at a festival."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "What happens when two north poles meet?",
+    "prompt": "Who does Krampus travel with in the old stories?",
     "choices": [
-     "They snap together with a click.",
-     "They spin around freely.",
-     "They become an electromagnet.",
-     "They push each other away."
+     "A troll",
+     "A dragon",
+     "Saint Nicholas",
+     "A group of children"
     ],
-    "answer": 3,
+    "answer": 2,
     "evidence": [
-     4
+     8
     ],
-    "explain": "Paragraph 1 says two north poles push each other away as if they were arguing."
+    "explain": "Paragraph 2 says Krampus travels with Saint Nicholas, a kind man who brings gifts."
    },
    {
     "qid": "q3",
     "type": "not",
-    "difficulty": 3,
-    "prompt": "Which is NOT true according to the passage?",
+    "difficulty": 2,
+    "prompt": "Which is NOT true about the Krampus Run?",
     "choices": [
-     "A compass needle is a thin little magnet.",
-     "There is moving liquid iron deep inside Earth.",
-     "The magnetic pole near the top of the world is a north pole.",
-     "An electromagnet can be switched on and off."
+     "It is a winter festival.",
+     "People wear furry costumes and masks.",
+     "People march through the streets with bells.",
+     "A real Krampus leads the march."
     ],
-    "answer": 2,
+    "answer": 3,
     "evidence": [
-     14
+     18
     ],
-    "explain": "Paragraph 3 says the magnetic pole near the top of the world must actually be a south pole."
+    "explain": "Paragraph 4 says that under every costume is just a person. There is no real Krampus."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "What would most likely happen if a scrapyard suddenly lost power while its crane was lifting a car?",
+    "prompt": "How do we know Krampus is a legend and not a real creature?",
     "choices": [
-     "The car would float in the air.",
-     "The car would drop, because the magnet needs electricity to keep pulling.",
-     "The magnet would pull even harder.",
-     "The crane would point north like a compass."
+     "Because he only comes in summer",
+     "Because no one has found real proof of him, and people still tell his story as a tale",
+     "Because he is too small to see",
+     "Because Saint Nicholas told everyone"
     ],
     "answer": 1,
     "evidence": [
-     18,
-     20
+     12,
+     14
     ],
-    "explain": "An electromagnet works only while current flows (paragraph 4). When the power is cut, it lets go of its load."
+    "explain": "Paragraph 3 says nobody has found a real Krampus, his footprints, or his bones. It also says a legend is a story people tell again and again. So Krampus is a legend."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"releases\" in paragraph 4?",
+    "prompt": "Which can replace the word \"proof\" in paragraph 4?",
     "choices": [
-     "lets go of",
-     "grabs",
-     "paints",
-     "weighs"
+     "something that shows a thing is true",
+     "a costume",
+     "a gift",
+     "a loud bell"
     ],
     "answer": 0,
     "evidence": [
      20
     ],
-    "explain": "When the power is cut, the magnet stops pulling and drops the metal, so \"releases\" means \"lets go of.\"",
+    "explain": "Proof is something that shows a thing is really true, like a photo, footprints, or bones.",
     "target": [
-     "releases"
+     "proof"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "pole",
+    "word": "creature",
     "forms": [
-     "pole",
-     "poles"
+     "creature"
     ],
     "pos": "noun",
-    "en": "one of the two ends of a magnet where it pulls hardest",
-    "ko": "극: 자석의 양쪽 끝으로, 힘이 가장 센 곳이에요"
+    "en": "A creature is any living thing, real or make-believe.",
+    "ko": "생물, 존재"
    },
    {
-    "word": "attract",
+    "word": "horn",
     "forms": [
-     "attract"
+     "horns"
+    ],
+    "pos": "noun",
+    "en": "A horn is a hard, pointed thing that grows on the head of some animals.",
+    "ko": "뿔"
+   },
+   {
+    "word": "folk tale",
+    "forms": [
+     "folk tales"
+    ],
+    "pos": "noun",
+    "en": "A folk tale is an old story that people pass on by telling it.",
+    "ko": "민담, 옛이야기"
+   },
+   {
+    "word": "behave",
+    "forms": [
+     "behave"
     ],
     "pos": "verb",
-    "en": "to pull something closer",
-    "ko": "끌어당기다: 무언가를 가까이 당기는 거예요"
+    "en": "To behave means to act in a good and polite way.",
+    "ko": "얌전히 굴다, 바르게 행동하다"
    },
    {
-    "word": "demonstrate",
+    "word": "legend",
     "forms": [
-     "demonstrate"
-    ],
-    "pos": "verb",
-    "en": "to show how something works",
-    "ko": "보여 주다: 어떻게 되는지 직접 보여 주는 거예요"
-   },
-   {
-    "word": "compass",
-    "forms": [
-     "compass",
-     "compasses"
+     "legend"
     ],
     "pos": "noun",
-    "en": "a tool with a needle that always points north",
-    "ko": "나침반: 바늘이 늘 북쪽을 가리키는 도구예요"
+    "en": "A legend is an old story that many people tell, but it may not be true.",
+    "ko": "전설"
    },
    {
-    "word": "electrical",
+    "word": "costume",
     "forms": [
-     "electrical"
-    ],
-    "pos": "adjective",
-    "en": "having to do with electricity",
-    "ko": "전기의: 전기와 관련된 거예요"
-   },
-   {
-    "word": "current",
-    "forms": [
-     "current",
-     "currents"
+     "costume",
+     "costumes"
     ],
     "pos": "noun",
-    "en": "a flow of electricity",
-    "ko": "전류: 전기가 흐르는 거예요"
+    "en": "A costume is special clothing you wear to look like someone or something else.",
+    "ko": "의상, 분장 옷"
    },
    {
-    "word": "electromagnet",
+    "word": "mask",
     "forms": [
-     "electromagnet",
-     "electromagnets"
+     "masks"
     ],
     "pos": "noun",
-    "en": "a magnet that works only when electricity flows through it",
-    "ko": "전자석: 전기가 흐를 때만 자석이 되는 거예요"
+    "en": "A mask is something you wear over your face to hide it or look different.",
+    "ko": "가면"
    },
    {
-    "word": "wander",
+    "word": "proof",
     "forms": [
-     "wander",
-     "wanders"
+     "proof"
     ],
-    "pos": "verb",
-    "en": "to move around slowly without staying in one place",
-    "ko": "떠돌다: 한곳에 있지 않고 천천히 옮겨 다니는 거예요"
+    "pos": "noun",
+    "en": "Proof is something that shows a thing is true.",
+    "ko": "증거"
    }
   ],
-  "factNotes": [
-   "Opposite poles attract; Earth's magnetic pole near geographic north is magnetically a south pole, so the compass north end is drawn to it -> https://van.physics.illinois.edu/ask/listing/1332",
-   "Earth's field is generated in the outer core by moving liquid iron, which conducts electricity -> https://opentextbc.ca/physicalgeology2ed/chapter/9-3-earths-magnetic-field/",
-   "Magnetic north pole moved about 55 km per year (Canadian Arctic toward Siberia) -> https://www.npr.org/2019/02/04/691471616/as-magnetic-north-pole-zooms-toward-siberia-scientists-update-world-magnetic-mod",
-   "Current through coiled wire with iron core makes an electromagnet; scrapyard cranes cut power to release scrap -> https://www.howitworksdaily.com/how-do-electromagnets-work/"
-  ],
-  "summary": "Every magnet has a north pole and a south pole. Opposite poles pull together, and like poles push apart. A compass needle points north because Earth is a giant magnet made by moving iron deep inside. People also make electromagnets, which lift metal when the power is on and drop it when the power is off.",
-  "reservedFrom": "S2-P2-01",
   "sentenceLab": [
+   {
+    "sid": 10,
+    "chunks": [
+     "Saint Nicholas gives treats",
+     "to good children,",
+     "while grumpy Krampus",
+     "reminds everyone",
+     "to behave."
+    ],
+    "core": "Saint Nicholas gives treats, while Krampus reminds everyone.",
+    "easy": "Saint Nicholas gives treats to good kids. At the same time, grumpy Krampus tells everyone to be good.",
+    "ko": "성 니콜라스는 착한 아이들에게 선물을 주고, 그동안 투덜이 크람푸스는 모두에게 얌전히 굴라고 일러 준다.",
+    "tip": "while은 '~하는 동안, ~하는 반면'이라는 뜻으로 두 사람이 하는 일을 비교해요.",
+    "choices": [
+     "Saint Nicholas gives treats, and Krampus tells everyone to be good.",
+     "Krampus gives treats to good children.",
+     "Saint Nicholas is grumpy and does not give treats."
+    ],
+    "answer": 0,
+    "text": "Saint Nicholas gives treats to good children, while grumpy Krampus reminds everyone to behave."
+   },
    {
     "sid": 13,
     "chunks": [
-     "This flowing metal",
-     "carries electrical currents,",
-     "which create a magnetic field",
-     "around the whole planet."
+     "That is because",
+     "Krampus is a character",
+     "in a legend,",
+     "just like dragons and trolls",
+     "in fairy tales."
     ],
-    "core": "This metal carries currents.",
-    "easy": "The moving metal carries electricity. The electricity makes a magnetic field around all of Earth.",
-    "ko": "이 흐르는 금속은 전류를 실어 나르고, 그 전류가 행성 전체를 둘러싼 자기장을 만든다.",
-    "tip": "which는 앞의 electrical currents를 받아서 그 전류가 하는 일을 설명해요.",
+    "core": "Krampus is a character in a legend.",
+    "easy": "The reason is simple. Krampus is a made-up character, like dragons and trolls.",
+    "ko": "그 이유는 크람푸스가 동화 속 용이나 트롤처럼 전설 속 등장인물이기 때문이다.",
+    "tip": "That is because는 앞 문장의 이유를 설명할 때 써요. just like는 '~와 똑같이'라는 뜻이에요.",
     "choices": [
-     "The moving metal carries electricity, and that makes a magnetic field around Earth.",
-     "The magnetic field stops the metal from flowing.",
-     "Electrical currents freeze the metal inside Earth."
-    ],
-    "answer": 0,
-    "text": "This flowing metal carries electrical currents, which create a magnetic field around the whole planet."
-   },
-   {
-    "sid": 18,
-    "chunks": [
-     "When an electrical current flows",
-     "through a coil of wire",
-     "around iron,",
-     "the iron becomes an electromagnet."
-    ],
-    "core": "The iron becomes an electromagnet.",
-    "easy": "If electricity runs through wire wrapped around iron, the iron turns into a magnet.",
-    "ko": "철 주위에 감은 전선 코일에 전류가 흐르면, 그 철은 전자석이 된다.",
-    "tip": "When 부분이 조건이고, 결과는 the iron becomes ~ 부분이에요.",
-    "choices": [
-     "Iron always stays a magnet, even without electricity.",
-     "When electricity flows through wire around iron, the iron becomes a magnet.",
-     "Wire becomes iron when electricity flows."
+     "Dragons and trolls are real, but Krampus is not.",
+     "Krampus is a made-up character, the same as dragons and trolls in stories.",
+     "Krampus lives with dragons and trolls."
     ],
     "answer": 1,
-    "text": "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet."
+    "text": "That is because Krampus is a character in a legend, just like dragons and trolls in fairy tales."
    }
+  ],
+  "summary": "Krampus is a furry, horned character from old folk tales in the Alps. In the stories, he travels with Saint Nicholas on December 5 and reminds children to behave. Nobody has found a real Krampus, so he is a legend. Today, people wear Krampus costumes at a winter festival called the Krampus Run.",
+  "factNotes": [
+   "Krampus: folklore character mainly from German-speaking regions, especially Austria and Bavaria; accompanies St. Nicholas on Dec 5/6 -> https://blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil/",
+   "Name likely from Old High German Krampe (hook, claw) -> same LOC blog",
+   "Krampusnacht Dec 5; Krampuslauf, adults dress up and run through streets -> https://ca.news.yahoo.com/krampusnacht-origins-dark-german-tradition-112711773.html",
+   "Black hair, long tongue, bells, wooden masks -> https://en.wikipedia.org/wiki/Krampus",
+   "Scary details (sack, punishment) intentionally omitted per Ed (not too scary)"
   ]
  },
  {

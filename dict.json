@@ -17039,5 +17039,96 @@
   "pos": "phrase",
   "en": "Hafa Adai means hello in the Chamorro language.",
   "ko": "하파 데이: 차모로어로 '안녕하세요'"
+ },
+ {
+  "word": "horn",
+  "forms": [
+   "horns"
+  ],
+  "pos": "noun",
+  "en": "A horn is a hard, pointed thing that grows on the head of some animals.",
+  "ko": "뿔"
+ },
+ {
+  "word": "folk tale",
+  "forms": [
+   "folk tales"
+  ],
+  "pos": "noun",
+  "en": "A folk tale is an old story that people pass on by telling it.",
+  "ko": "민담, 옛이야기"
+ },
+ {
+  "word": "legend",
+  "forms": [
+   "legend"
+  ],
+  "pos": "noun",
+  "en": "A legend is an old story that many people tell, but it may not be true.",
+  "ko": "전설"
+ },
+ {
+  "word": "costume",
+  "forms": [
+   "costume",
+   "costumes"
+  ],
+  "pos": "noun",
+  "en": "A costume is special clothing you wear to look like someone or something else.",
+  "ko": "의상, 분장 옷"
+ },
+ {
+  "word": "proof",
+  "forms": [
+   "proof"
+  ],
+  "pos": "noun",
+  "en": "Proof is something that shows a thing is true.",
+  "ko": "증거"
+ },
+ {
+  "word": "Krampus",
+  "forms": [
+   "Krampus"
+  ],
+  "pos": "noun",
+  "en": "Krampus is a furry, horned character from old winter legends in the Alps.",
+  "ko": "크람푸스: 알프스 지역 겨울 전설 속 털복숭이 뿔 달린 캐릭터"
+ },
+ {
+  "word": "Alps",
+  "forms": [
+   "Alps"
+  ],
+  "pos": "noun",
+  "en": "The Alps are a group of tall, snowy mountains in Europe.",
+  "ko": "알프스산맥"
+ },
+ {
+  "word": "grumpy",
+  "forms": [
+   "grumpy"
+  ],
+  "pos": "adjective",
+  "en": "Grumpy means in a bad mood and a little cranky.",
+  "ko": "투덜거리는, 심술난"
+ },
+ {
+  "word": "jingling",
+  "forms": [
+   "jingling"
+  ],
+  "pos": "adjective",
+  "en": "Jingling means making small ringing sounds, like little bells.",
+  "ko": "딸랑거리는"
+ },
+ {
+  "word": "troll",
+  "forms": [
+   "trolls"
+  ],
+  "pos": "noun",
+  "en": "A troll is a make-believe creature from old stories.",
+  "ko": "트롤 (전설 속 괴물)"
  }
 ]
