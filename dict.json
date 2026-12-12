@@ -17148,5 +17148,1819 @@
   "pos": "adjective",
   "en": "Generous means happy to give and share with others.",
   "ko": "너그러운, 잘 베푸는"
+ },
+ {
+  "word": "stroke",
+  "forms": [
+   "strokes",
+   "stroke"
+  ],
+  "pos": "noun",
+  "en": "A stroke is one way of moving your arms and legs to swim.",
+  "ko": "영법 (수영 방법)"
+ },
+ {
+  "word": "ceiling",
+  "forms": [
+   "ceiling"
+  ],
+  "pos": "noun",
+  "en": "The ceiling is the top part of a room above you.",
+  "ko": "천장"
+ },
+ {
+  "word": "beginner",
+  "forms": [
+   "beginners"
+  ],
+  "pos": "noun",
+  "en": "A beginner is someone who is just starting to learn something.",
+  "ko": "초보자"
+ },
+ {
+  "word": "element",
+  "forms": [
+   "element"
+  ],
+  "pos": "noun",
+  "en": "An element is a basic substance that cannot be broken into simpler ones.",
+  "ko": "원소"
+ },
+ {
+  "word": "fizz",
+  "forms": [
+   "fizzes"
+  ],
+  "pos": "verb",
+  "en": "To fizz means to make lots of tiny bubbles with a hissing sound.",
+  "ko": "거품이 일다"
+ },
+ {
+  "word": "chlorine",
+  "forms": [
+   "chlorine"
+  ],
+  "pos": "noun",
+  "en": "Chlorine is a green gas that joins with sodium to make salt.",
+  "ko": "염소 (원소)"
+ },
+ {
+  "word": "sprinkle",
+  "forms": [
+   "sprinkle"
+  ],
+  "pos": "verb",
+  "en": "To sprinkle means to drop small bits over something.",
+  "ko": "뿌리다"
+ },
+ {
+  "word": "nerve",
+  "forms": [
+   "nerves"
+  ],
+  "pos": "noun",
+  "en": "Nerves carry messages between your brain and your body.",
+  "ko": "신경"
+ },
+ {
+  "word": "coast",
+  "forms": [
+   "coast"
+  ],
+  "pos": "noun",
+  "en": "The coast is the land next to the sea.",
+  "ko": "해안"
+ },
+ {
+  "word": "factory",
+  "forms": [
+   "factory",
+   "factories"
+  ],
+  "pos": "noun",
+  "en": "A factory is a big building where things are made by machines and workers.",
+  "ko": "공장"
+ },
+ {
+  "word": "petroglyph",
+  "forms": [
+   "Petroglyphs"
+  ],
+  "pos": "noun",
+  "en": "A petroglyph is a picture carved into rock long ago.",
+  "ko": "암각화"
+ },
+ {
+  "word": "heritage",
+  "forms": [
+   "heritage"
+  ],
+  "pos": "noun",
+  "en": "Heritage means special things from the past that we keep for the future.",
+  "ko": "유산"
+ },
+ {
+  "word": "court",
+  "forms": [
+   "court"
+  ],
+  "pos": "noun",
+  "en": "A court is a flat area where you play games like basketball.",
+  "ko": "코트, 경기장"
+ },
+ {
+  "word": "warm up",
+  "forms": [
+   "warm up"
+  ],
+  "pos": "verb",
+  "en": "To warm up means to move gently to get your body ready for exercise.",
+  "ko": "준비 운동을 하다"
+ },
+ {
+  "word": "sprint",
+  "forms": [
+   "sprinting"
+  ],
+  "pos": "verb",
+  "en": "To sprint means to run as fast as you can for a short time.",
+  "ko": "전력 질주하다"
+ },
+ {
+  "word": "pace",
+  "forms": [
+   "pace"
+  ],
+  "pos": "noun",
+  "en": "Pace is how fast you are moving.",
+  "ko": "속도, 페이스"
+ },
+ {
+  "word": "marathon",
+  "forms": [
+   "marathon"
+  ],
+  "pos": "noun",
+  "en": "A marathon is a running race that is more than 42 kilometers long.",
+  "ko": "마라톤"
+ },
+ {
+  "word": "tournament",
+  "forms": [
+   "tournament"
+  ],
+  "pos": "noun",
+  "en": "A tournament is a set of games where teams play to find the winner.",
+  "ko": "토너먼트, 대회"
+ },
+ {
+  "word": "celebrate",
+  "forms": [
+   "celebrated"
+  ],
+  "pos": "verb",
+  "en": "To celebrate means to do something fun because something good happened.",
+  "ko": "축하하다"
+ },
+ {
+  "word": "semifinal",
+  "forms": [
+   "semifinals"
+  ],
+  "pos": "noun",
+  "en": "A semifinal is the game that decides who plays in the final.",
+  "ko": "준결승"
+ },
+ {
+  "word": "volcano",
+  "forms": [
+   "volcano"
+  ],
+  "pos": "noun",
+  "en": "A volcano is a mountain that can send out hot melted rock.",
+  "ko": "화산"
+ },
+ {
+  "word": "erupt",
+  "forms": [
+   "erupted"
+  ],
+  "pos": "verb",
+  "en": "When a volcano erupts, lava and smoke burst out of it.",
+  "ko": "분출하다"
+ },
+ {
+  "word": "lava",
+  "forms": [
+   "lava"
+  ],
+  "pos": "noun",
+  "en": "Lava is very hot melted rock from a volcano.",
+  "ko": "용암"
+ },
+ {
+  "word": "crater",
+  "forms": [
+   "crater"
+  ],
+  "pos": "noun",
+  "en": "A crater is a big round hole at the top of a volcano.",
+  "ko": "분화구"
+ },
+ {
+  "word": "statue",
+  "forms": [
+   "statues"
+  ],
+  "pos": "noun",
+  "en": "A statue is a figure of a person or animal made of stone or metal.",
+  "ko": "조각상"
+ },
+ {
+  "word": "nickname",
+  "forms": [
+   "nickname"
+  ],
+  "pos": "noun",
+  "en": "A nickname is a fun name people use instead of the real name.",
+  "ko": "별명"
+ },
+ {
+  "word": "freedom",
+  "forms": [
+   "freedom"
+  ],
+  "pos": "noun",
+  "en": "Freedom means being able to live and choose how you want.",
+  "ko": "자유"
+ },
+ {
+  "word": "skyscraper",
+  "forms": [
+   "skyscrapers"
+  ],
+  "pos": "noun",
+  "en": "A skyscraper is a very tall building.",
+  "ko": "고층 건물"
+ },
+ {
+  "word": "rink",
+  "forms": [
+   "rink"
+  ],
+  "pos": "noun",
+  "en": "A rink is a flat area of ice for skating.",
+  "ko": "(스케이트) 링크"
+ },
+ {
+  "word": "stripe",
+  "forms": [
+   "stripes"
+  ],
+  "pos": "noun",
+  "en": "A stripe is a long, thin line of color.",
+  "ko": "줄무늬"
+ },
+ {
+  "word": "argue",
+  "forms": [
+   "argued",
+   "arguing"
+  ],
+  "pos": "verb",
+  "en": "To argue means to talk angrily because you disagree.",
+  "ko": "말다툼하다"
+ },
+ {
+  "word": "argument",
+  "forms": [
+   "argument"
+  ],
+  "pos": "noun",
+  "en": "An argument is a talk where people disagree angrily.",
+  "ko": "말다툼, 논쟁"
+ },
+ {
+  "word": "complaint",
+  "forms": [
+   "complaints"
+  ],
+  "pos": "noun",
+  "en": "A complaint is something you say when you are unhappy about something.",
+  "ko": "불평"
+ },
+ {
+  "word": "nervous",
+  "forms": [
+   "nervous"
+  ],
+  "pos": "adjective",
+  "en": "Nervous means worried and a little scared.",
+  "ko": "긴장한, 불안한"
+ },
+ {
+  "word": "small talk",
+  "forms": [
+   "Small talk"
+  ],
+  "pos": "noun",
+  "en": "Small talk is friendly, easy talk about simple things.",
+  "ko": "가벼운 대화, 스몰토크"
+ },
+ {
+  "word": "comfortable",
+  "forms": [
+   "comfortable"
+  ],
+  "pos": "adjective",
+  "en": "Comfortable means relaxed and at ease.",
+  "ko": "편안한"
+ },
+ {
+  "word": "ancient",
+  "forms": [
+   "ancient"
+  ],
+  "pos": "adjective",
+  "en": "Ancient means from a very long time ago.",
+  "ko": "고대의"
+ },
+ {
+  "word": "stem",
+  "forms": [
+   "stems"
+  ],
+  "pos": "noun",
+  "en": "A stem is the long main part of a plant.",
+  "ko": "줄기"
+ },
+ {
+  "word": "peel",
+  "forms": [
+   "peeled"
+  ],
+  "pos": "verb",
+  "en": "To peel means to take off the outer skin.",
+  "ko": "껍질을 벗기다"
+ },
+ {
+  "word": "strip",
+  "forms": [
+   "strips"
+  ],
+  "pos": "noun",
+  "en": "A strip is a long, thin piece of something.",
+  "ko": "가늘고 긴 조각"
+ },
+ {
+  "word": "pound",
+  "forms": [
+   "pounded"
+  ],
+  "pos": "verb",
+  "en": "To pound means to hit hard again and again.",
+  "ko": "두드리다"
+ },
+ {
+  "word": "scribe",
+  "forms": [
+   "Scribes"
+  ],
+  "pos": "noun",
+  "en": "A scribe was a person whose job was writing things down.",
+  "ko": "서기, 필경사"
+ },
+ {
+  "word": "scroll",
+  "forms": [
+   "scroll",
+   "scrolls"
+  ],
+  "pos": "noun",
+  "en": "A scroll is a long roll of paper with writing on it.",
+  "ko": "두루마리"
+ },
+ {
+  "word": "professional",
+  "forms": [
+   "professional"
+  ],
+  "pos": "adjective",
+  "en": "Professional means doing something as a paid job.",
+  "ko": "프로의, 직업의"
+ },
+ {
+  "word": "graduate",
+  "forms": [
+   "graduated"
+  ],
+  "pos": "verb",
+  "en": "To graduate means to finish school.",
+  "ko": "졸업하다"
+ },
+ {
+  "word": "playoffs",
+  "forms": [
+   "playoffs"
+  ],
+  "pos": "noun",
+  "en": "The playoffs are games after the season to decide the champion.",
+  "ko": "플레이오프"
+ },
+ {
+  "word": "championship",
+  "forms": [
+   "championship",
+   "championships"
+  ],
+  "pos": "noun",
+  "en": "A championship is the final contest to find the best team.",
+  "ko": "우승, 선수권"
+ },
+ {
+  "word": "foreign",
+  "forms": [
+   "foreign"
+  ],
+  "pos": "adjective",
+  "en": "Foreign means from another country.",
+  "ko": "외국의"
+ },
+ {
+  "word": "mascot",
+  "forms": [
+   "mascots"
+  ],
+  "pos": "noun",
+  "en": "A mascot is a person or animal costume that stands for a team.",
+  "ko": "마스코트"
+ },
+ {
+  "word": "division",
+  "forms": [
+   "divisions"
+  ],
+  "pos": "noun",
+  "en": "A division is one level or group in a league.",
+  "ko": "리그 등급, 디비전"
+ },
+ {
+  "word": "arena",
+  "forms": [
+   "arenas"
+  ],
+  "pos": "noun",
+  "en": "An arena is a large building where sports and shows take place.",
+  "ko": "경기장"
+ },
+ {
+  "word": "national team",
+  "forms": [
+   "national team"
+  ],
+  "pos": "noun",
+  "en": "A national team plays for its whole country.",
+  "ko": "국가대표팀"
+ },
+ {
+  "word": "ceremony",
+  "forms": [
+   "ceremony"
+  ],
+  "pos": "noun",
+  "en": "A ceremony is a special event with planned activities.",
+  "ko": "식, 의식"
+ },
+ {
+  "word": "athlete",
+  "forms": [
+   "athletes"
+  ],
+  "pos": "noun",
+  "en": "An athlete is a person who is good at sports and competes.",
+  "ko": "운동선수"
+ },
+ {
+  "word": "compete",
+  "forms": [
+   "compete"
+  ],
+  "pos": "verb",
+  "en": "To compete means to try to win against others.",
+  "ko": "겨루다"
+ },
+ {
+  "word": "organizer",
+  "forms": [
+   "organizers"
+  ],
+  "pos": "noun",
+  "en": "An organizer is a person who plans an event.",
+  "ko": "주최 측, 조직자"
+ },
+ {
+  "word": "tackle",
+  "forms": [
+   "tackle"
+  ],
+  "pos": "verb",
+  "en": "To tackle means to grab a player and bring them down.",
+  "ko": "태클하다"
+ },
+ {
+  "word": "racket",
+  "forms": [
+   "racket"
+  ],
+  "pos": "noun",
+  "en": "A racket is a bat with strings used to hit a ball.",
+  "ko": "라켓"
+ },
+ {
+  "word": "disability",
+  "forms": [
+   "disabilities"
+  ],
+  "pos": "noun",
+  "en": "A disability is a condition that makes some things harder to do.",
+  "ko": "장애"
+ },
+ {
+  "word": "atom",
+  "forms": [
+   "atoms"
+  ],
+  "pos": "noun",
+  "en": "An atom is the tiniest piece of an element.",
+  "ko": "원자"
+ },
+ {
+  "word": "graphite",
+  "forms": [
+   "graphite"
+  ],
+  "pos": "noun",
+  "en": "Graphite is a soft, gray kind of carbon used in pencils.",
+  "ko": "흑연"
+ },
+ {
+  "word": "diamond",
+  "forms": [
+   "diamond"
+  ],
+  "pos": "noun",
+  "en": "A diamond is a very hard, sparkling stone made of carbon.",
+  "ko": "다이아몬드"
+ },
+ {
+  "word": "carbon dioxide",
+  "forms": [
+   "carbon dioxide"
+  ],
+  "pos": "noun",
+  "en": "Carbon dioxide is a gas you breathe out and plants take in.",
+  "ko": "이산화탄소"
+ },
+ {
+  "word": "insurance",
+  "forms": [
+   "insurance"
+  ],
+  "pos": "noun",
+  "en": "Insurance is a plan that pays money if something bad happens.",
+  "ko": "보험"
+ },
+ {
+  "word": "electronics",
+  "forms": [
+   "electronics"
+  ],
+  "pos": "noun",
+  "en": "Electronics are machines that use electricity, like TVs and phones.",
+  "ko": "전자 제품, 전자"
+ },
+ {
+  "word": "memory chip",
+  "forms": [
+   "memory chips",
+   "memory chip"
+  ],
+  "pos": "noun",
+  "en": "A memory chip is a tiny part that stores information.",
+  "ko": "메모리 칩"
+ },
+ {
+  "word": "engineer",
+  "forms": [
+   "Engineers"
+  ],
+  "pos": "noun",
+  "en": "An engineer designs and builds machines or systems.",
+  "ko": "엔지니어, 기술자"
+ },
+ {
+  "word": "courage",
+  "forms": [
+   "courage"
+  ],
+  "pos": "noun",
+  "en": "Courage is being brave enough to do something hard.",
+  "ko": "용기"
+ },
+ {
+  "word": "savings",
+  "forms": [
+   "savings"
+  ],
+  "pos": "noun",
+  "en": "Savings are money you have kept instead of spending.",
+  "ko": "저축한 돈"
+ },
+ {
+  "word": "detective",
+  "forms": [
+   "detective"
+  ],
+  "pos": "noun",
+  "en": "A detective is a person who looks for clues to solve a mystery.",
+  "ko": "탐정"
+ },
+ {
+  "word": "priceless",
+  "forms": [
+   "priceless"
+  ],
+  "pos": "adjective",
+  "en": "Priceless means so valuable that no price is enough.",
+  "ko": "값을 매길 수 없는, 매우 귀중한"
+ },
+ {
+  "word": "investment",
+  "forms": [
+   "investments"
+  ],
+  "pos": "noun",
+  "en": "An investment is something you buy hoping it will grow in value.",
+  "ko": "투자"
+ },
+ {
+  "word": "acid",
+  "forms": [
+   "acid",
+   "acids"
+  ],
+  "pos": "noun",
+  "en": "An acid is a substance that often tastes sour, like lemon juice.",
+  "ko": "산"
+ },
+ {
+  "word": "base",
+  "forms": [
+   "bases"
+  ],
+  "pos": "noun",
+  "en": "A base is a substance that often feels slippery, like soap.",
+  "ko": "염기"
+ },
+ {
+  "word": "substance",
+  "forms": [
+   "substances"
+  ],
+  "pos": "noun",
+  "en": "A substance is a kind of material or stuff.",
+  "ko": "물질"
+ },
+ {
+  "word": "neutral",
+  "forms": [
+   "neutral"
+  ],
+  "pos": "adjective",
+  "en": "Neutral means not on either side.",
+  "ko": "중성의"
+ },
+ {
+  "word": "neutralize",
+  "forms": [
+   "neutralizing"
+  ],
+  "pos": "verb",
+  "en": "To neutralize means to make something weaker or balanced.",
+  "ko": "중화하다"
+ },
+ {
+  "word": "quarter",
+  "forms": [
+   "quarters"
+  ],
+  "pos": "noun",
+  "en": "A quarter is one of four parts of a game.",
+  "ko": "쿼터"
+ },
+ {
+  "word": "international",
+  "forms": [
+   "international"
+  ],
+  "pos": "adjective",
+  "en": "International means involving more than one country.",
+  "ko": "국제적인"
+ },
+ {
+  "word": "three-point line",
+  "forms": [
+   "three-point line"
+  ],
+  "pos": "noun",
+  "en": "The three-point line is the curved line where long shots count for three points.",
+  "ko": "3점 라인"
+ },
+ {
+  "word": "loyal",
+  "forms": [
+   "loyal"
+  ],
+  "pos": "adjective",
+  "en": "Loyal means always supporting someone.",
+  "ko": "충성스러운, 한결같은"
+ },
+ {
+  "word": "official",
+  "forms": [
+   "official"
+  ],
+  "pos": "noun",
+  "en": "An official is a person with an important job in a government.",
+  "ko": "관리, 공무원"
+ },
+ {
+  "word": "mash",
+  "forms": [
+   "mashed"
+  ],
+  "pos": "verb",
+  "en": "To mash means to crush something into a soft mixture.",
+  "ko": "으깨다"
+ },
+ {
+  "word": "pulp",
+  "forms": [
+   "pulp"
+  ],
+  "pos": "noun",
+  "en": "Pulp is a soft, wet mixture of tiny wood fibers used to make paper.",
+  "ko": "펄프"
+ },
+ {
+  "word": "fiber",
+  "forms": [
+   "fibers"
+  ],
+  "pos": "noun",
+  "en": "A fiber is a very thin thread.",
+  "ko": "섬유"
+ },
+ {
+  "word": "drain",
+  "forms": [
+   "drains"
+  ],
+  "pos": "verb",
+  "en": "To drain means to let liquid flow away.",
+  "ko": "(물이) 빠지다"
+ },
+ {
+  "word": "recycle",
+  "forms": [
+   "recycling"
+  ],
+  "pos": "verb",
+  "en": "To recycle means to use something again to make new things.",
+  "ko": "재활용하다"
+ },
+ {
+  "word": "nutrient",
+  "forms": [
+   "nutrients"
+  ],
+  "pos": "noun",
+  "en": "A nutrient is something in food that your body needs to grow and stay healthy.",
+  "ko": "영양소"
+ },
+ {
+  "word": "unsaturated fat",
+  "forms": [
+   "Unsaturated fats"
+  ],
+  "pos": "noun",
+  "en": "Unsaturated fat is a helpful fat that is usually liquid, like olive oil.",
+  "ko": "불포화지방"
+ },
+ {
+  "word": "saturated fat",
+  "forms": [
+   "Saturated fats"
+  ],
+  "pos": "noun",
+  "en": "Saturated fat is a fat that is usually solid, like butter.",
+  "ko": "포화지방"
+ },
+ {
+  "word": "trans fat",
+  "forms": [
+   "Trans fats",
+   "trans fat"
+  ],
+  "pos": "noun",
+  "en": "Trans fat is a harmful fat often made in factories.",
+  "ko": "트랜스지방"
+ },
+ {
+  "word": "cholesterol",
+  "forms": [
+   "cholesterol"
+  ],
+  "pos": "noun",
+  "en": "Cholesterol is a fatty substance in your blood.",
+  "ko": "콜레스테롤"
+ },
+ {
+  "word": "clog",
+  "forms": [
+   "clog"
+  ],
+  "pos": "verb",
+  "en": "To clog means to block something.",
+  "ko": "막다"
+ },
+ {
+  "word": "digest",
+  "forms": [
+   "digest"
+  ],
+  "pos": "verb",
+  "en": "To digest means to break down food in your body.",
+  "ko": "소화하다"
+ },
+ {
+  "word": "fiber",
+  "forms": [
+   "fiber"
+  ],
+  "pos": "noun",
+  "en": "Fiber is the part of plant foods your body cannot digest but that helps it work well.",
+  "ko": "식이섬유"
+ },
+ {
+  "word": "gas",
+  "forms": [
+   "gas"
+  ],
+  "pos": "noun",
+  "en": "A gas is something like air that has no fixed shape.",
+  "ko": "기체"
+ },
+ {
+  "word": "sniff",
+  "forms": [
+   "sniff"
+  ],
+  "pos": "verb",
+  "en": "To sniff means to smell something by breathing in through your nose.",
+  "ko": "냄새 맡다"
+ },
+ {
+  "word": "airship",
+  "forms": [
+   "airships"
+  ],
+  "pos": "noun",
+  "en": "An airship is a large aircraft filled with gas that floats.",
+  "ko": "비행선"
+ },
+ {
+  "word": "eclipse",
+  "forms": [
+   "eclipse"
+  ],
+  "pos": "noun",
+  "en": "An eclipse happens when the Moon blocks the Sun's light.",
+  "ko": "일식, 월식"
+ },
+ {
+  "word": "harvest",
+  "forms": [
+   "harvest"
+  ],
+  "pos": "noun",
+  "en": "Harvest is the time when farmers gather their crops.",
+  "ko": "수확"
+ },
+ {
+  "word": "stack",
+  "forms": [
+   "stacked"
+  ],
+  "pos": "verb",
+  "en": "To stack means to put things on top of each other.",
+  "ko": "쌓다"
+ },
+ {
+  "word": "bundle",
+  "forms": [
+   "bundles"
+  ],
+  "pos": "noun",
+  "en": "A bundle is a group of things tied together.",
+  "ko": "다발, 묶음"
+ },
+ {
+  "word": "puzzled",
+  "forms": [
+   "puzzled"
+  ],
+  "pos": "adjective",
+  "en": "Puzzled means confused.",
+  "ko": "어리둥절한"
+ },
+ {
+  "word": "symbiosis",
+  "forms": [
+   "symbiosis"
+  ],
+  "pos": "noun",
+  "en": "Symbiosis is when two different living things live closely together.",
+  "ko": "공생"
+ },
+ {
+  "word": "partner",
+  "forms": [
+   "partners"
+  ],
+  "pos": "noun",
+  "en": "A partner is someone who works together with you.",
+  "ko": "짝, 협력자"
+ },
+ {
+  "word": "slimy",
+  "forms": [
+   "slimy"
+  ],
+  "pos": "adjective",
+  "en": "Slimy means wet and slippery.",
+  "ko": "끈적끈적한"
+ },
+ {
+  "word": "tick",
+  "forms": [
+   "ticks"
+  ],
+  "pos": "noun",
+  "en": "A tick is a tiny bug that bites animals and drinks blood.",
+  "ko": "진드기"
+ },
+ {
+  "word": "pest",
+  "forms": [
+   "pests"
+  ],
+  "pos": "noun",
+  "en": "A pest is a small animal or bug that causes trouble.",
+  "ko": "해충"
+ },
+ {
+  "word": "pollen",
+  "forms": [
+   "pollen"
+  ],
+  "pos": "noun",
+  "en": "Pollen is a yellow powder that flowers make.",
+  "ko": "꽃가루"
+ },
+ {
+  "word": "suspension bridge",
+  "forms": [
+   "suspension bridge",
+   "suspension"
+  ],
+  "pos": "noun",
+  "en": "A suspension bridge has a road that hangs from cables.",
+  "ko": "현수교"
+ },
+ {
+  "word": "cable",
+  "forms": [
+   "cables",
+   "cable"
+  ],
+  "pos": "noun",
+  "en": "A cable is a very thick, strong rope made of wire.",
+  "ko": "케이블, 강철 줄"
+ },
+ {
+  "word": "strait",
+  "forms": [
+   "strait"
+  ],
+  "pos": "noun",
+  "en": "A strait is a narrow path of water between two lands.",
+  "ko": "해협"
+ },
+ {
+  "word": "fog",
+  "forms": [
+   "fog"
+  ],
+  "pos": "noun",
+  "en": "Fog is a cloud close to the ground that is hard to see through.",
+  "ko": "안개"
+ },
+ {
+  "word": "steel",
+  "forms": [
+   "steel"
+  ],
+  "pos": "noun",
+  "en": "Steel is a very strong metal made from iron.",
+  "ko": "강철"
+ },
+ {
+  "word": "gravity",
+  "forms": [
+   "gravity"
+  ],
+  "pos": "noun",
+  "en": "Gravity is the force that pulls things toward each other, like toward the ground.",
+  "ko": "중력"
+ },
+ {
+  "word": "measure",
+  "forms": [
+   "measure",
+   "measures"
+  ],
+  "pos": "verb",
+  "en": "To measure means to find out the size or amount of something.",
+  "ko": "측정하다"
+ },
+ {
+  "word": "mass",
+  "forms": [
+   "mass"
+  ],
+  "pos": "noun",
+  "en": "Mass is the amount of stuff something is made of.",
+  "ko": "질량"
+ },
+ {
+  "word": "telescope",
+  "forms": [
+   "telescope"
+  ],
+  "pos": "noun",
+  "en": "A telescope is a tool that makes faraway things look closer.",
+  "ko": "망원경"
+ },
+ {
+  "word": "gas giant",
+  "forms": [
+   "gas giant"
+  ],
+  "pos": "noun",
+  "en": "A gas giant is a huge planet made mostly of gas.",
+  "ko": "거대 가스 행성"
+ },
+ {
+  "word": "hurricane",
+  "forms": [
+   "hurricane"
+  ],
+  "pos": "noun",
+  "en": "A hurricane is a huge storm with very strong winds.",
+  "ko": "허리케인, 태풍"
+ },
+ {
+  "word": "swirl",
+  "forms": [
+   "swirling"
+  ],
+  "pos": "verb",
+  "en": "To swirl means to spin around and around.",
+  "ko": "소용돌이치다"
+ },
+ {
+  "word": "spacecraft",
+  "forms": [
+   "spacecraft"
+  ],
+  "pos": "noun",
+  "en": "A spacecraft is a vehicle that travels in space.",
+  "ko": "우주선"
+ },
+ {
+  "word": "sketch",
+  "forms": [
+   "sketched"
+  ],
+  "pos": "verb",
+  "en": "To sketch means to draw or plan something quickly.",
+  "ko": "대략 그리다, 구상하다"
+ },
+ {
+  "word": "release",
+  "forms": [
+   "released"
+  ],
+  "pos": "verb",
+  "en": "To release means to make something available to people.",
+  "ko": "출시하다"
+ },
+ {
+  "word": "artificial intelligence",
+  "forms": [
+   "artificial intelligence"
+  ],
+  "pos": "noun",
+  "en": "Artificial intelligence is when computers learn and think like people.",
+  "ko": "인공지능"
+ },
+ {
+  "word": "researcher",
+  "forms": [
+   "researchers",
+   "researcher"
+  ],
+  "pos": "noun",
+  "en": "A researcher is a person who studies something carefully.",
+  "ko": "연구자"
+ },
+ {
+  "word": "valuable",
+  "forms": [
+   "valuable"
+  ],
+  "pos": "adjective",
+  "en": "Valuable means worth a lot of money.",
+  "ko": "가치 있는"
+ },
+ {
+  "word": "discovery",
+  "forms": [
+   "discovery"
+  ],
+  "pos": "noun",
+  "en": "A discovery is finding something new.",
+  "ko": "발견"
+ },
+ {
+  "word": "electron",
+  "forms": [
+   "electrons",
+   "electron"
+  ],
+  "pos": "noun",
+  "en": "An electron is a tiny particle that moves around the center of an atom.",
+  "ko": "전자"
+ },
+ {
+  "word": "complete",
+  "forms": [
+   "complete"
+  ],
+  "pos": "verb",
+  "en": "To complete means to finish or make full.",
+  "ko": "완성하다, 채우다"
+ },
+ {
+  "word": "bond",
+  "forms": [
+   "bond"
+  ],
+  "pos": "noun",
+  "en": "A bond is a connection that holds atoms together.",
+  "ko": "결합"
+ },
+ {
+  "word": "ionic bond",
+  "forms": [
+   "ionic bond"
+  ],
+  "pos": "noun",
+  "en": "An ionic bond forms when one atom gives electrons to another.",
+  "ko": "이온 결합"
+ },
+ {
+  "word": "covalent bond",
+  "forms": [
+   "covalent bond"
+  ],
+  "pos": "noun",
+  "en": "A covalent bond forms when atoms share electrons.",
+  "ko": "공유 결합"
+ },
+ {
+  "word": "crystal",
+  "forms": [
+   "crystals"
+  ],
+  "pos": "noun",
+  "en": "A crystal is a solid with a neat, repeating shape.",
+  "ko": "결정"
+ },
+ {
+  "word": "extinction",
+  "forms": [
+   "extinction"
+  ],
+  "pos": "noun",
+  "en": "Extinction is when a kind of living thing dies out completely.",
+  "ko": "멸종"
+ },
+ {
+  "word": "hypothesis",
+  "forms": [
+   "hypothesis",
+   "hypotheses"
+  ],
+  "pos": "noun",
+  "en": "A hypothesis is an idea that scientists test to see if it is true.",
+  "ko": "가설"
+ },
+ {
+  "word": "asteroid",
+  "forms": [
+   "asteroid"
+  ],
+  "pos": "noun",
+  "en": "An asteroid is a big space rock.",
+  "ko": "소행성"
+ },
+ {
+  "word": "poisonous",
+  "forms": [
+   "poisonous"
+  ],
+  "pos": "adjective",
+  "en": "Poisonous means able to harm or kill if breathed or eaten.",
+  "ko": "독성의"
+ },
+ {
+  "word": "evidence",
+  "forms": [
+   "evidence"
+  ],
+  "pos": "noun",
+  "en": "Evidence is information that shows something is true.",
+  "ko": "증거"
+ },
+ {
+  "word": "relative",
+  "forms": [
+   "relatives"
+  ],
+  "pos": "noun",
+  "en": "A relative is a family member, near or far.",
+  "ko": "친척"
+ },
+ {
+  "word": "semiconductor",
+  "forms": [
+   "semiconductor"
+  ],
+  "pos": "noun",
+  "en": "A semiconductor is a material used to make computer chips.",
+  "ko": "반도체"
+ },
+ {
+  "word": "engineer",
+  "forms": [
+   "engineer"
+  ],
+  "pos": "noun",
+  "en": "An engineer designs and builds machines or systems.",
+  "ko": "엔지니어"
+ },
+ {
+  "word": "customer",
+  "forms": [
+   "customers"
+  ],
+  "pos": "noun",
+  "en": "A customer is a person or company that buys something.",
+  "ko": "고객"
+ },
+ {
+  "word": "transistor",
+  "forms": [
+   "transistors"
+  ],
+  "pos": "noun",
+  "en": "A transistor is a tiny switch inside a chip.",
+  "ko": "트랜지스터"
+ },
+ {
+  "word": "industry",
+  "forms": [
+   "industry"
+  ],
+  "pos": "noun",
+  "en": "An industry is a group of businesses that make the same kind of product.",
+  "ko": "산업"
+ },
+ {
+  "word": "acidic",
+  "forms": [
+   "acidic"
+  ],
+  "pos": "adjective",
+  "en": "Acidic means having acid in it.",
+  "ko": "산성의"
+ },
+ {
+  "word": "alkali",
+  "forms": [
+   "alkalis"
+  ],
+  "pos": "noun",
+  "en": "An alkali is a base that dissolves in water, like soap.",
+  "ko": "알칼리"
+ },
+ {
+  "word": "anemone",
+  "forms": [
+   "anemone"
+  ],
+  "pos": "noun",
+  "en": "A sea anemone is a soft sea animal with stinging arms.",
+  "ko": "말미잘"
+ },
+ {
+  "word": "avocado",
+  "forms": [
+   "avocados"
+  ],
+  "pos": "noun",
+  "en": "An avocado is a green fruit with a big seed and creamy inside.",
+  "ko": "아보카도"
+ },
+ {
+  "word": "backstroke",
+  "forms": [
+   "backstroke"
+  ],
+  "pos": "noun",
+  "en": "Backstroke is a way of swimming on your back.",
+  "ko": "배영"
+ },
+ {
+  "word": "freestyle",
+  "forms": [
+   "freestyle"
+  ],
+  "pos": "noun",
+  "en": "Freestyle is the fastest way of swimming, also called front crawl.",
+  "ko": "자유형"
+ },
+ {
+  "word": "butterfly",
+  "forms": [
+   "butterfly"
+  ],
+  "pos": "noun",
+  "en": "Butterfly is a swimming stroke where both arms swing over the water together; also an insect with colorful wings.",
+  "ko": "접영, 나비"
+ },
+ {
+  "word": "bacteria",
+  "forms": [
+   "bacteria"
+  ],
+  "pos": "noun",
+  "en": "Bacteria are tiny living things too small to see.",
+  "ko": "세균, 박테리아"
+ },
+ {
+  "word": "carbohydrate",
+  "forms": [
+   "carbohydrates"
+  ],
+  "pos": "noun",
+  "en": "Carbohydrates are nutrients in rice and bread that give energy.",
+  "ko": "탄수화물"
+ },
+ {
+  "word": "protein",
+  "forms": [
+   "proteins"
+  ],
+  "pos": "noun",
+  "en": "Protein is a nutrient in meat, eggs, and beans that builds muscles.",
+  "ko": "단백질"
+ },
+ {
+  "word": "clownfish",
+  "forms": [
+   "clownfish"
+  ],
+  "pos": "noun",
+  "en": "A clownfish is a small orange and white fish that lives in sea anemones.",
+  "ko": "흰동가리"
+ },
+ {
+  "word": "costless",
+  "forms": [
+   "costless"
+  ],
+  "pos": "adjective",
+  "en": "Costless means it costs nothing.",
+  "ko": "비용이 들지 않는"
+ },
+ {
+  "word": "cupboard",
+  "forms": [
+   "cupboards"
+  ],
+  "pos": "noun",
+  "en": "A cupboard is a cabinet with doors for keeping things.",
+  "ko": "찬장"
+ },
+ {
+  "word": "dinosaur",
+  "forms": [
+   "dinosaurs"
+  ],
+  "pos": "noun",
+  "en": "A dinosaur was a reptile that lived millions of years ago.",
+  "ko": "공룡"
+ },
+ {
+  "word": "iridium",
+  "forms": [
+   "iridium"
+  ],
+  "pos": "noun",
+  "en": "Iridium is a rare, hard metal found in space rocks.",
+  "ko": "이리듐"
+ },
+ {
+  "word": "kangaroo",
+  "forms": [
+   "kangaroos"
+  ],
+  "pos": "noun",
+  "en": "A kangaroo is an Australian animal that hops on strong back legs.",
+  "ko": "캥거루"
+ },
+ {
+  "word": "lacrosse",
+  "forms": [
+   "lacrosse"
+  ],
+  "pos": "noun",
+  "en": "Lacrosse is a sport played with a stick that has a net on the end.",
+  "ko": "라크로스"
+ },
+ {
+  "word": "mackerel",
+  "forms": [
+   "mackerel"
+  ],
+  "pos": "noun",
+  "en": "Mackerel is a kind of fish found in the sea.",
+  "ko": "고등어"
+ },
+ {
+  "word": "margarine",
+  "forms": [
+   "margarine"
+  ],
+  "pos": "noun",
+  "en": "Margarine is a spread made from oil, used like butter.",
+  "ko": "마가린"
+ },
+ {
+  "word": "microscope",
+  "forms": [
+   "microscope"
+  ],
+  "pos": "noun",
+  "en": "A microscope makes tiny things look bigger.",
+  "ko": "현미경"
+ },
+ {
+  "word": "mulberry",
+  "forms": [
+   "mulberry"
+  ],
+  "pos": "noun",
+  "en": "A mulberry is a tree whose bark is used to make hanji paper.",
+  "ko": "뽕나무, 닥나무"
+ },
+ {
+  "word": "nectar",
+  "forms": [
+   "nectar"
+  ],
+  "pos": "noun",
+  "en": "Nectar is the sweet liquid inside flowers.",
+  "ko": "꿀(화밀)"
+ },
+ {
+  "word": "oxpecker",
+  "forms": [
+   "oxpeckers"
+  ],
+  "pos": "noun",
+  "en": "An oxpecker is an African bird that eats bugs off large animals.",
+  "ko": "소등쪼기새"
+ },
+ {
+  "word": "oxygen",
+  "forms": [
+   "oxygen"
+  ],
+  "pos": "noun",
+  "en": "Oxygen is the gas in air that we need to breathe.",
+  "ko": "산소"
+ },
+ {
+  "word": "papyrus",
+  "forms": [
+   "papyrus"
+  ],
+  "pos": "noun",
+  "en": "Papyrus is a water plant used by ancient Egyptians to make writing sheets.",
+  "ko": "파피루스"
+ },
+ {
+  "word": "railroad",
+  "forms": [
+   "railroad"
+  ],
+  "pos": "noun",
+  "en": "A railroad is a track and system of trains.",
+  "ko": "철도"
+ },
+ {
+  "word": "reed",
+  "forms": [
+   "reeds"
+  ],
+  "pos": "noun",
+  "en": "A reed is a tall, thin grass that grows near water.",
+  "ko": "갈대"
+ },
+ {
+  "word": "shipyard",
+  "forms": [
+   "shipyards"
+  ],
+  "pos": "noun",
+  "en": "A shipyard is a place where ships are built.",
+  "ko": "조선소"
+ },
+ {
+  "word": "slippery",
+  "forms": [
+   "slippery"
+  ],
+  "pos": "adjective",
+  "en": "Slippery means smooth and hard to hold.",
+  "ko": "미끄러운"
+ },
+ {
+  "word": "tangerine",
+  "forms": [
+   "tangerines"
+  ],
+  "pos": "noun",
+  "en": "A tangerine is a small, sweet orange fruit.",
+  "ko": "귤"
+ },
+ {
+  "word": "indicator",
+  "forms": [
+   "indicator"
+  ],
+  "pos": "noun",
+  "en": "An indicator is something that shows a result, often by changing color.",
+  "ko": "지시약, 표시"
+ },
+ {
+  "word": "mixture",
+  "forms": [
+   "mixture"
+  ],
+  "pos": "noun",
+  "en": "A mixture is things mixed together.",
+  "ko": "혼합물"
+ },
+ {
+  "word": "oatmeal",
+  "forms": [
+   "oatmeal"
+  ],
+  "pos": "noun",
+  "en": "Oatmeal is a soft food made from oats.",
+  "ko": "오트밀"
+ },
+ {
+  "word": "syrup",
+  "forms": [
+   "syrup"
+  ],
+  "pos": "noun",
+  "en": "Syrup is a thick, sweet liquid.",
+  "ko": "시럽, 청"
+ },
+ {
+  "word": "mild",
+  "forms": [
+   "milder"
+  ],
+  "pos": "adjective",
+  "en": "Mild means gentle and not strong.",
+  "ko": "순한"
+ },
+ {
+  "word": "vanish",
+  "forms": [
+   "vanished"
+  ],
+  "pos": "verb",
+  "en": "To vanish means to disappear.",
+  "ko": "사라지다"
+ },
+ {
+  "word": "virus",
+  "forms": [
+   "virus"
+  ],
+  "pos": "noun",
+  "en": "A virus is a tiny germ that can make you sick.",
+  "ko": "바이러스"
+ },
+ {
+  "word": "distant",
+  "forms": [
+   "distant"
+  ],
+  "pos": "adjective",
+  "en": "Distant means far away.",
+  "ko": "먼"
+ },
+ {
+  "word": "cousin",
+  "forms": [
+   "cousin"
+  ],
+  "pos": "noun",
+  "en": "Your cousin is the child of your aunt or uncle.",
+  "ko": "사촌"
+ },
+ {
+  "word": "broom",
+  "forms": [
+   "broom"
+  ],
+  "pos": "noun",
+  "en": "A broom is a brush with a long handle for sweeping.",
+  "ko": "빗자루"
+ },
+ {
+  "word": "mill",
+  "forms": [
+   "mills"
+  ],
+  "pos": "noun",
+  "en": "A mill is a factory where things like paper or flour are made.",
+  "ko": "공장, 방앗간"
+ },
+ {
+  "word": "roller",
+  "forms": [
+   "rollers"
+  ],
+  "pos": "noun",
+  "en": "A roller is a round tube that rolls to press or flatten things.",
+  "ko": "롤러"
+ },
+ {
+  "word": "tissue",
+  "forms": [
+   "tissues"
+  ],
+  "pos": "noun",
+  "en": "A tissue is a soft, thin paper for wiping your nose.",
+  "ko": "화장지"
+ },
+ {
+  "word": "peninsula",
+  "forms": [
+   "peninsula"
+  ],
+  "pos": "noun",
+  "en": "A peninsula is land with water on three sides.",
+  "ko": "반도"
+ },
+ {
+  "word": "sparrow",
+  "forms": [
+   "sparrow"
+  ],
+  "pos": "noun",
+  "en": "A sparrow is a small brown bird.",
+  "ko": "참새"
+ },
+ {
+  "word": "pigeon",
+  "forms": [
+   "pigeon"
+  ],
+  "pos": "noun",
+  "en": "A pigeon is a gray bird often seen in cities.",
+  "ko": "비둘기"
+ },
+ {
+  "word": "zebra",
+  "forms": [
+   "zebras"
+  ],
+  "pos": "noun",
+  "en": "A zebra is an African animal with black and white stripes.",
+  "ko": "얼룩말"
+ },
+ {
+  "word": "buffalo",
+  "forms": [
+   "buffaloes"
+  ],
+  "pos": "noun",
+  "en": "A buffalo is a large wild animal like a big cow.",
+  "ko": "물소"
+ },
+ {
+  "word": "technology",
+  "forms": [
+   "technology"
+  ],
+  "pos": "noun",
+  "en": "Technology is the use of science to make useful machines and tools.",
+  "ko": "기술"
+ },
+ {
+  "word": "smartphone",
+  "forms": [
+   "smartphones"
+  ],
+  "pos": "noun",
+  "en": "A smartphone is a phone that works like a small computer.",
+  "ko": "스마트폰"
+ },
+ {
+  "word": "hareubang",
+  "forms": [
+   "hareubang"
+  ],
+  "pos": "noun",
+  "en": "Dol hareubang are stone grandfather statues on Jeju Island.",
+  "ko": "돌하르방"
+ },
+ {
+  "word": "maesil",
+  "forms": [
+   "maesil"
+  ],
+  "pos": "noun",
+  "en": "Maesil is a Korean green plum often made into a sweet syrup.",
+  "ko": "매실"
+ },
+ {
+  "word": "hanji",
+  "forms": [
+   "hanji"
+  ],
+  "pos": "noun",
+  "en": "Hanji is traditional Korean paper made from mulberry bark.",
+  "ko": "한지"
+ },
+ {
+  "word": "volcanic",
+  "forms": [
+   "volcanic"
+  ],
+  "pos": "adjective",
+  "en": "Volcanic means made by or coming from a volcano.",
+  "ko": "화산의"
+ },
+ {
+  "word": "homemade",
+  "forms": [
+   "homemade"
+  ],
+  "pos": "adjective",
+  "en": "Homemade means made at home by yourself.",
+  "ko": "손수 만든"
  }
 ]
