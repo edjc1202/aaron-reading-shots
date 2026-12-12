@@ -17130,5 +17130,23 @@
   "pos": "noun",
   "en": "A troll is a make-believe creature from old stories.",
   "ko": "트롤 (전설 속 괴물)"
+ },
+ {
+  "word": "opposite",
+  "forms": [
+   "opposite"
+  ],
+  "pos": "noun",
+  "en": "The opposite of something is the thing that is completely different from it.",
+  "ko": "정반대"
+ },
+ {
+  "word": "generous",
+  "forms": [
+   "generous"
+  ],
+  "pos": "adjective",
+  "en": "Generous means happy to give and share with others.",
+  "ko": "너그러운, 잘 베푸는"
  }
 ]

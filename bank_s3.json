@@ -5504,8 +5504,8 @@
  },
  {
   "id": "S3-P2-00",
-  "title": "Is Krampus Real?",
-  "short": "Is Krampus Real?",
+  "title": "Krampus: Saint Nicholas's Grumpy Helper",
+  "short": "Krampus",
   "topic": "history",
   "season": 3,
   "league": "Rookie League",
@@ -5514,36 +5514,36 @@
   "dateAdded": "2026-12-12",
   "status": "approved",
   "lexileEst": "약 700~800L (추정)",
-  "source": "Claude 작성 (Ed 소재 메모 2026-12-12, 동빈이 질문)",
+  "source": "Claude 작성 (Ed 소재 메모 2026-12-12, 동빈이 질문. 2026-12-12 수정: 실재 여부 대신 기원·내용·교훈 중심)",
   "paragraphs": [
    [
-    "Every December, children in Austria hear stories about a strange visitor named Krampus.",
-    "He is a furry creature with long horns, a long red tongue, and a jingling bell.",
-    "Some kids hear about him and ask a very good question.",
-    "Is Krampus real, or is he just a story?",
-    "To find the answer, we need to look at where his story comes from."
+    "Every December, children in Austria hear an old story about a visitor named Krampus.",
+    "He is furry, with long horns, a long red tongue, and a jingling bell.",
+    "Krampus may look a little grumpy, but his story is hundreds of years old.",
+    "Today, many children in Austria and Germany know his name.",
+    "It began with people who lived in the Alps, the snowy mountains of Austria and southern Germany."
    ],
    [
-    "Krampus comes from old folk tales told in the Alps.",
-    "The Alps are tall, snowy mountains in Austria and southern Germany.",
-    "In these stories, he travels with Saint Nicholas, a kind man who brings gifts to children.",
-    "They visit on the night of December 5, which people still call Krampus Night.",
-    "Saint Nicholas gives treats to good children, while grumpy Krampus reminds everyone to behave."
+    "In the story, Krampus travels with Saint Nicholas, a kind man who loves children.",
+    "They visit homes on the night of December 5, which is called Krampus Night.",
+    "When a bell jingles outside, children know the two visitors are near.",
+    "Before bed, children clean their boots and leave them by the door.",
+    "Saint Nicholas fills the boots, while grumpy Krampus watches with a frown.",
+    "In the morning, good children find nuts, oranges, and sweets inside."
    ],
    [
-    "Many people think his name comes from an old German word that means \"claw.\"",
-    "Nobody has ever found a real Krampus, his footprints, or his bones.",
-    "That is because Krampus is a character in a legend, just like dragons and trolls in fairy tales.",
-    "A legend is a story that people tell again and again for hundreds of years."
+    "Many people think the name Krampus comes from an old German word that means \"claw.\"",
+    "In the old stories, Krampus is the opposite of Saint Nicholas.",
+    "Saint Nicholas is gentle and generous, but Krampus is loud and grumpy.",
+    "Together, they remind children that every choice they make matters."
    ],
    [
-    "Today, Krampus is mostly part of a winter festival called the Krampus Run.",
-    "Grown-ups put on furry costumes and carved wooden masks.",
-    "Then they march through the streets, shaking loud bells.",
-    "Under every costume is just a person.",
-    "Many of them even take off their masks to smile and wave hello.",
-    "So when you hear a strange story, ask who told it first and whether anyone has real proof.",
-    "That simple question can turn a scary story into an interesting piece of history!"
+    "So what is the lesson of the Krampus story?",
+    "Kind words, sharing, and helping at home make the winter season bright.",
+    "Saint Nicholas cheers for good choices, and Krampus's frown says, \"You can do better!\"",
+    "When children make a mistake, they can say sorry and try again the next day.",
+    "That is why families in the Alps still tell this story every winter.",
+    "Krampus may be grumpy, but his story helps children remember to be their best selves!"
    ]
   ],
   "questions": [
@@ -5553,85 +5553,85 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Krampus is a real animal that lives in the Alps.",
-     "Krampus is a character from old legends, and today people dress up as him at a festival.",
-     "Saint Nicholas lives in Austria with Krampus.",
-     "Children in Austria get no gifts in December."
+     "Krampus is a famous singer from Austria.",
+     "The old Krampus story comes from the Alps and reminds children to be kind and do their best.",
+     "Children in Austria never clean their boots.",
+     "Saint Nicholas lives alone in the mountains."
     ],
     "answer": 1,
     "evidence": [],
-    "explain": "The passage explains that Krampus comes from old stories, that no real Krampus has been found, and that people now dress up as him at a festival."
+    "explain": "The passage tells where the Krampus story comes from, what happens in the story, and the lesson it teaches children."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "Who does Krampus travel with in the old stories?",
+    "prompt": "What do children leave by the door on Krampus Night?",
     "choices": [
-     "A troll",
-     "A dragon",
-     "Saint Nicholas",
-     "A group of children"
+     "Their boots",
+     "Their bells",
+     "A bowl of soup",
+     "A letter to Krampus"
     ],
-    "answer": 2,
+    "answer": 0,
     "evidence": [
-     8
+     9
     ],
-    "explain": "Paragraph 2 says Krampus travels with Saint Nicholas, a kind man who brings gifts."
+    "explain": "Paragraph 2 says children clean their boots and leave them by the door before bed."
    },
    {
     "qid": "q3",
     "type": "not",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the Krampus Run?",
+    "prompt": "Which is NOT true about the story?",
     "choices": [
-     "It is a winter festival.",
-     "People wear furry costumes and masks.",
-     "People march through the streets with bells.",
-     "A real Krampus leads the march."
+     "Krampus travels with Saint Nicholas.",
+     "They visit on the night of December 5.",
+     "Saint Nicholas is gentle and generous.",
+     "Krampus fills the boots with sweets."
     ],
     "answer": 3,
     "evidence": [
-     18
+     10
     ],
-    "explain": "Paragraph 4 says that under every costume is just a person. There is no real Krampus."
+    "explain": "Paragraph 2 says Saint Nicholas fills the boots. Krampus only watches with a frown."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "How do we know Krampus is a legend and not a real creature?",
+    "prompt": "Why do families in the Alps still tell the Krampus story?",
     "choices": [
-     "Because he only comes in summer",
-     "Because no one has found real proof of him, and people still tell his story as a tale",
-     "Because he is too small to see",
-     "Because Saint Nicholas told everyone"
+     "Because Krampus brings the most presents",
+     "Because it helps children remember to be kind and try their best",
+     "Because children like grumpy faces",
+     "Because it is a story about snow"
     ],
     "answer": 1,
     "evidence": [
-     12,
-     14
+     17,
+     21
     ],
-    "explain": "Paragraph 3 says nobody has found a real Krampus, his footprints, or his bones. It also says a legend is a story people tell again and again. So Krampus is a legend."
+    "explain": "Paragraph 4 says kind words and sharing make the season bright, and that the story helps children remember to be their best selves. That is why families keep telling it."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"proof\" in paragraph 4?",
+    "prompt": "Which can replace the word \"generous\" in paragraph 3?",
     "choices": [
-     "something that shows a thing is true",
-     "a costume",
-     "a gift",
-     "a loud bell"
+     "loud and angry",
+     "very sleepy",
+     "happy to give and share",
+     "small and quiet"
     ],
-    "answer": 0,
+    "answer": 2,
     "evidence": [
-     20
+     14
     ],
-    "explain": "Proof is something that shows a thing is really true, like a photo, footprints, or bones.",
+    "explain": "Generous means happy to give and share with others, like Saint Nicholas filling the boots.",
     "target": [
-     "proof"
+     "generous"
     ]
    }
   ],
@@ -5655,112 +5655,111 @@
     "ko": "뿔"
    },
    {
-    "word": "folk tale",
+    "word": "grumpy",
     "forms": [
-     "folk tales"
+     "grumpy"
     ],
-    "pos": "noun",
-    "en": "A folk tale is an old story that people pass on by telling it.",
-    "ko": "민담, 옛이야기"
+    "pos": "adjective",
+    "en": "Grumpy means in a bad mood and a little cranky.",
+    "ko": "투덜거리는, 심술난"
    },
    {
-    "word": "behave",
+    "word": "frown",
     "forms": [
-     "behave"
-    ],
-    "pos": "verb",
-    "en": "To behave means to act in a good and polite way.",
-    "ko": "얌전히 굴다, 바르게 행동하다"
-   },
-   {
-    "word": "legend",
-    "forms": [
-     "legend"
+     "frown"
     ],
     "pos": "noun",
-    "en": "A legend is an old story that many people tell, but it may not be true.",
-    "ko": "전설"
+    "en": "A frown is an unhappy look on your face, with your eyebrows pulled down.",
+    "ko": "찡그린 얼굴"
    },
    {
-    "word": "costume",
+    "word": "opposite",
     "forms": [
-     "costume",
-     "costumes"
+     "opposite"
     ],
     "pos": "noun",
-    "en": "A costume is special clothing you wear to look like someone or something else.",
-    "ko": "의상, 분장 옷"
+    "en": "The opposite of something is the thing that is completely different from it.",
+    "ko": "정반대"
    },
    {
-    "word": "mask",
+    "word": "gentle",
     "forms": [
-     "masks"
+     "gentle"
     ],
-    "pos": "noun",
-    "en": "A mask is something you wear over your face to hide it or look different.",
-    "ko": "가면"
+    "pos": "adjective",
+    "en": "Gentle means kind, soft, and calm.",
+    "ko": "다정한, 온화한"
    },
    {
-    "word": "proof",
+    "word": "generous",
     "forms": [
-     "proof"
+     "generous"
+    ],
+    "pos": "adjective",
+    "en": "Generous means happy to give and share with others.",
+    "ko": "너그러운, 잘 베푸는"
+   },
+   {
+    "word": "choice",
+    "forms": [
+     "choice"
     ],
     "pos": "noun",
-    "en": "Proof is something that shows a thing is true.",
-    "ko": "증거"
+    "en": "A choice is something you decide to do.",
+    "ko": "선택"
    }
   ],
   "sentenceLab": [
    {
     "sid": 10,
     "chunks": [
-     "Saint Nicholas gives treats",
-     "to good children,",
+     "Saint Nicholas",
+     "fills the boots,",
      "while grumpy Krampus",
-     "reminds everyone",
-     "to behave."
+     "watches",
+     "with a frown."
     ],
-    "core": "Saint Nicholas gives treats, while Krampus reminds everyone.",
-    "easy": "Saint Nicholas gives treats to good kids. At the same time, grumpy Krampus tells everyone to be good.",
-    "ko": "성 니콜라스는 착한 아이들에게 선물을 주고, 그동안 투덜이 크람푸스는 모두에게 얌전히 굴라고 일러 준다.",
-    "tip": "while은 '~하는 동안, ~하는 반면'이라는 뜻으로 두 사람이 하는 일을 비교해요.",
+    "core": "Saint Nicholas fills the boots.",
+    "easy": "Saint Nicholas puts treats in the boots. At the same time, grumpy Krampus watches and frowns.",
+    "ko": "성 니콜라스가 장화를 채우는 동안, 투덜이 크람푸스는 얼굴을 찡그린 채 지켜본다.",
+    "tip": "while은 '~하는 동안'이라는 뜻으로, 두 사람이 같은 시간에 하는 일을 이어 줘요.",
     "choices": [
-     "Saint Nicholas gives treats, and Krampus tells everyone to be good.",
-     "Krampus gives treats to good children.",
-     "Saint Nicholas is grumpy and does not give treats."
+     "Saint Nicholas puts treats in the boots while Krampus watches.",
+     "Krampus fills the boots with a smile.",
+     "Saint Nicholas frowns at the boots."
     ],
     "answer": 0,
-    "text": "Saint Nicholas gives treats to good children, while grumpy Krampus reminds everyone to behave."
+    "text": "Saint Nicholas fills the boots, while grumpy Krampus watches with a frown."
    },
    {
-    "sid": 13,
+    "sid": 15,
     "chunks": [
-     "That is because",
-     "Krampus is a character",
-     "in a legend,",
-     "just like dragons and trolls",
-     "in fairy tales."
+     "Together,",
+     "they remind children",
+     "that every choice",
+     "they make",
+     "matters."
     ],
-    "core": "Krampus is a character in a legend.",
-    "easy": "The reason is simple. Krampus is a made-up character, like dragons and trolls.",
-    "ko": "그 이유는 크람푸스가 동화 속 용이나 트롤처럼 전설 속 등장인물이기 때문이다.",
-    "tip": "That is because는 앞 문장의 이유를 설명할 때 써요. just like는 '~와 똑같이'라는 뜻이에요.",
+    "core": "They remind children that every choice matters.",
+    "easy": "Saint Nicholas and Krampus help kids remember something. Every choice kids make is important.",
+    "ko": "둘은 함께 아이들에게 자신이 하는 모든 선택이 중요하다는 것을 일깨워 준다.",
+    "tip": "that 이하가 아이들에게 일깨워 주는 내용이에요. matters는 '중요하다'라는 뜻이에요.",
     "choices": [
-     "Dragons and trolls are real, but Krampus is not.",
-     "Krampus is a made-up character, the same as dragons and trolls in stories.",
-     "Krampus lives with dragons and trolls."
+     "Children should never make choices.",
+     "Saint Nicholas and Krampus help children remember that their choices are important.",
+     "Krampus makes all the choices for children."
     ],
     "answer": 1,
-    "text": "That is because Krampus is a character in a legend, just like dragons and trolls in fairy tales."
+    "text": "Together, they remind children that every choice they make matters."
    }
   ],
-  "summary": "Krampus is a furry, horned character from old folk tales in the Alps. In the stories, he travels with Saint Nicholas on December 5 and reminds children to behave. Nobody has found a real Krampus, so he is a legend. Today, people wear Krampus costumes at a winter festival called the Krampus Run.",
+  "summary": "Krampus is a furry, horned character from an old story told in the Alps. On the night of December 5, he travels with kind Saint Nicholas, who fills children's boots with treats. Krampus is grumpy, but the story teaches children to be kind, share, and try again after a mistake.",
   "factNotes": [
    "Krampus: folklore character mainly from German-speaking regions, especially Austria and Bavaria; accompanies St. Nicholas on Dec 5/6 -> https://blogs.loc.gov/folklife/2025/12/krampus-origins-and-development-of-a-winter-devil/",
    "Name likely from Old High German Krampe (hook, claw) -> same LOC blog",
-   "Krampusnacht Dec 5; Krampuslauf, adults dress up and run through streets -> https://ca.news.yahoo.com/krampusnacht-origins-dark-german-tradition-112711773.html",
-   "Black hair, long tongue, bells, wooden masks -> https://en.wikipedia.org/wiki/Krampus",
-   "Scary details (sack, punishment) intentionally omitted per Ed (not too scary)"
+   "Krampusnacht Dec 5; children leave a boot out and find a reward if good -> https://ca.news.yahoo.com/krampusnacht-origins-dark-german-tradition-112711773.html",
+   "Nuts, oranges, sweets as St. Nicholas treats: common Alpine/German custom (general)",
+   "Per Ed 12/12: do not debunk (keep childhood wonder); no scary details (sack, punishment); focus origin, story, lesson"
   ]
  },
  {
