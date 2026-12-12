@@ -605,6 +605,7 @@ body.pt.col{--fs:clamp(14px,calc(var(--colw) * 0.025),30px)}
 .rlme{margin-top:.3em;background:#FFD54A;color:#1C1C1E;border-radius:.4em;padding:.15em .45em;font-weight:900;font-size:.8em;display:inline-block}
 .rlstep.next{border-color:#DFAE4A;border-style:dashed}
 .rlstep.far{opacity:.45}
+.rlgap{text-align:center;color:#C8C8CC;font-weight:900;font-size:.8em;padding:.1em 0}
 .lghead{display:flex;align-items:baseline;gap:.7em;border-bottom:2px solid #E4E4E7;padding-bottom:.25em;margin-bottom:.1em}
 .lghead b{font-weight:900;color:#856318;letter-spacing:.08em;font-size:.95em}
 .lghead span{font-size:.72em;color:#6E6E73;font-weight:700}
@@ -1128,7 +1129,9 @@ function seasonStats(s){
   const gameDone = all.length > 0 && made === all.length;
   return {all, pts, made, reb, total: all.length, gameDone, ptotal: pall.length, pdone, done: gameDone && pdone === pall.length};
 }
-const RANKS = [['Rookie',0,'🌱'],['Starter',400,'⭐'],['All-Star',1500,'🌟'],['MVP',3000,'👑'],['Hall of Famer',5000,'🏛️']];
+/* player ranks (Ed 12/12): Grand Master gets one ★ per 2,500 PTS after 7,000 */
+const RANKS = [['Rookie',0,'🌱'],['Starter',400,'⭐'],['Rising Star',700,'🚀'],['Captain',1000,'🎖️'],['MVP',1400,'🏅'],['All-Star',1800,'🌟'],['Champion',2400,'🏆'],['National Team',3100,'🇰🇷','You made the NATIONAL TEAM!'],['Superstar',4000,'💫'],['Master',5200,'💎'],['Grand Master',7000,'🐐']];
+const GM_STEP = 2500;
 const LEAGUES = ['Rookie League','Junior League','High School League','College League','Pro League'];
 const LEAGUE_LEX = ['600~900L','700~1,000L','800~1,100L','900~1,200L','1,000~1,300L'];
 function seasonLeague(s){ const p = gameAll().find(x => seasonOf(x) === s && x.league); return p ? p.league : 'Rookie League'; }
@@ -1136,8 +1139,9 @@ function career(){
   const ss = seasonList(); let pts = 0, titles = 0;
   ss.forEach(s => { const st = seasonStats(s); pts += st.pts; if (st.done) titles++; });
   let r = 0; RANKS.forEach((x, i) => { if (pts >= x[1]) r = i; });
-  const next = RANKS[r + 1];
-  return {pts, titles, rank: RANKS[r], rankIdx: r, next, toNext: next ? next[1] - pts : 0, passages: new Set(attempts.map(a => a.passageId)).size};
+  let rank = RANKS[r], next = RANKS[r + 1], stars = 0;
+  if (r === RANKS.length - 1){ stars = Math.floor((pts - rank[1]) / GM_STEP); if (stars) rank = [rank[0] + ' ' + '★'.repeat(stars), rank[1] + stars * GM_STEP, rank[2]]; next = [RANKS[r][0] + ' ' + '★'.repeat(stars + 1), RANKS[r][1] + (stars + 1) * GM_STEP, rank[2]]; }
+  return {pts, titles, rank, rankIdx: r, stars, next, toNext: next ? next[1] - pts : 0, passages: new Set(attempts.map(a => a.passageId)).size};
 }
 function seasonLocked(x){ return x > currentSeason(); }
 /* trailer: next season's titles show once the current season is 5 items from done (S2: 25 of 30). Ed 12/5 */
@@ -1238,12 +1242,15 @@ function renderHome(){
     try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
     const row = el('div',{class:'homerow'}); row.appendChild(wrap);
     try { const lad = el('div',{class:'rankladder'}, el('div',{class:'rlhead'}, 'MY PLAYER RANK'), el('div',{class:'rlsub'}, 'Career points from Game')), steps = el('div',{class:'rlsteps'}); lad.appendChild(steps);
-      RANKS.slice().reverse().forEach(R => { const i = RANKS.indexOf(R), nx = RANKS[i + 1];
+      const lo = Math.max(0, cr.rankIdx - 2), hi = Math.min(RANKS.length - 1, cr.rankIdx + 3), top = RANKS.length - 1;
+      const show = RANKS.map((R, i) => i).filter(i => (i >= lo && i <= hi) || i === top);
+      show.slice().reverse().forEach((i, k, arr) => { const R0 = RANKS[i], R = i === cr.rankIdx ? cr.rank : R0, nx = i === cr.rankIdx ? cr.next : RANKS[i + 1];
+        if (k > 0 && arr[k - 1] - i > 1) steps.appendChild(el('div',{class:'rlgap'}, '⋮  ' + (arr[k - 1] - i - 1) + ' more'));
         const pct = i < cr.rankIdx ? 100 : i === cr.rankIdx ? (nx ? Math.min(100, Math.round((cr.pts - R[1]) / (nx[1] - R[1]) * 100)) : 100) : 0;
         steps.appendChild(el('div',{class:'rlstep' + (i < cr.rankIdx ? ' done' : i === cr.rankIdx ? ' now' : i === cr.rankIdx + 1 ? ' next' : ' far')},
           el('div',{class:'rlfill', style:'height:' + pct + '%'}),
           el('div',{class:'rlname'}, R[2] + ' ' + R[0]),
-          el('div',{class:'rlpts'}, R[1].toLocaleString() + (nx ? '~' : '+')),
+          el('div',{class:'rlpts'}, R[1].toLocaleString() + (i === top ? '+ · ★ every ' + GM_STEP.toLocaleString() : '~')),
           i === cr.rankIdx ? el('div',{class:'rlme'}, '🏀 ' + cr.pts.toLocaleString() + ' PTS' + (nx ? ' · ' + cr.toNext.toLocaleString() + ' to ' + nx[0] : '')) : null)); });
       row.appendChild(lad); } catch(e){}
     m.appendChild(row); return;
@@ -1793,7 +1800,7 @@ function checkCeremonies(){
     const st = seasonStats(s), id = 'season-' + s;
     if (st.done && !msSeen(id)){ showSeasonCeremony(s, st, ss.includes(s + 1)); msMark(id, {pts: st.pts}); return; }
   }
-  const cr = career(), id2 = 'rank-' + cr.rankIdx;
+  const cr = career(), id2 = cr.rankIdx === 1 ? 'rank-1' : 'rank-' + cr.rank[0];
   if (cr.rankIdx > 0 && !msSeen(id2)){ showRankCeremony(cr); msMark(id2, {rank: cr.rank[0], pts: cr.pts}); }
 }
 function confetti(box){ const cols = ['#F28C28','#FFD84D','#2B5CE6','#2FA36B','#E0533D','#fff']; for (let i = 0; i < 70; i++){ const c = el('i',{class:'cf'}); c.style.left = Math.random()*100 + '%'; c.style.background = cols[i % cols.length]; c.style.animationDelay = (Math.random()*1.5) + 's'; c.style.animationDuration = (2.5 + Math.random()*2) + 's'; box.appendChild(c); } }
@@ -1820,7 +1827,7 @@ function showSeasonCeremony(s, st, hasNext){
 function showRankCeremony(cr){
   ceremony([
     el('div',{class:'cbig'}, cr.rank[2]),
-    el('div',{class:'ctitle'}, 'You are now ' + (/^[AEIOU]/.test(cr.rank[0]) ? 'an ' : 'a ') + cr.rank[0].toUpperCase() + '!'),
+    el('div',{class:'ctitle'}, (RANKS[cr.rankIdx] && RANKS[cr.rankIdx][3] && !cr.stars) ? RANKS[cr.rankIdx][3] : 'You are now ' + (/^[AEIOU]/.test(cr.rank[0]) ? 'an ' : 'a ') + cr.rank[0].toUpperCase() + '!'),
     el('div',{class:'csub'}, 'Career ' + cr.pts + ' PTS' + (cr.next ? ' · Next: ' + cr.next[2] + ' ' + cr.next[0] + ' at ' + cr.next[1] + ' PTS' : ''))
   ]);
 }
