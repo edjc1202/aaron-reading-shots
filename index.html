@@ -635,6 +635,17 @@ body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
 .lcalmost{margin-top:.3em;padding:.4em .7em;border-radius:.6em;background:#FFF3C4;border:2px dashed #C4922F;color:#5E460F;font-weight:900}
 .lcgain{display:inline-block;margin-left:.6em;padding:.05em .55em;border-radius:1em;background:#FFD54A;color:#1C1C1E;font-weight:900}
 .lcsumstars{margin:.5em 0;font-weight:900;color:#856318}
+
+.lcpicker{margin:.6em 0 .2em}
+.lcpickq{font-weight:900;color:#1C1C1E;margin-bottom:.35em}
+.lcpickrow{display:grid;grid-template-columns:repeat(3,1fr);gap:.6em}
+.lcdiff{border-radius:1em;padding:.7em .5em;border:3px solid transparent;cursor:pointer;font:inherit;text-align:center}
+.lcdiff.easy{background:#E8F7EF;border-color:#2FA36B}
+.lcdiff.right{background:#FFF3C4;border-color:#E0A800;box-shadow:0 0 0 3px rgba(224,168,0,.25)}
+.lcdiff.challenge{background:#FDECEA;border-color:#C0392B}
+.lcdbig{font-weight:900;font-size:1.15em;color:#1C1C1E}
+.lcdsm{font-weight:700;font-size:.8em;color:#3A3A3C;margin-top:.15em}
+.lccount{display:flex;gap:1.2em;font-weight:900;font-size:1.1em;color:#1C1C1E;margin:.3em 0}
 </style>
 </head>
 <body>
@@ -2958,6 +2969,9 @@ function lcWeek(d){ const t = new Date(d + 'T00:00:00Z'); const day = (t.getUTCD
 /* 2026-12-15 (Ed): progress is cumulative from this moment. Solved case at current level = +1 star, Rematch or easier case = +1/2.
    8 stars unlock the next level if the last 10 cases are at least 60% solved. Records before this moment keep the old 8-of-10 rule. */
 const LC_CUM_FROM = '2026-12-15T13:30:00Z', LC_GOAL = 8;
+/* 2026-12-16 (Ed): one case at a time, kid picks difficulty. Stars: Easy +1/2, Just right +1, Challenge +1 1/2, Rematch +1/2. */
+const LC_DIFF = {easy: ['🟢','Easy',0.5], right: ['🟡','Just right',1], challenge: ['🔴','Challenge',1.5]};
+function lcGain(mode, diff, lv, level){ if (mode === 'rematch') return 0.5; if (diff && LC_DIFF[diff]) return LC_DIFF[diff][2]; return lv === level ? 1 : 0.5; }
 function lcAccOk(a){ return a.length >= 5 && a.filter(Boolean).length / a.length >= 0.6; }
 function lcHalf(x){ const w = Math.floor(x); return (x - w >= 0.5) ? (w ? w + '½' : '½') : String(w); }
 function lcStars(prog){ const box = el('div',{class:'lcstars'}); for (let i = 0; i < LC_GOAL; i++){ const f = Math.max(0, Math.min(1, prog - i)); box.appendChild(el('span',{class:'lcstar' + (f >= 1 ? ' full' : f > 0 ? ' half' : '')}, f >= 1 ? '⭐' : f > 0 ? '✨' : '☆')); } return box; }
@@ -2992,7 +3006,7 @@ function lcState(){
     } else if (r.mode === 'set' || r.mode === 'rematch'){
       if (st.prog == null){ st.prog = st.win.filter(Boolean).length; st.acc = st.win.slice(); }
       st.acc.push(!!r.solved); if (st.acc.length > 10) st.acc.shift();
-      if (r.solved) st.prog += (r.mode === 'set' && r.lv === st.level) ? 1 : 0.5;
+      if (r.solved) st.prog += lcGain(r.mode, r.diff, r.lv, st.level);
       if (st.prog >= LC_GOAL && st.level < 10 && lcAccOk(st.acc)){ st.level++; st.prog = 0; st.acc = []; if (st.level === 5 || st.level === 10) st.cups.push({lv: st.level, date: r.date}); }
     }
     st.best = Math.max(st.best, st.level);
@@ -3151,7 +3165,7 @@ function lcFresh(st){
 }
 function lcNextGet(st, renew){
   let c = null; try { c = JSON.parse(localStorage.getItem(LC_NEXT) || 'null'); } catch(e){}
-  if (!renew && c && c.level === st.level && Array.isArray(c.items) && c.items.length >= 5){ const its = c.items.map(lcFromDesc).filter(Boolean); if (its.length >= 5) return its; }
+  if (!renew && c && c.level === st.level && Array.isArray(c.items) && c.items.length >= 1){ const its = c.items.map(lcFromDesc).filter(Boolean); if (its.length >= 1) return its; }
   const its = lcFresh(st); try { localStorage.setItem(LC_NEXT, JSON.stringify({level: st.level, items: its.map(lcDesc), at: new Date().toISOString()})); } catch(e){}
   return its;
 }
@@ -3181,14 +3195,14 @@ function lcBtnHome(){
   return el('button',{class:'modebtn logic', onclick: () => openLogic()},
     el('div',{class:'mem'},'⚖️'),
     el('div',{class:'mtext'}, el('div',{class:'mbig'},'Logic Court'),
-      el('div',{class:'mstat'}, lab + (due ? ' · 🔁 Rematch ' + due : '')),
+      el('div',{class:'mstat'}, lab + (st.total ? ' · Tried ' + st.total + ' · Solved ' + st.solved : '') + (due ? ' · 🔁 Rematch ' + due : '')),
       st.placed ? el('div',{class:'mbar'}, el('i',{style:'width:' + (st.level >= 10 ? 100 : Math.round(Math.min(st.prog, 8) / 8 * 100)) + '%'})) : null,
       el('div',{class:'msmall'}, prog)));
 }
 function openLogic(){ LC = {view: 'home'}; show('logic'); lcHome(); }
 function lcTop(title, right){
   const t = $('lcTop'); t.innerHTML = '';
-  t.appendChild(el('button',{class:'iconbtn', onclick: () => { if (LC && LC.view === 'play' && LC.idx < LC.items.length && !confirm('Leave this set? Cases you finished are saved.')) return; try { speechSynthesis.cancel(); } catch(e){} if (LC && LC.view !== 'home') { LC = {view:'home'}; lcHome(); } else { homeMode = 'start'; show('home'); renderHome(); } }}, LC && LC.view === 'play' ? '✕' : LC && (LC.view === 'done' || String(LC.view).startsWith('review')) ? '← Logic Court' : '← Home'));
+  t.appendChild(el('button',{class:'iconbtn', onclick: () => { if (LC && LC.view === 'play' && !LC.fin && LC.idx < LC.items.length && LC.mode !== 'one' && !confirm('Leave this set? Cases you finished are saved.')) return; try { speechSynthesis.cancel(); } catch(e){} if (LC && LC.view !== 'home') { LC = {view:'home'}; lcHome(); } else { homeMode = 'start'; show('home'); renderHome(); } }}, LC && LC.view === 'play' ? '✕' : LC && (LC.view === 'done' || String(LC.view).startsWith('review')) ? '← Logic Court' : '← Home'));
   t.appendChild(el('div',{class:'ptitle'}, title));
   t.appendChild(el('div',{style:'flex:1'}));
   (right || []).forEach(x => t.appendChild(x));
@@ -3210,13 +3224,16 @@ function lcHome(){
     el('div',{class:'lclv'}, st.level >= 10 ? '🏆 You are solving the hardest cases!' : '🔓 Fill 8 stars to unlock harder cases!'),
     st.level >= 10 ? null : lcStars(st.prog),
     st.level >= 10 ? el('div',{class:'lcprog'}, 'Keep solving to stay sharp.') : el('div',{class:'lchow'},
-      el('div',null, '⭐ Solve a case on your first try (and prove it!) → +1 star'),
-      el('div',null, '✨ Solve a Rematch case or an easier case → +½ star'),
+      el('div',null, '🟢 Easy case solved → +½ star'),
+      el('div',null, '🟡 Just right case solved → +1 star'),
+      el('div',null, '🔴 Challenge case solved → +1½ stars'),
+      el('div',null, '🔁 Rematch case solved → +½ star'),
       el('div',null, '💪 Stars never go away. Every good case counts!'),
       st.full && !st.accOk ? el('div',{class:'lcalmost'}, 'Almost! Your stars are full. Solve a few more cases correctly, and the door will open.') : el('div',{class:'lcprog'}, 'You have ' + lcHalf(st.prog) + ' of 8 stars.')),
     st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup'))) : null,
+    el('div',{class:'lccount'}, el('span',null, '🎯 Tried ' + st.total), el('span',null, '✅ Solved ' + st.solved)),
+    lcPicker(),
     el('div',{class:'lcbtns'},
-      el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ Play 5 cases'),
       st.due.length ? el('button',{class:'bigbtn', onclick: () => lcStart('rematch')}, '🔁 Rematch (' + st.due.length + ')') : null,
       st.total ? el('button',{class:'bigbtn ghost', onclick: () => lcReview()}, '📒 My Cases (' + st.total + ')') : null)));
   const tt = Object.keys(st.byType);
@@ -3237,8 +3254,25 @@ function lcTalkDone(p, how){
   lcSave({id: 'talk-' + now.getTime(), mode: 'talk', talkId: p.id, q: p.q, how, date: todayKST(), at: now.toISOString()}).then(() => {});
   toast(how === 'good' ? '✅ Logic Talk 기록함' : '📝 Logic Talk 기록함 (도움 필요)', 2500); setTimeout(lcHome, 300);
 }
-function lcStart(mode){
+function lcPickOne(st, diff){
+  if (diff === 'right'){
+    const nx = lcNextGet(st); const it = nx[0];
+    try { const c = JSON.parse(localStorage.getItem(LC_NEXT) || 'null'); if (c){ c.items = c.items.slice(1); localStorage.setItem(LC_NEXT, JSON.stringify(c)); } } catch(e){}
+    return it;
+  }
+  const lv = diff === 'easy' ? Math.max(1, st.level - 1) : Math.min(10, st.level + 1);
+  const types = lcShuf(lcTypesAt(lv), Math.random);
+  return lcMake(types[0], lv, st);
+}
+function lcPicker(){
+  return el('div',{class:'lcpicker'},
+    el('div',{class:'lcpickq'}, 'Pick your next case:'),
+    el('div',{class:'lcpickrow'}, ['easy','right','challenge'].map(d => el('button',{class:'lcdiff ' + d, onclick: () => lcStart('one', d)},
+      el('div',{class:'lcdbig'}, LC_DIFF[d][0] + ' ' + LC_DIFF[d][1]), el('div',{class:'lcdsm'}, '+' + lcHalf(LC_DIFF[d][2]) + ' ⭐ if you solve it')))));
+}
+function lcStart(mode, diff){
   const st = lcState();
+  if (mode === 'one'){ const it = lcPickOne(st, diff || 'right'); if (!it){ toast('Nothing to play here right now.', 2500); return; } LC = {view: 'play', mode, diff: diff || 'right', items: [it], idx: 0, results: [], st, startLv: st.level}; return lcCase(); }
   const items = lcBuildSet(st, mode);
   if (!items.length){ toast('Nothing to play here right now.', 2500); return; }
   if (mode === 'set'){ try { localStorage.removeItem(LC_NEXT); } catch(e){} }
@@ -3264,8 +3298,8 @@ function lcCase(){
   const lv = it.lv, pts = LC.mode === 'placement' ? 1 : LC_PTS(lv);
   LC.cur = {it, tries: 0, t0: Date.now(), tts: 0, words: [], stage: 'answer', ans1: null, ans2: null, ansOk: false, reasonOk: null, reasonAsked: !!(it.reason && (pts >= 2 || LC.mode === 'placement') && it.reason.choices && it.reason.choices.length), pts};
   const ty = LC_TYPES[it.type] || ['⚖️', it.type];
-  lcTop('⚖️ Case ' + (LC.idx + 1) + ' / ' + LC.items.length + ' · ' + ty[0] + ' ' + ty[1],
-    [el('div',{class:'tchip'}, LC.mode === 'placement' ? 'Placement' : (it.fromRematch || LC.mode === 'rematch') ? '🔁 Rematch' : pts + (pts === 1 ? ' pt' : ' pts')),
+  lcTop('⚖️ ' + (LC.mode === 'one' ? 'Case' : 'Case ' + (LC.idx + 1) + ' / ' + LC.items.length) + ' · ' + ty[0] + ' ' + ty[1],
+    [el('div',{class:'tchip'}, LC.mode === 'one' ? LC_DIFF[LC.diff][0] + ' ' + LC_DIFF[LC.diff][1] : LC.mode === 'placement' ? 'Placement' : (it.fromRematch || LC.mode === 'rematch') ? '🔁 Rematch' : pts + (pts === 1 ? ' pt' : ' pts')),
      el('button',{class:'iconbtn', onclick: () => { LC.cur.tts++; lcSpeak([it.intro].concat(it.lines || []).concat([LC.cur.stage === 'reason' ? it.reason.q : it.q]).filter(Boolean).join('. ')); }}, '🔊 Read to me')]);
   const m = $('lcMain'); m.innerHTML = '';
   const grid = el('div',{class:'lcplay'});
@@ -3319,13 +3353,8 @@ function lcPickAns(i){
   const trap = (it.trap && it.trap[i]) || (it.trapFor ? it.trapFor(Q.choices[i]) : 'toofast');
   c.trap1 = c.trap1 || trap;
   btns[i].classList.add('wrong'); btns[i].disabled = true;
-  if (c.tries === 1){
-    fb.innerHTML = '';
-    fb.appendChild(el('div',{class:'hint warn'}, '🤔 Not yet. ' + (it.hint && it.hint.text ? it.hint.text : 'Read each clue again.')));
-    if (LC_TRAPS[trap]) fb.appendChild(el('div',{class:'lctrap'}, 'Watch out: ' + LC_TRAPS[trap][0]));
-    (it.hint && it.hint.lines || []).forEach(k => { const li = document.querySelector('.lclines li[data-i="' + k + '"]'); if (li) li.classList.add('hl'); });
-    return;
-  }
+  /* 2026-12-16: no second try; show the answer and explanation right away */
+  (it.hint && it.hint.lines || []).forEach(k => { const li = document.querySelector('.lclines li[data-i="' + k + '"]'); if (li) li.classList.add('hl'); });
   btns.forEach((b, j) => { b.disabled = true; if (j === lcAnsIdx(Q)) b.classList.add('right'); });
   lcFinish(trap);
 }
@@ -3339,17 +3368,22 @@ function lcFinish(trap){
     date: todayKST(), at: now.toISOString(), sec: Math.round((Date.now() - c.t0) / 1000), tries: c.tries, ansOk: c.ansOk, ans1: c.ans1, ans2: c.ans2 || null,
     reasonAsked: c.reasonAsked, reasonOk: c.reasonAsked ? !!c.reasonOk : null, solved, points, maxPoints: c.pts, trap: solved ? null : (trap || c.trap1 || (c.reasonAsked && !c.reasonOk ? 'step' : null)),
     tts: c.tts, words: c.words, q: it.q};
-  let gain = 0; if (solved && mode !== 'placement'){ const sb = lcState(); gain = (mode === 'set' && it.lv === sb.level) ? 1 : 0.5; }
-  rec.gain = gain;
+  let gain = 0; if (solved && mode !== 'placement'){ const sb = lcState(); gain = lcGain(mode, LC.diff, it.lv, sb.level); }
+  rec.gain = gain; if (LC.diff) rec.diff = LC.diff;
   LC.results.push(rec); lcSave(rec);
   const fb = $('lcFb'); fb.innerHTML = '';
   const head = solved ? '🎯 Case solved!' : c.ansOk && c.reasonAsked && !c.reasonOk ? '🟡 Right answer, but the proof missed.' : c.ansOk ? '👍 Solved on the second try.' : '❌ Case closed. Let\'s learn it.';
   fb.appendChild(el('div',{class:'lcres ' + (solved ? 'ok' : c.ansOk ? 'mid' : 'no')}, head, gain ? el('span',{class:'lcgain'}, '+' + lcHalf(gain) + ' ⭐') : null));
-  if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '⭐ Stars come from first-try solves with proof. You can still earn this one in Rematch!'));
   if (!solved && rec.trap && LC_TRAPS[rec.trap]) fb.appendChild(el('div',{class:'lctrap'}, LC_TRAPS[rec.trap][0] + ': ' + LC_TRAPS[rec.trap][1]));
   if (it.explain) fb.appendChild(el('div',{class:'lcexp'}, '📖 ' + it.explain));
-  if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '🔁 This case will come back in Rematch.'));
-  fb.appendChild(el('button',{class:'bigbtn navy', style:'margin-top:.6em', onclick: () => { LC.idx++; lcCase(); }}, LC.idx + 1 < LC.items.length ? 'Next case ▶' : 'See results ▶'));
+  if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '🔁 This case will come back in Rematch, and you can win ½ ⭐ there.'));
+  if (LC.mode === 'one'){
+    LC.fin = true; const s2 = lcState();
+    if (s2.level > LC.startLv) fb.appendChild(el('div',{class:'lcup'}, '🔓 New harder cases unlocked!' + ((s2.level === 5 || s2.level === 10) ? ' · 🏆 Logic Cup!' : '')));
+    fb.appendChild(el('div',{class:'lcsumstars'}, el('div',null, 'Tried ' + s2.total + ' · Solved ' + s2.solved + ' · Stars ' + lcHalf(s2.prog) + ' / 8'), lcStars(s2.prog)));
+    fb.appendChild(lcPicker());
+    fb.appendChild(el('button',{class:'bigbtn ghost', style:'margin-top:.4em', onclick: () => lcHome()}, 'Logic Court home'));
+  } else fb.appendChild(el('button',{class:'bigbtn navy', style:'margin-top:.6em', onclick: () => { LC.idx++; lcCase(); }}, LC.idx + 1 < LC.items.length ? 'Next case ▶' : 'See results ▶'));
 }
 function lcSummary(){
   const R = LC.results, n = R.length, ok = R.filter(r => r.solved).length;
@@ -3416,11 +3450,9 @@ function lcReview(){
 }
 function parentLogicPreview(b){
   const st = lcState();
-  b.appendChild(el('h4',{style:'margin-top:1em'}, '다음 세트 미리보기 (Lv ' + st.level + ')'));
-  b.appendChild(el('div',{class:'muted'}, '동빈이가 다음에 "Play 5 cases"를 누르면 아래 문항이 그대로 출제됨. Rematch 기한이 된 문항(최대 2개)이 있으면 앞에 먼저 붙음.'));
-  const due = st.due.slice(0, 2).map(e => lcRematchItem(e)).filter(Boolean);
-  const nx = lcNextGet(st);
-  const list = due.map(x => Object.assign(x, {_rm: true})).concat(nx.slice(0, 5 - due.length));
+  b.appendChild(el('h4',{style:'margin-top:1em'}, '다음 🟡 Just right 문항 미리보기 (Lv ' + st.level + ')'));
+  b.appendChild(el('div',{class:'muted'}, '동빈이가 🟡 Just right를 고를 때마다 아래 순서대로 한 문제씩 출제됨. 🟢 Easy(한 단계 아래)와 🔴 Challenge(한 단계 위)는 매번 새로 뽑음. Rematch는 별도 버튼으로 풀림.'));
+  const list = lcNextGet(st).slice(0, 5);
   list.forEach((it, i) => { const d = lcDetail(it, null, true); d.insertBefore(el('div',{style:'font-weight:900;color:#856318'}, (i + 1) + '번' + (it._rm ? ' · Rematch' : '')), d.firstChild); b.appendChild(d); });
   b.appendChild(el('button',{class:'pbtn', style:'margin-top:.6em', onclick: () => { lcNextGet(st, true); renderParent(); }}, '🔄 다른 문항으로 새로 뽑기'));
 }
