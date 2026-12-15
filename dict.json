@@ -19135,5 +19135,104 @@
   "pos": "verb",
   "en": "To deserve means to have earned or should have something.",
   "ko": "~을 받을 만하다"
+ },
+ {
+  "word": "pinch",
+  "forms": [
+   "pinch"
+  ],
+  "pos": "verb",
+  "en": "To pinch means to press something tightly between your finger and thumb.",
+  "ko": "집다, 꼬집다"
+ },
+ {
+  "word": "clumsy",
+  "forms": [
+   "clumsy"
+  ],
+  "pos": "adjective",
+  "en": "Clumsy means careless and likely to drop or break things.",
+  "ko": "서투른, 덤벙대는"
+ },
+ {
+  "word": "squirt",
+  "forms": [
+   "squirted"
+  ],
+  "pos": "verb",
+  "en": "To squirt means to shoot out in a thin stream.",
+  "ko": "찍 튀어나오다"
+ },
+ {
+  "word": "forgive",
+  "forms": [
+   "forgave"
+  ],
+  "pos": "verb",
+  "en": "To forgive means to stop being angry at someone.",
+  "ko": "용서하다"
+ },
+ {
+  "word": "on purpose",
+  "forms": [
+   "on purpose"
+  ],
+  "pos": "noun",
+  "en": "On purpose means doing something because you meant to.",
+  "ko": "일부러"
+ },
+ {
+  "word": "stain",
+  "forms": [
+   "stain"
+  ],
+  "pos": "noun",
+  "en": "A stain is a dirty mark that is hard to remove.",
+  "ko": "얼룩"
+ },
+ {
+  "word": "on board",
+  "forms": [
+   "on board"
+  ],
+  "pos": "noun",
+  "en": "On board means on a ship, plane, or train.",
+  "ko": "배 안에서, 탑승한"
+ },
+ {
+  "word": "performer",
+  "forms": [
+   "performers"
+  ],
+  "pos": "noun",
+  "en": "A performer sings, dances, or acts for an audience.",
+  "ko": "공연자"
+ },
+ {
+  "word": "entertain",
+  "forms": [
+   "entertained"
+  ],
+  "pos": "verb",
+  "en": "To entertain means to keep people interested and having fun.",
+  "ko": "즐겁게 하다"
+ },
+ {
+  "word": "experienced",
+  "forms": [
+   "experienced"
+  ],
+  "pos": "adjective",
+  "en": "Experienced means having done something many times and being good at it.",
+  "ko": "경험 많은, 노련한"
+ },
+ {
+  "word": "imagine",
+  "forms": [
+   "imagined"
+  ],
+  "pos": "verb",
+  "en": "To imagine means to picture something in your mind.",
+  "ko": "상상하다"
  }
 ]
