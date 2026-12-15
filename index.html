@@ -628,6 +628,15 @@ body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
 body.pt .rlsteps{flex-direction:row-reverse}
 body.pt .rlstep{flex:1;min-width:0;padding:.45em .4em;font-size:.85em}
 body.pt .rlme{font-size:.75em}
+
+.lcstars{display:flex;gap:.25em;margin:.45em 0 .3em;flex-wrap:wrap}
+.lcstar{font-size:1.7em;line-height:1;filter:grayscale(1) opacity(.35)}
+.lcstar.full{filter:none}
+.lcstar.half{filter:none}
+.lchow{display:flex;flex-direction:column;gap:.2em;font-weight:800;color:#3A3A3C;font-size:.95em;margin-top:.3em}
+.lcalmost{margin-top:.3em;padding:.4em .7em;border-radius:.6em;background:#FFF3C4;border:2px dashed #C4922F;color:#5E460F;font-weight:900}
+.lcgain{display:inline-block;margin-left:.6em;padding:.05em .55em;border-radius:1em;background:#FFD54A;color:#1C1C1E;font-weight:900}
+.lcsumstars{margin:.5em 0;font-weight:900;color:#856318}
 </style>
 </head>
 <body>
@@ -2948,13 +2957,19 @@ function lcDayAdd(d, n){ const t = new Date(d + 'T00:00:00Z'); t.setUTCDate(t.ge
 function lcWeek(d){ const t = new Date(d + 'T00:00:00Z'); const day = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - day); return t.toISOString().slice(0,10); }
 
 /* ---- state replay: level, promotion window, rematch queue ---- */
+/* 2026-12-15 (Ed): progress is cumulative from this moment. Solved case at current level = +1 star, Rematch or easier case = +1/2.
+   8 stars unlock the next level if the last 10 cases are at least 60% solved. Records before this moment keep the old 8-of-10 rule. */
+const LC_CUM_FROM = '2026-12-15T13:30:00Z', LC_GOAL = 8;
+function lcAccOk(a){ return a.length >= 5 && a.filter(Boolean).length / a.length >= 0.6; }
+function lcHalf(x){ const w = Math.floor(x); return (x - w >= 0.5) ? (w ? w + '½' : '½') : String(w); }
+function lcStars(prog){ const box = el('div',{class:'lcstars'}); for (let i = 0; i < LC_GOAL; i++){ const f = Math.max(0, Math.min(1, prog - i)); box.appendChild(el('span',{class:'lcstar' + (f >= 1 ? ' full' : f > 0 ? ' half' : '')}, f >= 1 ? '⭐' : f > 0 ? '✨' : '☆')); } return box; }
 function lcState(){
   const recs = lcAll();
   const st = {placed: false, level: 1, start: null, win: [], best: 1, total: 0, solved: 0, rm: {}, talk: [], byType: {}, traps: {}, seen: {}, cups: [], recs};
   recs.forEach(r => {
     if (r.mode === 'talk'){ st.talk.push(r); return; }
-    if (r.mode === 'placementDone'){ st.placed = true; st.level = st.start = Math.max(1, Math.min(7, r.start || 1)); st.win = []; return; }
-    if (r.mode === 'levelSet'){ st.placed = true; st.level = Math.max(1, Math.min(10, r.level || 1)); st.win = []; return; }
+    if (r.mode === 'placementDone'){ st.placed = true; st.level = st.start = Math.max(1, Math.min(7, r.start || 1)); st.win = []; st.prog = (String(r.at || '') >= LC_CUM_FROM) ? 0 : null; st.acc = []; return; }
+    if (r.mode === 'levelSet'){ st.placed = true; st.level = Math.max(1, Math.min(10, r.level || 1)); st.win = []; st.prog = (String(r.at || '') >= LC_CUM_FROM) ? 0 : null; st.acc = []; return; }
     st.total++; if (r.solved) st.solved++;
     st.seen[r.key] = (st.seen[r.key] || 0) + 1;
     const bt = st.byType[r.type] = st.byType[r.type] || {n:0, ok:0, reasonN:0, reasonOk:0};
@@ -2970,9 +2985,17 @@ function lcState(){
       st.rm[rk] = {key: rk, type: r.type, lv: r.lv, gen: r.gen || null, streak: 0, lastOk: null, due: lcDayAdd(r.date, 1), n: 0};
     }
     if (st.rm[rk]) st.rm[rk].n++;
-    if (r.mode === 'set' && r.lv === st.level){
-      st.win.push(!!r.solved); if (st.win.length > 10) st.win.shift();
-      if (st.win.length >= 10 && st.win.filter(Boolean).length >= 8 && st.level < 10){ st.level++; st.win = []; if (st.level === 5 || st.level === 10) st.cups.push({lv: st.level, date: r.date}); }
+    const cum = String(r.at || '') >= LC_CUM_FROM;
+    if (!cum){
+      if (r.mode === 'set' && r.lv === st.level){
+        st.win.push(!!r.solved); if (st.win.length > 10) st.win.shift();
+        if (st.win.length >= 10 && st.win.filter(Boolean).length >= 8 && st.level < 10){ st.level++; st.win = []; if (st.level === 5 || st.level === 10) st.cups.push({lv: st.level, date: r.date}); }
+      }
+    } else if (r.mode === 'set' || r.mode === 'rematch'){
+      if (st.prog == null){ st.prog = st.win.filter(Boolean).length; st.acc = st.win.slice(); }
+      st.acc.push(!!r.solved); if (st.acc.length > 10) st.acc.shift();
+      if (r.solved) st.prog += (r.mode === 'set' && r.lv === st.level) ? 1 : 0.5;
+      if (st.prog >= LC_GOAL && st.level < 10 && lcAccOk(st.acc)){ st.level++; st.prog = 0; st.acc = []; if (st.level === 5 || st.level === 10) st.cups.push({lv: st.level, date: r.date}); }
     }
     st.best = Math.max(st.best, st.level);
   });
@@ -2980,7 +3003,9 @@ function lcState(){
   st.due = Object.values(st.rm).filter(e => e.due <= today);
   st.talkThisWeek = st.talk.some(t => lcWeek(t.date) === lcWeek(today));
   st.winOk = st.win.filter(Boolean).length;
-  const lastAt = st.win.slice(-6); st.support = lastAt.length >= 6 && lastAt.filter(Boolean).length <= 2;
+  if (st.prog == null){ st.prog = st.winOk; st.acc = st.win.slice(); }
+  st.accOk = lcAccOk(st.acc); st.full = st.prog >= LC_GOAL;
+  const lastAt = st.acc.slice(-6); st.support = lastAt.length >= 6 && lastAt.filter(Boolean).length <= 2;
   return st;
 }
 
@@ -3154,12 +3179,12 @@ function lcBtnHome(){
   const st = lcState();
   const lab = st.placed ? 'Solve cases like a detective' : 'Start with a placement test';
   const due = st.due.length;
-  const prog = st.placed ? (st.level >= 10 ? 'Hardest cases! Keep the streak going' : '🔓 Harder cases unlock at 8 · now ' + st.winOk) : '8 cases to find the right cases for you';
+  const prog = st.placed ? (st.level >= 10 ? 'Hardest cases! Keep the streak going' : (st.full && !st.accOk ? '⭐ Stars full! Solve a few more to open the door' : '⭐ ' + lcHalf(st.prog) + ' / 8 stars · fill 8 to unlock harder cases')) : '8 cases to find the right cases for you';
   return el('button',{class:'modebtn logic', onclick: () => openLogic()},
     el('div',{class:'mem'},'⚖️'),
     el('div',{class:'mtext'}, el('div',{class:'mbig'},'Logic Court'),
       el('div',{class:'mstat'}, lab + (due ? ' · 🔁 Rematch ' + due : '')),
-      st.placed ? el('div',{class:'mbar'}, el('i',{style:'width:' + (st.level >= 10 ? 100 : Math.round(st.winOk / 8 * 100)) + '%'})) : null,
+      st.placed ? el('div',{class:'mbar'}, el('i',{style:'width:' + (st.level >= 10 ? 100 : Math.round(Math.min(st.prog, 8) / 8 * 100)) + '%'})) : null,
       el('div',{class:'msmall'}, prog)));
 }
 function openLogic(){ LC = {view: 'home'}; show('logic'); lcHome(); }
@@ -3184,9 +3209,13 @@ function lcHome(){
     m.appendChild(w); return;
   }
   w.appendChild(el('div',{class:'card lccard'},
-    el('div',{class:'lclv'}, st.level >= 10 ? '🏆 You are solving the hardest cases!' : '🔓 Harder cases unlock soon'),
-    st.level >= 10 ? null : el('div',{class:'mbar up',style:'height:1.1em;margin:.4em 0'}, el('i',{style:'width:' + Math.round(st.winOk / 8 * 100) + '%'})),
-    el('div',{class:'lcprog'}, st.level >= 10 ? 'Keep solving to stay sharp.' : 'Solve 8 of your last 10 cases · now ' + st.winOk + ' / 8' + (st.win.length < 10 ? ' (' + st.win.length + ' played)' : '')),
+    el('div',{class:'lclv'}, st.level >= 10 ? '🏆 You are solving the hardest cases!' : '🔓 Fill 8 stars to unlock harder cases!'),
+    st.level >= 10 ? null : lcStars(st.prog),
+    st.level >= 10 ? el('div',{class:'lcprog'}, 'Keep solving to stay sharp.') : el('div',{class:'lchow'},
+      el('div',null, '⭐ Solve a case on your first try (and prove it!) → +1 star'),
+      el('div',null, '✨ Solve a Rematch case or an easier case → +½ star'),
+      el('div',null, '💪 Stars never go away. Every good case counts!'),
+      st.full && !st.accOk ? el('div',{class:'lcalmost'}, 'Almost! Your stars are full. Solve a few more cases correctly, and the door will open.') : el('div',{class:'lcprog'}, 'You have ' + lcHalf(st.prog) + ' of 8 stars.')),
     st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup'))) : null,
     el('div',{class:'lcbtns'},
       el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ Play 5 cases'),
@@ -3312,10 +3341,13 @@ function lcFinish(trap){
     date: todayKST(), at: now.toISOString(), sec: Math.round((Date.now() - c.t0) / 1000), tries: c.tries, ansOk: c.ansOk, ans1: c.ans1, ans2: c.ans2 || null,
     reasonAsked: c.reasonAsked, reasonOk: c.reasonAsked ? !!c.reasonOk : null, solved, points, maxPoints: c.pts, trap: solved ? null : (trap || c.trap1 || (c.reasonAsked && !c.reasonOk ? 'step' : null)),
     tts: c.tts, words: c.words, q: it.q};
+  let gain = 0; if (solved && mode !== 'placement'){ const sb = lcState(); gain = (mode === 'set' && it.lv === sb.level) ? 1 : 0.5; }
+  rec.gain = gain;
   LC.results.push(rec); lcSave(rec);
   const fb = $('lcFb'); fb.innerHTML = '';
   const head = solved ? '🎯 Case solved!' : c.ansOk && c.reasonAsked && !c.reasonOk ? '🟡 Right answer, but the proof missed.' : c.ansOk ? '👍 Solved on the second try.' : '❌ Case closed. Let\'s learn it.';
-  fb.appendChild(el('div',{class:'lcres ' + (solved ? 'ok' : c.ansOk ? 'mid' : 'no')}, head));
+  fb.appendChild(el('div',{class:'lcres ' + (solved ? 'ok' : c.ansOk ? 'mid' : 'no')}, head, gain ? el('span',{class:'lcgain'}, '+' + lcHalf(gain) + ' ⭐') : null));
+  if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '⭐ Stars come from first-try solves with proof. You can still earn this one in Rematch!'));
   if (!solved && rec.trap && LC_TRAPS[rec.trap]) fb.appendChild(el('div',{class:'lctrap'}, LC_TRAPS[rec.trap][0] + ': ' + LC_TRAPS[rec.trap][1]));
   if (it.explain) fb.appendChild(el('div',{class:'lcexp'}, '📖 ' + it.explain));
   if (!solved && mode !== 'placement') fb.appendChild(el('div',{class:'muted'}, '🔁 This case will come back in Rematch.'));
@@ -3338,6 +3370,7 @@ function lcSummary(){
     w.appendChild(el('div',{class:'card lccard'},
       el('h2',null, ok === n ? '🔥 Perfect court day!' : ok >= n - 1 ? '💪 Great thinking!' : '🌱 Every case makes you sharper'),
       el('p',null, 'Solved ' + ok + ' / ' + n + ' · Points ' + R.reduce((s, r) => s + r.points, 0) + ' / ' + R.reduce((s, r) => s + r.maxPoints, 0)),
+      (() => { const g = R.reduce((t, r) => t + (r.gain || 0), 0), s2 = lcState(); return after > before ? null : el('div',{class:'lcsumstars'}, el('div',null, (g ? '+' + lcHalf(g) + ' ⭐ this round · ' : '') + 'Now ' + lcHalf(s2.prog) + ' / 8 stars'), lcStars(s2.prog), s2.full && !s2.accOk ? el('div',{class:'lcalmost'}, 'Almost! Solve a few more cases correctly to open the door.') : null); })(),
       after > before ? el('div',{class:'lcup'}, '🔓 New harder cases unlocked!' + ((after === 5 || after === 10) ? ' · 🏆 Logic Cup!' : '')) : null,
       el('div',{class:'lcsumlist'}, R.map(r => el('div',null, (r.solved ? '✅ ' : '❌ ') + (LC_TYPES[r.type] || ['',''])[0] + ' ' + r.q + (r.trap && !r.solved && LC_TRAPS[r.trap] ? ' · ' + LC_TRAPS[r.trap][0] : '')))),
       el('div',{class:'lcbtns'}, el('button',{class:'bigbtn navy', onclick: () => lcStart('set')}, '▶ 5 more cases'), el('button',{class:'bigbtn ghost', onclick: () => lcHome()}, 'Logic Court home'))));
@@ -3413,7 +3446,7 @@ function parentLogic(b){
   const st = lcState();
   b.appendChild(el('h3',null,'⚖️ Logic Court'));
   if (!st.placed && !st.total){ b.appendChild(el('div',{class:'muted'},'아직 기록 없음 (배치 테스트 전)')); return; }
-  b.appendChild(el('div',null, '현재 레벨: Court Lv ' + st.level + ' (' + LC_TIER(st.level) + ')' + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 최근 10건 중 해결 ' + st.winOk + '건 (8건이면 승급)'));
+  b.appendChild(el('div',null, '현재 레벨: Court Lv ' + st.level + ' (' + LC_TIER(st.level) + ')' + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 별 ' + lcHalf(st.prog) + ' / 8 (2026-12-15부터 누적: 첫 시도 해결 1개, Rematch·하위 문항 0.5개) · 최근 ' + st.acc.length + '건 정답률 ' + (st.acc.length ? Math.round(st.acc.filter(Boolean).length / st.acc.length * 100) : 0) + '% (60% 이상 + 별 8개면 승급)'));
   b.appendChild(el('div',null, '전체 ' + st.total + '건 중 해결 ' + st.solved + '건' + (st.total ? ' (' + Math.round(st.solved / st.total * 100) + '%)' : '') + ' · Rematch 대기 ' + Object.keys(st.rm).length + '건 (오늘 ' + st.due.length + '건)'));
   const tb = el('table',{class:'ptable'}); tb.appendChild(el('tr',null, el('th',null,'유형'), el('th',null,'해결'), el('th',null,'이유 정답')));
   Object.keys(st.byType).forEach(k => { const x = st.byType[k]; tb.appendChild(el('tr',null, el('td',null, (LC_TYPES[k] || ['',k])[1]), el('td',null, x.ok + ' / ' + x.n), el('td',null, x.reasonN ? x.reasonOk + ' / ' + x.reasonN : '-'))); });
