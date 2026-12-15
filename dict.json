@@ -18962,5 +18962,70 @@
   "pos": "adjective",
   "en": "Homemade means made at home by yourself.",
   "ko": "손수 만든"
+ },
+ {
+  "word": "mucous membrane",
+  "forms": [
+   "mucous membrane"
+  ],
+  "pos": "noun",
+  "en": "The mucous membrane is the soft, wet skin inside your nose and mouth.",
+  "ko": "점막"
+ },
+ {
+  "word": "mucus",
+  "forms": [
+   "mucus"
+  ],
+  "pos": "noun",
+  "en": "Mucus is the sticky, slimy liquid your nose makes.",
+  "ko": "점액, 콧물"
+ },
+ {
+  "word": "humidifier",
+  "forms": [
+   "humidifier"
+  ],
+  "pos": "noun",
+  "en": "A humidifier is a machine that adds water to dry air.",
+  "ko": "가습기"
+ },
+ {
+  "word": "infection",
+  "forms": [
+   "infection"
+  ],
+  "pos": "noun",
+  "en": "An infection is a sickness caused by germs getting into your body.",
+  "ko": "감염"
+ },
+ {
+  "word": "blood vessel",
+  "forms": [
+   "blood vessels"
+  ],
+  "pos": "noun",
+  "en": "A blood vessel is a tiny tube that carries blood.",
+  "ko": "혈관"
+ },
+ {
+  "word": "snot",
+  "forms": [
+   "snot",
+   "snots"
+  ],
+  "pos": "noun",
+  "en": "Snot is a common word for mucus from your nose.",
+  "ko": "콧물"
+ },
+ {
+  "word": "nosebleed",
+  "forms": [
+   "nosebleed",
+   "nosebleeds"
+  ],
+  "pos": "noun",
+  "en": "A nosebleed is when blood comes out of your nose.",
+  "ko": "코피"
  }
 ]

@@ -5192,40 +5192,47 @@
  },
  {
   "id": "S4-P1-04",
-  "title": "The Orange Bridge Called Golden Gate",
-  "short": "Golden Gate Bridge",
-  "topic": "country",
+  "title": "Why You Should Not Pick Your Nose",
+  "short": "Nose Picking",
+  "topic": "science",
   "level": 1,
+  "season": 4,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-12",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S4 구성안 2026-12-12)",
   "paragraphs": [
    [
-    "In San Francisco, a giant orange bridge reaches across the water.",
-    "It is called the Golden Gate Bridge.",
-    "Every day, thousands of cars, bikes, and walkers cross it.",
-    "It is one of the most photographed bridges in the world.",
-    "Tourists stand at the lookout points for hours to take the perfect picture."
+    "Your nose does much more than smell cookies and flowers.",
+    "It is also a busy guard that protects your body every time you breathe.",
+    "The inside of your nose is lined with a soft, wet layer called the mucous membrane.",
+    "This layer makes sticky mucus, which some people call snot.",
+    "Mucus catches dust, dirt, and germs before they can get deep into your body."
    ],
    [
-    "The bridge was finished in 1937 after about four years of hard work.",
-    "It connects the city of San Francisco to the land to the north.",
-    "When it opened, it was the longest suspension bridge in the world.",
-    "In a suspension bridge, the road hangs from thick cables.",
-    "Those cables are held up by two tall towers that rise high above the water.",
-    "The towers are 746 feet tall, which is taller than a 60-story building."
+    "Your nose also works like a tiny heater and humidifier.",
+    "Cold, dry air comes in when you breathe.",
+    "Your nose warms it up and makes it a little wet.",
+    "That way, the air is gentle and comfy by the time it reaches your lungs.",
+    "Tiny hairs inside your nose sweep the dirty mucus toward the front or down your throat."
    ],
    [
-    "Here is a surprising fact: the bridge is not golden at all.",
-    "It is named after the Golden Gate, the narrow strait under the bridge.",
-    "Its color is called International Orange.",
-    "The color was chosen because it looks good with the hills and sky.",
-    "It is also easy for ships to see, even in thick fog."
+    "So what happens when you pick your nose?",
+    "Your fingernails can scratch the soft membrane and make small cuts.",
+    "Germs from your fingers can sneak into those cuts and cause an infection.",
+    "The front of your nose also has many tiny blood vessels very close to the surface.",
+    "That is why picking can easily cause a nosebleed."
    ],
    [
-    "San Francisco gets a lot of fog, especially in summer.",
-    "Sometimes only the tops of the towers poke out above the clouds.",
-    "The whole bridge is about 1.7 miles long.",
-    "Painters work on it all the time to protect the steel from salty air.",
-    "When one job is finished, they often start again at the other end.",
-    "Today, the Golden Gate Bridge is a symbol of San Francisco and of the whole state of California."
+    "Nosebleeds happen even more in winter.",
+    "The cold, dry air makes the inside of your nose crack.",
+    "Instead of picking, gently blow your nose into a tissue.",
+    "Then wash your hands with soap so the germs do not spread.",
+    "A humidifier and plenty of water can keep your nose from getting too dry.",
+    "If your nose starts to bleed, sit up, lean forward a little, and tell a grown-up.",
+    "Take good care of your nose, and it will keep taking care of you!"
    ]
   ],
   "questions": [
@@ -5233,164 +5240,171 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is this passage mainly about?",
+    "prompt": "What is the main idea of the passage?",
     "choices": [
-     "The Golden Gate Bridge, its history, and its famous color",
-     "How to paint a house orange",
-     "Why San Francisco has so much fog",
-     "How ships travel in the ocean"
+     "Noses are only for smelling.",
+     "Mucus is dangerous and should be removed.",
+     "Your nose protects your body, and picking it can cause cuts, germs, and nosebleeds.",
+     "Nosebleeds happen only in summer."
     ],
-    "answer": 0,
+    "answer": 2,
     "evidence": [],
-    "explain": "The passage explains when the bridge was built, how it works, its name, and its color."
+    "explain": "The passage explains how the nose protects you, why picking is harmful, and what to do instead."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "When was the Golden Gate Bridge finished?",
+    "prompt": "What does mucus catch?",
     "choices": [
-     "In 1837",
-     "In 1973",
-     "In 2007",
-     "In 1937"
+     "Water and juice",
+     "Cookies and flowers",
+     "Blood vessels",
+     "Dust, dirt, and germs"
     ],
     "answer": 3,
     "evidence": [
-     6
+     5
     ],
-    "explain": "Paragraph 2 says the bridge was finished in 1937."
+    "explain": "Paragraph 1 says mucus catches dust, dirt, and germs."
    },
    {
     "qid": "q3",
     "type": "not",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the Golden Gate Bridge?",
+    "prompt": "Which is NOT a good thing to do instead of picking your nose?",
     "choices": [
-     "Its road hangs from thick cables.",
-     "It is about 1.7 miles long.",
-     "It is painted gold.",
-     "It has two tall towers."
+     "Blow your nose into a tissue",
+     "Scratch the inside with your nail",
+     "Wash your hands with soap",
+     "Use a humidifier"
     ],
-    "answer": 2,
+    "answer": 1,
     "evidence": [
-     12,
-     14
+     18
     ],
-    "explain": "Paragraph 3 says the bridge is not golden at all. Its color is International Orange."
+    "explain": "The passage says to blow your nose, wash your hands, and keep the air moist. Scratching hurts the membrane."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "Why is it important that ships can see the bridge in fog?",
+    "prompt": "Why do people get more nosebleeds in winter?",
     "choices": [
-     "So sailors can take better photos",
-     "So ships do not crash into it",
-     "So ships can go faster",
-     "So the fog goes away"
+     "Because the dry air makes the inside of the nose crack",
+     "Because noses grow bigger in winter",
+     "Because there are more flowers",
+     "Because people eat more cookies"
     ],
-    "answer": 1,
+    "answer": 0,
     "evidence": [
-     17,
-     16
+     16,
+     17
     ],
-    "explain": "San Francisco has a lot of fog. A bright color helps ships see the bridge so they can stay safe and not hit it."
+    "explain": "Paragraph 4 says dry winter air makes the inside of the nose crack, so it bleeds more easily."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"connects\" in paragraph 2?",
+    "prompt": "Which can replace the word \"sneak\" in paragraph 3?",
     "choices": [
-     "joins",
-     "breaks",
-     "hides",
-     "colors"
+     "jump out loudly",
+     "sleep",
+     "go in quietly without being noticed",
+     "dance"
     ],
-    "answer": 0,
+    "answer": 2,
     "evidence": [
-     7
+     13
     ],
-    "explain": "The bridge \"connects\" the city to the land to the north, which means it joins them.",
+    "explain": "To sneak means to go somewhere quietly so no one notices.",
     "target": [
-     "connects"
+     "sneak"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "suspension bridge",
+    "word": "guard",
     "forms": [
-     "suspension bridge",
-     "suspension"
+     "guard"
     ],
     "pos": "noun",
-    "en": "A suspension bridge has a road that hangs from cables.",
-    "ko": "현수교"
+    "en": "A guard is someone or something that protects.",
+    "ko": "경비원, 지킴이"
    },
    {
-    "word": "cable",
+    "word": "mucous membrane",
     "forms": [
-     "cables",
-     "cable"
+     "mucous membrane"
     ],
     "pos": "noun",
-    "en": "A cable is a very thick, strong rope made of wire.",
-    "ko": "케이블, 강철 줄"
+    "en": "The mucous membrane is the soft, wet skin inside your nose and mouth.",
+    "ko": "점막"
    },
    {
-    "word": "tower",
+    "word": "mucus",
     "forms": [
-     "towers",
-     "tower"
+     "mucus"
     ],
     "pos": "noun",
-    "en": "A tower is a tall, narrow building or structure.",
-    "ko": "탑"
+    "en": "Mucus is the sticky, slimy liquid your nose makes.",
+    "ko": "점액, 콧물"
    },
    {
-    "word": "strait",
+    "word": "germ",
     "forms": [
-     "strait"
+     "germs"
     ],
     "pos": "noun",
-    "en": "A strait is a narrow path of water between two lands.",
-    "ko": "해협"
+    "en": "A germ is a tiny living thing that can make you sick.",
+    "ko": "세균"
    },
    {
-    "word": "fog",
+    "word": "humidifier",
     "forms": [
-     "fog"
+     "humidifier"
     ],
     "pos": "noun",
-    "en": "Fog is a cloud close to the ground that is hard to see through.",
-    "ko": "안개"
+    "en": "A humidifier is a machine that adds water to dry air.",
+    "ko": "가습기"
    },
    {
-    "word": "steel",
+    "word": "infection",
     "forms": [
-     "steel"
+     "infection"
     ],
     "pos": "noun",
-    "en": "Steel is a very strong metal made from iron.",
-    "ko": "강철"
+    "en": "An infection is a sickness caused by germs getting into your body.",
+    "ko": "감염"
+   },
+   {
+    "word": "blood vessel",
+    "forms": [
+     "blood vessels"
+    ],
+    "pos": "noun",
+    "en": "A blood vessel is a tiny tube that carries blood.",
+    "ko": "혈관"
+   },
+   {
+    "word": "sneak",
+    "forms": [
+     "sneak"
+    ],
+    "pos": "verb",
+    "en": "To sneak means to go somewhere quietly without being noticed.",
+    "ko": "몰래 들어가다"
    }
   ],
-  "summary": "The Golden Gate Bridge in San Francisco was finished in 1937 and was then the world's longest suspension bridge. It is named after the Golden Gate strait, not its color. Its International Orange paint looks good with nature and helps ships see it in fog.",
+  "summary": "Your nose guards your body. Its wet mucous membrane makes mucus that catches dust and germs, and it warms and moistens the air you breathe. Picking can scratch the membrane, let germs in, and cause nosebleeds, especially in dry winter. Blow your nose gently, wash your hands, and keep the air moist instead.",
   "factNotes": [
-   "Opened May 1937 after construction began January 1933; longest suspension bridge when completed; connects San Francisco to Marin County -> https://www.britannica.com/topic/Golden-Gate-Bridge",
-   "Name from Golden Gate strait not color; International Orange chosen to complement setting and be visible in fog -> https://goldengate.org/exhibits/facts-and-figures-about-the-bridge",
-   "Total length 1.7 miles; towers 746 ft -> https://www.nationalgeographic.com/travel/article/the-icon-golden-gate-bridge"
-  ],
-  "season": 4,
-  "league": "Rookie League",
-  "pool": "practice",
-  "dateAdded": "2026-12-12",
-  "status": "approved",
-  "lexileEst": "약 600~700L (추정)",
-  "source": "Claude 작성",
-  "reservedFrom": "S3-G1-09"
+   "Nasal mucosa filters, warms, humidifies inspired air; cilia move mucus (general physiology)",
+   "Anterior septum (Kiesselbach's plexus) rich in vessels; nose picking and dry air common nosebleed causes (general health)",
+   "Nosebleed first aid: sit up, lean forward, tell an adult (pinching detail omitted for simplicity)",
+   "Ed memo 2026-12-15; replaces Golden Gate (moved back to reserve)"
+  ]
  },
  {
   "id": "S4-P2-01",
