@@ -1,0 +1,1177 @@
+[
+ {
+  "id": "S4-G1-07",
+  "title": "New York: The City That Never Sleeps",
+  "short": "New York",
+  "topic": "country",
+  "level": 1,
+  "season": 4,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-12",
+  "status": "reserve",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S4 구성안 2026-12-12)",
+  "paragraphs": [
+   [
+    "New York City is one of the busiest cities in the world.",
+    "More than eight million people live there, packed close together.",
+    "Its streets are full of yellow taxis, honking cars, and hurrying people.",
+    "Lights stay on all night, so people call it the city that never sleeps.",
+    "Its famous nickname is \"the Big Apple.\""
+   ],
+   [
+    "When ships sail into New York, they pass the Statue of Liberty.",
+    "This huge green statue was a gift from France in 1886.",
+    "She holds a torch high in the air to welcome people.",
+    "Long ago, many families came to America by ship to start a new life.",
+    "For them, the statue was a sign of hope and freedom."
+   ],
+   [
+    "New York is also a city of tall buildings called skyscrapers.",
+    "The Empire State Building was finished in 1931.",
+    "For about forty years, it was the tallest building in the world.",
+    "Today, even taller towers stand next to it and touch the clouds.",
+    "From the top, cars on the street look as small as ants."
+   ],
+   [
+    "In the middle of all those buildings lies Central Park.",
+    "It is a giant green park with lakes, trees, and playgrounds.",
+    "People jog, ride bikes, and have picnics there all year long.",
+    "In winter, children skate on an ice rink inside the park.",
+    "Even in the busiest city, people need a quiet place to rest and play.",
+    "Central Park gives New Yorkers that special place."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "New York is a small, quiet town.",
+     "The Statue of Liberty is in France.",
+     "New York is a busy, famous city with a big statue, tall buildings, and a giant park.",
+     "Central Park is full of skyscrapers."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage describes New York's busy streets, the Statue of Liberty, its skyscrapers, and Central Park."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Which country gave the Statue of Liberty as a gift?",
+    "choices": [
+     "Korea",
+     "Japan",
+     "Mexico",
+     "France"
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "Paragraph 2 says the statue was a gift from France in 1886."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT something people do in Central Park?",
+    "choices": [
+     "Build skyscrapers",
+     "Jog",
+     "Ride bikes",
+     "Skate in winter"
+    ],
+    "answer": 0,
+    "evidence": [
+     18
+    ],
+    "explain": "Paragraph 4 says people jog, ride bikes, have picnics, and skate. They do not build skyscrapers there."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why was the Statue of Liberty a sign of hope for families arriving by ship?",
+    "choices": [
+     "Because it gave them free food",
+     "Because it was the first thing they saw as they came to start a new life",
+     "Because it was made of gold",
+     "Because it could talk"
+    ],
+    "answer": 1,
+    "evidence": [
+     6,
+     10
+    ],
+    "explain": "Ships pass the statue when they arrive. For families starting a new life, seeing it meant hope and freedom."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"packed\" in paragraph 1?",
+    "choices": [
+     "sleeping",
+     "painted",
+     "squeezed",
+     "lost"
+    ],
+    "answer": 2,
+    "evidence": [
+     2
+    ],
+    "explain": "Packed means squeezed closely together, like many things in a small box.",
+    "target": [
+     "packed"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "nickname",
+    "forms": [
+     "nickname"
+    ],
+    "pos": "noun",
+    "en": "A nickname is a fun name people use instead of the real name.",
+    "ko": "별명"
+   },
+   {
+    "word": "statue",
+    "forms": [
+     "statue"
+    ],
+    "pos": "noun",
+    "en": "A statue is a large figure made of stone or metal.",
+    "ko": "조각상"
+   },
+   {
+    "word": "torch",
+    "forms": [
+     "torch"
+    ],
+    "pos": "noun",
+    "en": "A torch is a stick with fire or light at the top.",
+    "ko": "횃불"
+   },
+   {
+    "word": "freedom",
+    "forms": [
+     "freedom"
+    ],
+    "pos": "noun",
+    "en": "Freedom means being able to live and choose how you want.",
+    "ko": "자유"
+   },
+   {
+    "word": "skyscraper",
+    "forms": [
+     "skyscrapers"
+    ],
+    "pos": "noun",
+    "en": "A skyscraper is a very tall building.",
+    "ko": "고층 건물"
+   },
+   {
+    "word": "packed",
+    "forms": [
+     "packed"
+    ],
+    "pos": "adjective",
+    "en": "Packed means squeezed closely together.",
+    "ko": "빽빽한, 꽉 찬"
+   },
+   {
+    "word": "rink",
+    "forms": [
+     "rink"
+    ],
+    "pos": "noun",
+    "en": "A rink is a flat area of ice for skating.",
+    "ko": "(스케이트) 링크"
+   }
+  ],
+  "summary": "New York City is a busy city of more than eight million people, nicknamed the Big Apple. Ships pass the Statue of Liberty, a gift from France in 1886 that stood for hope. The Empire State Building was once the world's tallest, and Central Park gives people a green place to play.",
+  "factNotes": [
+   "NYC population ~8.3 million (US Census)",
+   "Statue of Liberty dedicated 1886, gift from France (NPS)",
+   "Empire State Building completed 1931, tallest building until ~1970 (general)",
+   "Central Park ice rinks (Wollman Rink)"
+  ],
+  "reservedFrom": "S4-G1-07",
+  "note": "2026-12-15 교재 형식 지문으로 교체되어 예비 보관 (다음 시즌 재사용)"
+ },
+ {
+  "id": "S4-G2-06",
+  "title": "Samsung: From Dried Fish to Smartphones",
+  "short": "Samsung",
+  "topic": "people",
+  "level": 2,
+  "season": 4,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-12",
+  "status": "reserve",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S4 구성안 2026-12-12)",
+  "paragraphs": [
+   [
+    "In 1938, a young man named Lee Byung-chul opened a small shop in the city of Daegu.",
+    "His shop sold dried fish, vegetables, and noodles to nearby towns.",
+    "He named his company Samsung, which means \"three stars\" in Korean.",
+    "He hoped it would become big, strong, and shine for a long time, like stars in the sky."
+   ],
+   [
+    "Over the years, Samsung tried many different kinds of business.",
+    "It made sugar, cloth, and even insurance, always looking for the next good idea.",
+    "In 1969, the company started Samsung Electronics to make electric products.",
+    "One of its first products was a black-and-white television.",
+    "At that time, few people imagined that a Korean company could lead the world in technology."
+   ],
+   [
+    "Samsung decided to make memory chips, the tiny parts that store information in computers.",
+    "Making chips was very difficult and cost a huge amount of money.",
+    "Engineers worked day and night in super clean rooms where even a speck of dust could ruin a chip.",
+    "Their hard work paid off, and Samsung became one of the biggest memory chip makers on Earth.",
+    "Today, its chips are inside phones, laptops, and giant data centers around the world."
+   ],
+   [
+    "Many people know Samsung for its Galaxy smartphones and bright, thin TVs.",
+    "The company now has workers in many countries and sells products almost everywhere.",
+    "Its story shows that big success can begin with a very small shop.",
+    "Of course, Samsung also made mistakes along the way, but it kept learning from them.",
+    "With patience, hard work, and the courage to try new things, three small stars grew very bright."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Samsung only sells dried fish today.",
+     "Samsung was started in 2020.",
+     "Samsung grew from a small food shop into a world leader in technology.",
+     "Memory chips are easy to make."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage tells how Samsung started as a small shop, tried many businesses, and became a leader in chips, phones, and TVs."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What does the name Samsung mean?",
+    "choices": [
+     "Big shop",
+     "Clean room",
+     "Bright TV",
+     "Three stars"
+    ],
+    "answer": 3,
+    "evidence": [
+     3
+    ],
+    "explain": "Paragraph 1 says Samsung means three stars in Korean."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "Which of these happened FIRST?",
+    "choices": [
+     "Lee Byung-chul opened a shop in Daegu.",
+     "Samsung Electronics made a black-and-white TV.",
+     "Samsung became a big memory chip maker.",
+     "Samsung sold Galaxy smartphones."
+    ],
+    "answer": 0,
+    "evidence": [
+     1
+    ],
+    "explain": "The shop opened in 1938, long before TVs, chips, and smartphones."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did engineers work in super clean rooms?",
+    "choices": [
+     "Because they liked white walls",
+     "Because even a speck of dust could ruin a chip",
+     "To keep the TVs bright",
+     "Because dried fish smells strong"
+    ],
+    "answer": 1,
+    "evidence": [
+     12
+    ],
+    "explain": "Paragraph 3 says even a tiny speck of dust could ruin a chip, so the rooms had to be very clean."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the words \"paid off\" in paragraph 3?",
+    "choices": [
+     "cost too much",
+     "stopped working",
+     "brought good results",
+     "was forgotten"
+    ],
+    "answer": 2,
+    "evidence": [
+     13
+    ],
+    "explain": "When hard work pays off, it brings good results.",
+    "target": [
+     "paid off"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "business",
+    "forms": [
+     "business"
+    ],
+    "pos": "noun",
+    "en": "A business is the work of making or selling things for money.",
+    "ko": "사업"
+   },
+   {
+    "word": "insurance",
+    "forms": [
+     "insurance"
+    ],
+    "pos": "noun",
+    "en": "Insurance is a plan that pays money if something bad happens.",
+    "ko": "보험"
+   },
+   {
+    "word": "electronics",
+    "forms": [
+     "electronics"
+    ],
+    "pos": "noun",
+    "en": "Electronics are machines that use electricity, like TVs and phones.",
+    "ko": "전자 제품, 전자"
+   },
+   {
+    "word": "memory chip",
+    "forms": [
+     "memory chips",
+     "memory chip"
+    ],
+    "pos": "noun",
+    "en": "A memory chip is a tiny part that stores information.",
+    "ko": "메모리 칩"
+   },
+   {
+    "word": "engineer",
+    "forms": [
+     "Engineers"
+    ],
+    "pos": "noun",
+    "en": "An engineer designs and builds machines or systems.",
+    "ko": "엔지니어, 기술자"
+   },
+   {
+    "word": "speck",
+    "forms": [
+     "speck"
+    ],
+    "pos": "noun",
+    "en": "A speck is a very tiny bit of something.",
+    "ko": "작은 얼룩, 티끌"
+   },
+   {
+    "word": "courage",
+    "forms": [
+     "courage"
+    ],
+    "pos": "noun",
+    "en": "Courage is being brave enough to do something hard.",
+    "ko": "용기"
+   }
+  ],
+  "summary": "In 1938, Lee Byung-chul opened a small shop in Daegu selling dried fish and noodles and named it Samsung, meaning three stars. The company tried many businesses and started Samsung Electronics in 1969. With hard work in super clean rooms, it became a top memory chip maker, and today it is known for phones and TVs.",
+  "factNotes": [
+   "Samsung founded 1938 in Daegu by Lee Byung-chul as trading company (dried fish, vegetables, noodles) (Samsung corporate history)",
+   "Samsung = three stars",
+   "Samsung Electronics founded 1969; early B&W TV (1970)",
+   "Major memory chip maker; Galaxy smartphones (general)",
+   "Corporate story kept factual, no advertising tone"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "He hoped",
+     "it would become big, strong,",
+     "and shine for a long time,",
+     "like stars in the sky."
+    ],
+    "core": "He hoped it would become big and strong.",
+    "easy": "He wished his company would grow big and strong. He wanted it to shine for a long time, like stars.",
+    "ko": "그는 회사가 하늘의 별처럼 크고 강해져 오랫동안 빛나기를 바랐다.",
+    "tip": "like stars in the sky는 무엇처럼 빛나기를 바랐는지 비유로 보여 줘요.",
+    "choices": [
+     "He wanted his company to be small.",
+     "He hoped his company would grow strong and last a long time, like shining stars.",
+     "He wanted to look at the stars."
+    ],
+    "answer": 1,
+    "sid": 4,
+    "text": "He hoped it would become big, strong, and shine for a long time, like stars in the sky."
+   },
+   {
+    "chunks": [
+     "Engineers worked day and night",
+     "in super clean rooms",
+     "where even a speck of dust",
+     "could ruin a chip."
+    ],
+    "core": "Engineers worked in clean rooms.",
+    "easy": "Engineers worked all the time in very clean rooms. In those rooms, even tiny dust could break a chip.",
+    "ko": "엔지니어들은 먼지 한 톨도 칩을 망칠 수 있는 초청정실에서 밤낮으로 일했다.",
+    "tip": "where 이하는 어떤 방인지 설명해 줘요.",
+    "choices": [
+     "Engineers liked dusty rooms.",
+     "Engineers only worked at night.",
+     "Engineers worked in very clean rooms because tiny dust could spoil a chip."
+    ],
+    "answer": 2,
+    "sid": 12,
+    "text": "Engineers worked day and night in super clean rooms where even a speck of dust could ruin a chip."
+   }
+  ],
+  "reservedFrom": "S4-G2-06",
+  "note": "2026-12-15 교재 형식 지문으로 교체되어 예비 보관 (다음 시즌 재사용)"
+ },
+ {
+  "id": "S4-P2-03",
+  "title": "Nvidia: The Chips That Help AI Think",
+  "short": "Nvidia's AI Chips",
+  "topic": "science",
+  "level": 2,
+  "paragraphs": [
+   [
+    "In 1993, three friends met at a small restaurant in California and sketched out a dream.",
+    "They wanted to build computer chips that could draw amazing 3D pictures for video games.",
+    "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child.",
+    "Together, they started a company called Nvidia."
+   ],
+   [
+    "At first, Nvidia focused on games.",
+    "In 1999, it released a chip it called the world's first GPU, which stands for graphics processing unit.",
+    "A regular computer chip, called a CPU, is like one very smart worker who solves problems one after another.",
+    "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time.",
+    "This was perfect for games, where millions of dots on the screen must change color every second."
+   ],
+   [
+    "Years later, scientists made a surprising discovery.",
+    "Teaching artificial intelligence, or AI, also needs a huge number of small math problems to be solved at once.",
+    "In 2012, a team used Nvidia GPUs to train a program that could recognize objects in photos far better than earlier programs.",
+    "After that, more and more AI researchers began using GPUs."
+   ],
+   [
+    "Today, large AI systems that answer questions, translate languages, and help doctors are often trained on thousands of Nvidia chips working together.",
+    "Nvidia designs these chips, but factories run by other companies, such as TSMC in Taiwan, usually build them.",
+    "Because so many companies want them, Nvidia became one of the most valuable companies in the world.",
+    "Its story shows how a tool made for fun can end up changing science and technology."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Jensen Huang was born in California.",
+     "CPUs are always better than GPUs.",
+     "Nvidia's chips, first made for games, became important for training AI.",
+     "Video games are the only use for computer chips."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains how Nvidia started with game chips and how GPUs became key tools for AI."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What does GPU stand for?",
+    "choices": [
+     "Great power unit",
+     "Graphics processing unit",
+     "Game playing unit",
+     "General program unit"
+    ],
+    "answer": 1,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says GPU stands for graphics processing unit."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 3,
+    "prompt": "Which is NOT true according to the passage?",
+    "choices": [
+     "Nvidia usually builds all of its chips in its own factories.",
+     "Nvidia was started by three friends in 1993.",
+     "A GPU solves many small problems at the same time.",
+     "In 2012, a team used Nvidia GPUs to train an AI program."
+    ],
+    "answer": 0,
+    "evidence": [
+     15
+    ],
+    "explain": "Paragraph 4 says factories run by other companies, such as TSMC, usually build Nvidia's chips."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why are GPUs good for both games and AI?",
+    "choices": [
+     "Both need only one very smart worker.",
+     "Both were invented in 2012.",
+     "Both work without electricity.",
+     "Both need many small math problems solved at the same time."
+    ],
+    "answer": 3,
+    "evidence": [
+     8,
+     11
+    ],
+    "explain": "A GPU works like thousands of workers at once. Games and AI both need many small problems solved at the same time."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"recognize\" in paragraph 3?",
+    "choices": [
+     "paint",
+     "hide",
+     "identify",
+     "sell"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "To \"recognize\" objects means to know what they are, or identify them.",
+    "target": [
+     "recognize"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sketch",
+    "forms": [
+     "sketched"
+    ],
+    "pos": "verb",
+    "en": "To sketch means to draw or plan something quickly.",
+    "ko": "대략 그리다, 구상하다"
+   },
+   {
+    "word": "chip",
+    "forms": [
+     "chips",
+     "chip"
+    ],
+    "pos": "noun",
+    "en": "A chip is a tiny part that does the thinking in a computer.",
+    "ko": "칩, 반도체"
+   },
+   {
+    "word": "release",
+    "forms": [
+     "released"
+    ],
+    "pos": "verb",
+    "en": "To release means to make something available to people.",
+    "ko": "출시하다"
+   },
+   {
+    "word": "artificial intelligence",
+    "forms": [
+     "artificial intelligence"
+    ],
+    "pos": "noun",
+    "en": "Artificial intelligence is when computers learn and think like people.",
+    "ko": "인공지능"
+   },
+   {
+    "word": "researcher",
+    "forms": [
+     "researchers",
+     "researcher"
+    ],
+    "pos": "noun",
+    "en": "A researcher is a person who studies something carefully.",
+    "ko": "연구자"
+   },
+   {
+    "word": "valuable",
+    "forms": [
+     "valuable"
+    ],
+    "pos": "adjective",
+    "en": "Valuable means worth a lot of money.",
+    "ko": "가치 있는"
+   },
+   {
+    "word": "discovery",
+    "forms": [
+     "discovery"
+    ],
+    "pos": "noun",
+    "en": "A discovery is finding something new.",
+    "ko": "발견"
+   }
+  ],
+  "summary": "Nvidia was founded in 1993 by Jensen Huang and two friends to make 3D graphics chips for games. In 1999 it released a GPU, which solves many small problems at once. Researchers later found GPUs are great for training AI, so Nvidia became one of the world's most valuable companies.",
+  "factNotes": [
+   "Founded April 1993 by Jensen Huang, Chris Malachowsky, Curtis Priem; sketched at a Denny's; aim 3D graphics for gaming -> https://builtin.com/articles/what-is-nvidia",
+   "1999 GeForce 256 described as world's first GPU -> https://www.nvidia.com/object/1999_timeline.html",
+   "2012 AlexNet trained on Nvidia GPUs, breakthrough in image recognition -> https://www.aol.com/nvidia-chipmaker-evolved-gaming-startup-140140804.html",
+   "Jensen Huang born in Taiwan (1963), moved to US as a child -> https://en.wikipedia.org/wiki/Jensen_Huang",
+   "Nvidia is fabless; chips manufactured by TSMC -> https://en.wikipedia.org/wiki/Nvidia",
+   "Note: news in 2026 reports Huang stepping down as CEO; passage avoids current-role claims"
+  ],
+  "sentenceLab": [
+   {
+    "sid": 3,
+    "chunks": [
+     "One of them",
+     "was Jensen Huang,",
+     "who had been born in Taiwan",
+     "and moved to the United States",
+     "as a child."
+    ],
+    "core": "One of them was Jensen Huang.",
+    "easy": "One friend was Jensen Huang. He was born in Taiwan and moved to America when he was a child.",
+    "ko": "그들 중 한 명은 대만에서 태어나 어린 시절 미국으로 이주한 젠슨 황이었다.",
+    "tip": "who 이하는 Jensen Huang이 어떤 사람인지 설명하는 말이에요.",
+    "choices": [
+     "Jensen Huang moved to Taiwan from the United States as a child.",
+     "All three friends were born in Taiwan.",
+     "One of the friends, Jensen Huang, was born in Taiwan and moved to America as a child."
+    ],
+    "answer": 2,
+    "text": "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child."
+   },
+   {
+    "sid": 8,
+    "chunks": [
+     "A GPU,",
+     "however,",
+     "is like thousands of simple workers",
+     "who each solve",
+     "a tiny part of a problem",
+     "at the same time."
+    ],
+    "core": "A GPU is like workers.",
+    "easy": "A GPU is different. It is like thousands of workers. Each one solves a small part of a problem at the same time.",
+    "ko": "하지만 GPU는 각자가 문제의 아주 작은 부분을 동시에 푸는 수천 명의 단순한 일꾼과 같다.",
+    "tip": "however는 앞 문장의 CPU와 대조할 때 쓰는 말이에요.",
+    "choices": [
+     "A GPU is like many workers each solving a small part at the same time.",
+     "A GPU is one smart worker who solves problems one by one.",
+     "A GPU needs thousands of people to work."
+    ],
+    "answer": 0,
+    "text": "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time."
+   }
+  ],
+  "season": 4,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-12",
+  "status": "reserve",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성",
+  "reservedFrom": "S4-P2-03",
+  "note": "2026-12-15 교재 형식 지문으로 교체되어 예비 보관 (다음 시즌 재사용)"
+ },
+ {
+  "id": "S3-G1-09",
+  "title": "The Orange Bridge Called Golden Gate",
+  "short": "Golden Gate Bridge",
+  "topic": "country",
+  "level": 1,
+  "paragraphs": [
+   [
+    "In San Francisco, a giant orange bridge reaches across the water.",
+    "It is called the Golden Gate Bridge.",
+    "Every day, thousands of cars, bikes, and walkers cross it.",
+    "It is one of the most photographed bridges in the world.",
+    "Tourists stand at the lookout points for hours to take the perfect picture."
+   ],
+   [
+    "The bridge was finished in 1937 after about four years of hard work.",
+    "It connects the city of San Francisco to the land to the north.",
+    "When it opened, it was the longest suspension bridge in the world.",
+    "In a suspension bridge, the road hangs from thick cables.",
+    "Those cables are held up by two tall towers that rise high above the water.",
+    "The towers are 746 feet tall, which is taller than a 60-story building."
+   ],
+   [
+    "Here is a surprising fact: the bridge is not golden at all.",
+    "It is named after the Golden Gate, the narrow strait under the bridge.",
+    "Its color is called International Orange.",
+    "The color was chosen because it looks good with the hills and sky.",
+    "It is also easy for ships to see, even in thick fog."
+   ],
+   [
+    "San Francisco gets a lot of fog, especially in summer.",
+    "Sometimes only the tops of the towers poke out above the clouds.",
+    "The whole bridge is about 1.7 miles long.",
+    "Painters work on it all the time to protect the steel from salty air.",
+    "When one job is finished, they often start again at the other end.",
+    "Today, the Golden Gate Bridge is a symbol of San Francisco and of the whole state of California."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "The Golden Gate Bridge, its history, and its famous color",
+     "How to paint a house orange",
+     "Why San Francisco has so much fog",
+     "How ships travel in the ocean"
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains when the bridge was built, how it works, its name, and its color."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "When was the Golden Gate Bridge finished?",
+    "choices": [
+     "In 1837",
+     "In 1973",
+     "In 2007",
+     "In 1937"
+    ],
+    "answer": 3,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says the bridge was finished in 1937."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT true about the Golden Gate Bridge?",
+    "choices": [
+     "Its road hangs from thick cables.",
+     "It is about 1.7 miles long.",
+     "It is painted gold.",
+     "It has two tall towers."
+    ],
+    "answer": 2,
+    "evidence": [
+     12,
+     14
+    ],
+    "explain": "Paragraph 3 says the bridge is not golden at all. Its color is International Orange."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why is it important that ships can see the bridge in fog?",
+    "choices": [
+     "So sailors can take better photos",
+     "So ships do not crash into it",
+     "So ships can go faster",
+     "So the fog goes away"
+    ],
+    "answer": 1,
+    "evidence": [
+     17,
+     16
+    ],
+    "explain": "San Francisco has a lot of fog. A bright color helps ships see the bridge so they can stay safe and not hit it."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"connects\" in paragraph 2?",
+    "choices": [
+     "joins",
+     "breaks",
+     "hides",
+     "colors"
+    ],
+    "answer": 0,
+    "evidence": [
+     7
+    ],
+    "explain": "The bridge \"connects\" the city to the land to the north, which means it joins them.",
+    "target": [
+     "connects"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "suspension bridge",
+    "forms": [
+     "suspension bridge",
+     "suspension"
+    ],
+    "pos": "noun",
+    "en": "A suspension bridge has a road that hangs from cables.",
+    "ko": "현수교"
+   },
+   {
+    "word": "cable",
+    "forms": [
+     "cables",
+     "cable"
+    ],
+    "pos": "noun",
+    "en": "A cable is a very thick, strong rope made of wire.",
+    "ko": "케이블, 강철 줄"
+   },
+   {
+    "word": "tower",
+    "forms": [
+     "towers",
+     "tower"
+    ],
+    "pos": "noun",
+    "en": "A tower is a tall, narrow building or structure.",
+    "ko": "탑"
+   },
+   {
+    "word": "strait",
+    "forms": [
+     "strait"
+    ],
+    "pos": "noun",
+    "en": "A strait is a narrow path of water between two lands.",
+    "ko": "해협"
+   },
+   {
+    "word": "fog",
+    "forms": [
+     "fog"
+    ],
+    "pos": "noun",
+    "en": "Fog is a cloud close to the ground that is hard to see through.",
+    "ko": "안개"
+   },
+   {
+    "word": "steel",
+    "forms": [
+     "steel"
+    ],
+    "pos": "noun",
+    "en": "Steel is a very strong metal made from iron.",
+    "ko": "강철"
+   }
+  ],
+  "summary": "The Golden Gate Bridge in San Francisco was finished in 1937 and was then the world's longest suspension bridge. It is named after the Golden Gate strait, not its color. Its International Orange paint looks good with nature and helps ships see it in fog.",
+  "factNotes": [
+   "Opened May 1937 after construction began January 1933; longest suspension bridge when completed; connects San Francisco to Marin County -> https://www.britannica.com/topic/Golden-Gate-Bridge",
+   "Name from Golden Gate strait not color; International Orange chosen to complement setting and be visible in fog -> https://goldengate.org/exhibits/facts-and-figures-about-the-bridge",
+   "Total length 1.7 miles; towers 746 ft -> https://www.nationalgeographic.com/travel/article/the-icon-golden-gate-bridge"
+  ],
+  "season": 3,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-03",
+  "status": "reserve",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성",
+  "note": "2026-12-15 코 파기 지문으로 교체되어 예비 보관"
+ },
+ {
+  "id": "S3-P2-01",
+  "title": "Magnets: The Push and Pull Around Us",
+  "short": "Magnets: Push and Pull",
+  "topic": "science",
+  "season": 3,
+  "league": "Rookie League",
+  "pool": "practice",
+  "level": 2,
+  "dateAdded": "2026-12-03",
+  "status": "reserve",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성",
+  "paragraphs": [
+   [
+    "Hold two magnets close, and you can feel an invisible force.",
+    "Every magnet has two ends, called the north pole and the south pole.",
+    "When a north pole meets a south pole, they attract each other and snap together.",
+    "When two north poles meet, they push apart as if they were arguing.",
+    "Scientists sum it up with a simple rule: opposite poles pull, and like poles push."
+   ],
+   [
+    "A compass is a perfect tool to demonstrate this rule.",
+    "Its needle is a thin magnet that can spin freely.",
+    "No matter how you turn the compass, the needle's north end swings around to point north.",
+    "Hikers carry compasses to find their way through thick forests.",
+    "But what is pulling on that needle?"
+   ],
+   [
+    "Surprisingly, Earth itself is a giant magnet.",
+    "Deep inside our planet, a layer of hot, liquid iron is always moving.",
+    "This flowing metal carries electrical currents, which create a magnetic field around the whole planet.",
+    "Because opposite poles attract, the magnetic pole near the top of the world must actually be a south pole!",
+    "That is why the north end of a compass needle is drawn toward it.",
+    "This pole also wanders, and it has drifted up to 55 kilometers in a single year."
+   ],
+   [
+    "People can also build magnets that switch on and off.",
+    "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet.",
+    "Scrapyards hang huge electromagnets from cranes to lift old cars.",
+    "When the worker cuts the power, the magnet stops pulling and releases its load with a crash.",
+    "From compass needles to giant cranes, magnets connect our daily lives to hidden forces of nature."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "How magnets push and pull, and how Earth acts like a giant magnet",
+     "How to build a compass at home",
+     "Why scrapyards collect old cars",
+     "How hikers find their way in the forest"
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains magnet poles, why a compass points north, Earth as a magnet, and electromagnets."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What happens when two north poles meet?",
+    "choices": [
+     "They snap together with a click.",
+     "They spin around freely.",
+     "They become an electromagnet.",
+     "They push each other away."
+    ],
+    "answer": 3,
+    "evidence": [
+     4
+    ],
+    "explain": "Paragraph 1 says two north poles push each other away as if they were arguing."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 3,
+    "prompt": "Which is NOT true according to the passage?",
+    "choices": [
+     "A compass needle is a thin little magnet.",
+     "There is moving liquid iron deep inside Earth.",
+     "The magnetic pole near the top of the world is a north pole.",
+     "An electromagnet can be switched on and off."
+    ],
+    "answer": 2,
+    "evidence": [
+     14
+    ],
+    "explain": "Paragraph 3 says the magnetic pole near the top of the world must actually be a south pole."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "What would most likely happen if a scrapyard suddenly lost power while its crane was lifting a car?",
+    "choices": [
+     "The car would float in the air.",
+     "The car would drop, because the magnet needs electricity to keep pulling.",
+     "The magnet would pull even harder.",
+     "The crane would point north like a compass."
+    ],
+    "answer": 1,
+    "evidence": [
+     18,
+     20
+    ],
+    "explain": "An electromagnet works only while current flows (paragraph 4). When the power is cut, it lets go of its load."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"releases\" in paragraph 4?",
+    "choices": [
+     "lets go of",
+     "grabs",
+     "paints",
+     "weighs"
+    ],
+    "answer": 0,
+    "evidence": [
+     20
+    ],
+    "explain": "When the power is cut, the magnet stops pulling and drops the metal, so \"releases\" means \"lets go of.\"",
+    "target": [
+     "releases"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pole",
+    "forms": [
+     "pole",
+     "poles"
+    ],
+    "pos": "noun",
+    "en": "one of the two ends of a magnet where it pulls hardest",
+    "ko": "극: 자석의 양쪽 끝으로, 힘이 가장 센 곳이에요"
+   },
+   {
+    "word": "attract",
+    "forms": [
+     "attract"
+    ],
+    "pos": "verb",
+    "en": "to pull something closer",
+    "ko": "끌어당기다: 무언가를 가까이 당기는 거예요"
+   },
+   {
+    "word": "demonstrate",
+    "forms": [
+     "demonstrate"
+    ],
+    "pos": "verb",
+    "en": "to show how something works",
+    "ko": "보여 주다: 어떻게 되는지 직접 보여 주는 거예요"
+   },
+   {
+    "word": "compass",
+    "forms": [
+     "compass",
+     "compasses"
+    ],
+    "pos": "noun",
+    "en": "a tool with a needle that always points north",
+    "ko": "나침반: 바늘이 늘 북쪽을 가리키는 도구예요"
+   },
+   {
+    "word": "electrical",
+    "forms": [
+     "electrical"
+    ],
+    "pos": "adjective",
+    "en": "having to do with electricity",
+    "ko": "전기의: 전기와 관련된 거예요"
+   },
+   {
+    "word": "current",
+    "forms": [
+     "current",
+     "currents"
+    ],
+    "pos": "noun",
+    "en": "a flow of electricity",
+    "ko": "전류: 전기가 흐르는 거예요"
+   },
+   {
+    "word": "electromagnet",
+    "forms": [
+     "electromagnet",
+     "electromagnets"
+    ],
+    "pos": "noun",
+    "en": "a magnet that works only when electricity flows through it",
+    "ko": "전자석: 전기가 흐를 때만 자석이 되는 거예요"
+   },
+   {
+    "word": "wander",
+    "forms": [
+     "wander",
+     "wanders"
+    ],
+    "pos": "verb",
+    "en": "to move around slowly without staying in one place",
+    "ko": "떠돌다: 한곳에 있지 않고 천천히 옮겨 다니는 거예요"
+   }
+  ],
+  "factNotes": [
+   "Opposite poles attract; Earth's magnetic pole near geographic north is magnetically a south pole, so the compass north end is drawn to it -> https://van.physics.illinois.edu/ask/listing/1332",
+   "Earth's field is generated in the outer core by moving liquid iron, which conducts electricity -> https://opentextbc.ca/physicalgeology2ed/chapter/9-3-earths-magnetic-field/",
+   "Magnetic north pole moved about 55 km per year (Canadian Arctic toward Siberia) -> https://www.npr.org/2019/02/04/691471616/as-magnetic-north-pole-zooms-toward-siberia-scientists-update-world-magnetic-mod",
+   "Current through coiled wire with iron core makes an electromagnet; scrapyard cranes cut power to release scrap -> https://www.howitworksdaily.com/how-do-electromagnets-work/"
+  ],
+  "summary": "Every magnet has a north pole and a south pole. Opposite poles pull together, and like poles push apart. A compass needle points north because Earth is a giant magnet made by moving iron deep inside. People also make electromagnets, which lift metal when the power is on and drop it when the power is off.",
+  "reservedFrom": "S2-P2-01",
+  "sentenceLab": [
+   {
+    "sid": 13,
+    "chunks": [
+     "This flowing metal",
+     "carries electrical currents,",
+     "which create a magnetic field",
+     "around the whole planet."
+    ],
+    "core": "This metal carries currents.",
+    "easy": "The moving metal carries electricity. The electricity makes a magnetic field around all of Earth.",
+    "ko": "이 흐르는 금속은 전류를 실어 나르고, 그 전류가 행성 전체를 둘러싼 자기장을 만든다.",
+    "tip": "which는 앞의 electrical currents를 받아서 그 전류가 하는 일을 설명해요.",
+    "choices": [
+     "The moving metal carries electricity, and that makes a magnetic field around Earth.",
+     "The magnetic field stops the metal from flowing.",
+     "Electrical currents freeze the metal inside Earth."
+    ],
+    "answer": 0,
+    "text": "This flowing metal carries electrical currents, which create a magnetic field around the whole planet."
+   },
+   {
+    "sid": 18,
+    "chunks": [
+     "When an electrical current flows",
+     "through a coil of wire",
+     "around iron,",
+     "the iron becomes an electromagnet."
+    ],
+    "core": "The iron becomes an electromagnet.",
+    "easy": "If electricity runs through wire wrapped around iron, the iron turns into a magnet.",
+    "ko": "철 주위에 감은 전선 코일에 전류가 흐르면, 그 철은 전자석이 된다.",
+    "tip": "When 부분이 조건이고, 결과는 the iron becomes ~ 부분이에요.",
+    "choices": [
+     "Iron always stays a magnet, even without electricity.",
+     "When electricity flows through wire around iron, the iron becomes a magnet.",
+     "Wire becomes iron when electricity flows."
+    ],
+    "answer": 1,
+    "text": "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet."
+   }
+  ]
+ }
+]

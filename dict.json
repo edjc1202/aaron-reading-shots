@@ -19027,5 +19027,113 @@
   "pos": "noun",
   "en": "A nosebleed is when blood comes out of your nose.",
   "ko": "코피"
+ },
+ {
+  "word": "tip over",
+  "forms": [
+   "tipped over"
+  ],
+  "pos": "verb",
+  "en": "To tip over means to fall onto its side.",
+  "ko": "넘어지다"
+ },
+ {
+  "word": "cruise",
+  "forms": [
+   "cruise"
+  ],
+  "pos": "noun",
+  "en": "A cruise is a vacation trip on a big ship.",
+  "ko": "크루즈 여행"
+ },
+ {
+  "word": "aboard",
+  "forms": [
+   "aboard"
+  ],
+  "pos": "adverb",
+  "en": "Aboard means on a ship, train, or plane.",
+  "ko": "(배·비행기에) 탄"
+ },
+ {
+  "word": "deck",
+  "forms": [
+   "deck"
+  ],
+  "pos": "noun",
+  "en": "A deck is a floor of a ship, often outside.",
+  "ko": "갑판"
+ },
+ {
+  "word": "chef",
+  "forms": [
+   "chefs"
+  ],
+  "pos": "noun",
+  "en": "A chef is a cook in a restaurant or ship.",
+  "ko": "요리사"
+ },
+ {
+  "word": "sight",
+  "forms": [
+   "sights"
+  ],
+  "pos": "noun",
+  "en": "A sight is a famous place that people like to visit.",
+  "ko": "명소"
+ },
+ {
+  "word": "cabin",
+  "forms": [
+   "cabin"
+  ],
+  "pos": "noun",
+  "en": "A cabin is a small room on a ship where you sleep.",
+  "ko": "선실"
+ },
+ {
+  "word": "diary",
+  "forms": [
+   "diary"
+  ],
+  "pos": "noun",
+  "en": "A diary is a book where you write about your day and feelings.",
+  "ko": "일기"
+ },
+ {
+  "word": "squeaky",
+  "forms": [
+   "squeaky"
+  ],
+  "pos": "adjective",
+  "en": "Squeaky means making a short, high sound.",
+  "ko": "삑삑 소리 나는"
+ },
+ {
+  "word": "adopt",
+  "forms": [
+   "adopt"
+  ],
+  "pos": "verb",
+  "en": "To adopt means to take someone into your family.",
+  "ko": "입양하다"
+ },
+ {
+  "word": "shy",
+  "forms": [
+   "shy"
+  ],
+  "pos": "adjective",
+  "en": "Shy means a little scared to meet new people.",
+  "ko": "수줍은"
+ },
+ {
+  "word": "deserve",
+  "forms": [
+   "deserves"
+  ],
+  "pos": "verb",
+  "en": "To deserve means to have earned or should have something.",
+  "ko": "~을 받을 만하다"
  }
 ]

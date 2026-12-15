@@ -1232,9 +1232,9 @@
  },
  {
   "id": "S4-G1-07",
-  "title": "New York: The City That Never Sleeps",
-  "short": "New York",
-  "topic": "country",
+  "title": "A Thank-You Letter to My Big Sister",
+  "short": "A Letter to My Sister",
+  "topic": "story",
   "level": 1,
   "season": 4,
   "league": "Rookie League",
@@ -1245,33 +1245,35 @@
   "source": "Claude 작성 (S4 구성안 2026-12-12)",
   "paragraphs": [
    [
-    "New York City is one of the busiest cities in the world.",
-    "More than eight million people live there, packed close together.",
-    "Its streets are full of yellow taxis, honking cars, and hurrying people.",
-    "Lights stay on all night, so people call it the city that never sleeps.",
-    "Its famous nickname is \"the Big Apple.\""
+    "Dear Hana,",
+    "I have something important to tell you, but first I want to say thank you.",
+    "You are the best big sister in the whole world!",
+    "Do you remember when we went apple picking with Mom and Dad last fall?",
+    "You showed me how to twist an apple gently so the branch would not break.",
+    "It was much more fun than going to the mall."
    ],
    [
-    "When ships sail into New York, they pass the Statue of Liberty.",
-    "This huge green statue was a gift from France in 1886.",
-    "She holds a torch high in the air to welcome people.",
-    "Long ago, many families came to America by ship to start a new life.",
-    "For them, the statue was a sign of hope and freedom."
+    "Do you also remember my wobbly ladder moment?",
+    "I reached too far for a shiny red apple, and the whole basket tipped over.",
+    "Apples rolled everywhere, and one landed right on your new white shoes.",
+    "I was scared you would be angry with me.",
+    "But you just laughed and helped me pick them all up again.",
+    "You knew it was an accident."
    ],
    [
-    "New York is also a city of tall buildings called skyscrapers.",
-    "The Empire State Building was finished in 1931.",
-    "For about forty years, it was the tallest building in the world.",
-    "Today, even taller towers stand next to it and touch the clouds.",
-    "From the top, cars on the street look as small as ants."
+    "Hana, you are my hero.",
+    "You are kind to me, and you are kind to everyone at school, too.",
+    "You help your classmates with math, and you always share your snacks.",
+    "Let's go apple picking again for your birthday this year!"
    ],
    [
-    "In the middle of all those buildings lies Central Park.",
-    "It is a giant green park with lakes, trees, and playgrounds.",
-    "People jog, ride bikes, and have picnics there all year long.",
-    "In winter, children skate on an ice rink inside the park.",
-    "Even in the busiest city, people need a quiet place to rest and play.",
-    "Central Park gives New Yorkers that special place."
+    "Now here is the thing I really need to tell you.",
+    "Yesterday, while you were at piano class, I borrowed your colored pencils.",
+    "I pressed too hard, and your favorite blue pencil snapped in half.",
+    "I tried to tape it, but it still wobbles.",
+    "I am really sorry, and I will buy you a new one with my allowance.",
+    "Love,",
+    "Leo"
    ]
   ],
   "questions": [
@@ -1279,161 +1281,158 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is the main idea of the passage?",
+    "prompt": "What is the main purpose of Leo's letter?",
     "choices": [
-     "New York is a small, quiet town.",
-     "The Statue of Liberty is in France.",
-     "New York is a busy, famous city with a big statue, tall buildings, and a giant park.",
-     "Central Park is full of skyscrapers."
+     "To ask for a new bike",
+     "To tell about his piano class",
+     "To thank his sister and say sorry for breaking her pencil",
+     "To invite friends to a party"
     ],
     "answer": 2,
     "evidence": [],
-    "explain": "The passage describes New York's busy streets, the Statue of Liberty, its skyscrapers, and Central Park."
+    "explain": "Leo thanks Hana for being a kind sister, and at the end he says sorry for breaking her blue pencil."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "Which country gave the Statue of Liberty as a gift?",
+    "prompt": "What did Hana show Leo at the farm?",
     "choices": [
-     "Korea",
-     "Japan",
-     "Mexico",
-     "France"
+     "How to twist an apple gently",
+     "How to climb a tree",
+     "How to bake an apple pie",
+     "How to tie her shoes"
     ],
-    "answer": 3,
+    "answer": 0,
     "evidence": [
-     7
+     5
     ],
-    "explain": "Paragraph 2 says the statue was a gift from France in 1886."
+    "explain": "Paragraph 1 says Hana showed Leo how to twist an apple gently."
    },
    {
     "qid": "q3",
     "type": "not",
     "difficulty": 2,
-    "prompt": "Which is NOT something people do in Central Park?",
+    "prompt": "Which is NOT something the letter says about Hana?",
     "choices": [
-     "Build skyscrapers",
-     "Jog",
-     "Ride bikes",
-     "Skate in winter"
+     "She helps classmates with math.",
+     "She was angry about her shoes.",
+     "She shares her snacks.",
+     "She forgave Leo at the farm."
     ],
-    "answer": 0,
+    "answer": 1,
     "evidence": [
-     18
+     11
     ],
-    "explain": "Paragraph 4 says people jog, ride bikes, have picnics, and skate. They do not build skyscrapers there."
+    "explain": "Paragraph 2 says Hana just laughed and helped. She was not angry."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "Why was the Statue of Liberty a sign of hope for families arriving by ship?",
+    "prompt": "Why did Leo start the letter with thank-you words before saying sorry?",
     "choices": [
-     "Because it gave them free food",
-     "Because it was the first thing they saw as they came to start a new life",
-     "Because it was made of gold",
-     "Because it could talk"
+     "He forgot about the pencil.",
+     "He wanted Hana to buy him apples.",
+     "He does not like his sister.",
+     "He wanted Hana to know how much he loves her before he shared the bad news."
     ],
-    "answer": 1,
+    "answer": 3,
     "evidence": [
-     6,
-     10
+     2,
+     17
     ],
-    "explain": "Ships pass the statue when they arrive. For families starting a new life, seeing it meant hope and freedom."
+    "explain": "Leo says he has something important to tell, but first he wants to say thank you. He shows his love before sharing the bad news."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"packed\" in paragraph 1?",
+    "prompt": "Which can replace the word \"snapped\" in paragraph 4?",
     "choices": [
-     "sleeping",
-     "painted",
-     "squeezed",
-     "lost"
+     "grew longer",
+     "broke suddenly",
+     "changed color",
+     "disappeared"
     ],
-    "answer": 2,
+    "answer": 1,
     "evidence": [
-     2
+     19
     ],
-    "explain": "Packed means squeezed closely together, like many things in a small box.",
+    "explain": "To snap means to break suddenly with a sharp sound.",
     "target": [
-     "packed"
+     "snapped"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "nickname",
+    "word": "twist",
     "forms": [
-     "nickname"
+     "twist"
     ],
-    "pos": "noun",
-    "en": "A nickname is a fun name people use instead of the real name.",
-    "ko": "별명"
+    "pos": "verb",
+    "en": "To twist means to turn something around.",
+    "ko": "비틀다, 돌리다"
    },
    {
-    "word": "statue",
+    "word": "wobbly",
     "forms": [
-     "statue"
-    ],
-    "pos": "noun",
-    "en": "A statue is a large figure made of stone or metal.",
-    "ko": "조각상"
-   },
-   {
-    "word": "torch",
-    "forms": [
-     "torch"
-    ],
-    "pos": "noun",
-    "en": "A torch is a stick with fire or light at the top.",
-    "ko": "횃불"
-   },
-   {
-    "word": "freedom",
-    "forms": [
-     "freedom"
-    ],
-    "pos": "noun",
-    "en": "Freedom means being able to live and choose how you want.",
-    "ko": "자유"
-   },
-   {
-    "word": "skyscraper",
-    "forms": [
-     "skyscrapers"
-    ],
-    "pos": "noun",
-    "en": "A skyscraper is a very tall building.",
-    "ko": "고층 건물"
-   },
-   {
-    "word": "packed",
-    "forms": [
-     "packed"
+     "wobbly"
     ],
     "pos": "adjective",
-    "en": "Packed means squeezed closely together.",
-    "ko": "빽빽한, 꽉 찬"
+    "en": "Wobbly means shaky and not steady.",
+    "ko": "흔들거리는"
    },
    {
-    "word": "rink",
+    "word": "tip over",
     "forms": [
-     "rink"
+     "tipped over"
+    ],
+    "pos": "verb",
+    "en": "To tip over means to fall onto its side.",
+    "ko": "넘어지다"
+   },
+   {
+    "word": "accident",
+    "forms": [
+     "accident"
     ],
     "pos": "noun",
-    "en": "A rink is a flat area of ice for skating.",
-    "ko": "(스케이트) 링크"
+    "en": "An accident is something bad that happens without anyone meaning it.",
+    "ko": "사고, 실수"
+   },
+   {
+    "word": "borrow",
+    "forms": [
+     "borrowed"
+    ],
+    "pos": "verb",
+    "en": "To borrow means to use something that belongs to someone else for a while.",
+    "ko": "빌리다"
+   },
+   {
+    "word": "snap",
+    "forms": [
+     "snapped"
+    ],
+    "pos": "verb",
+    "en": "To snap means to break suddenly.",
+    "ko": "뚝 부러지다"
+   },
+   {
+    "word": "allowance",
+    "forms": [
+     "allowance"
+    ],
+    "pos": "noun",
+    "en": "An allowance is money parents give children regularly.",
+    "ko": "용돈"
    }
   ],
-  "summary": "New York City is a busy city of more than eight million people, nicknamed the Big Apple. Ships pass the Statue of Liberty, a gift from France in 1886 that stood for hope. The Empire State Building was once the world's tallest, and Central Park gives people a green place to play.",
+  "summary": "Leo writes to his big sister Hana. He thanks her for teaching him to pick apples and for laughing kindly when he spilled apples on her shoes. He says she is kind to everyone. At the end, he tells her he broke her favorite blue pencil, says sorry, and promises to buy a new one.",
   "factNotes": [
-   "NYC population ~8.3 million (US Census)",
-   "Statue of Liberty dedicated 1886, gift from France (NPS)",
-   "Empire State Building completed 1931, tallest building until ~1970 (general)",
-   "Central Park ice rinks (Wollman Rink)"
+   "Original letter modeled on the genre and question types of Ed's textbook (Unit 1-02); no textbook sentences reused"
   ]
  },
  {
@@ -3089,9 +3088,9 @@
  },
  {
   "id": "S4-G2-06",
-  "title": "Samsung: From Dried Fish to Smartphones",
-  "short": "Samsung",
-  "topic": "people",
+  "title": "Sail Away with Blue Wave Cruises",
+  "short": "Blue Wave Cruises",
+  "topic": "country",
   "level": 2,
   "season": 4,
   "league": "Rookie League",
@@ -3102,31 +3101,31 @@
   "source": "Claude 작성 (S4 구성안 2026-12-12)",
   "paragraphs": [
    [
-    "In 1938, a young man named Lee Byung-chul opened a small shop in the city of Daegu.",
-    "His shop sold dried fish, vegetables, and noodles to nearby towns.",
-    "He named his company Samsung, which means \"three stars\" in Korean.",
-    "He hoped it would become big, strong, and shine for a long time, like stars in the sky."
+    "Have you ever dreamed of visiting many countries without packing your bags again and again?",
+    "Then come aboard a Blue Wave cruise ship!",
+    "It is a vacation and a hotel in one.",
+    "Our ships are like giant floating hotels that carry you from one exciting place to the next."
    ],
    [
-    "Over the years, Samsung tried many different kinds of business.",
-    "It made sugar, cloth, and even insurance, always looking for the next good idea.",
-    "In 1969, the company started Samsung Electronics to make electric products.",
-    "One of its first products was a black-and-white television.",
-    "At that time, few people imagined that a Korean company could lead the world in technology."
+    "During the day, you can splash in our three swimming pools or race down a twisting water slide.",
+    "Kids can join our Ocean Explorers Club, where they make crafts and learn about sea animals.",
+    "In the evening, magicians, dancers, and singers put on shows in our big theater.",
+    "You can even watch the stars from the top deck before you go to bed.",
+    "There is always something fun to do."
    ],
    [
-    "Samsung decided to make memory chips, the tiny parts that store information in computers.",
-    "Making chips was very difficult and cost a huge amount of money.",
-    "Engineers worked day and night in super clean rooms where even a speck of dust could ruin a chip.",
-    "Their hard work paid off, and Samsung became one of the biggest memory chip makers on Earth.",
-    "Today, its chips are inside phones, laptops, and giant data centers around the world."
+    "Our chefs cook delicious meals from around the world, and dinner is served all evening long.",
+    "When the ship stops in a new city, our friendly guides take you to see famous sights.",
+    "You can taste local food, visit museums, and shop at busy markets.",
+    "Then you come back to your cozy cabin, and the ship sails on to the next stop while you sleep."
    ],
    [
-    "Many people know Samsung for its Galaxy smartphones and bright, thin TVs.",
-    "The company now has workers in many countries and sells products almost everywhere.",
-    "Its story shows that big success can begin with a very small shop.",
-    "Of course, Samsung also made mistakes along the way, but it kept learning from them.",
-    "With patience, hard work, and the courage to try new things, three small stars grew very bright."
+    "Choose one of our three trips.",
+    "The Asia Trip lasts 7 days, costs from 1,500 dollars per person, and visits Japan, Taiwan, and the Philippines.",
+    "The Europe Trip lasts 14 days, costs from 4,000 dollars per person, and visits Spain, France, and Italy.",
+    "The Pacific Islands Trip lasts 10 days, costs from 3,000 dollars per person, and visits Guam, Saipan, and Palau.",
+    "All trips leave from Busan, Korea, all year round.",
+    "Book today and get ready for the adventure of a lifetime!"
    ]
   ],
   "questions": [
@@ -3134,204 +3133,158 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is the main idea of the passage?",
+    "prompt": "What is the main purpose of this passage?",
     "choices": [
-     "Samsung only sells dried fish today.",
-     "Samsung was started in 2020.",
-     "Samsung grew from a small food shop into a world leader in technology.",
-     "Memory chips are easy to make."
+     "To teach how ships are built",
+     "To tell a story about a sailor",
+     "To explain how to cook fish",
+     "To get people to book a cruise trip"
     ],
-    "answer": 2,
+    "answer": 3,
     "evidence": [],
-    "explain": "The passage tells how Samsung started as a small shop, tried many businesses, and became a leader in chips, phones, and TVs."
+    "explain": "The passage describes fun things on the ship and lists trips, ending with \"Book today,\" so its purpose is to get people to book a cruise."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "What does the name Samsung mean?",
+    "prompt": "Where do all the trips leave from?",
     "choices": [
-     "Big shop",
-     "Clean room",
-     "Bright TV",
-     "Three stars"
+     "Guam",
+     "Spain",
+     "Busan, Korea",
+     "Japan"
     ],
-    "answer": 3,
+    "answer": 2,
     "evidence": [
-     3
+     18
     ],
-    "explain": "Paragraph 1 says Samsung means three stars in Korean."
+    "explain": "Paragraph 4 says all trips leave from Busan, Korea."
    },
    {
     "qid": "q3",
-    "type": "sequence",
-    "difficulty": 3,
-    "prompt": "Which of these happened FIRST?",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT something you can do on the ship?",
     "choices": [
-     "Lee Byung-chul opened a shop in Daegu.",
-     "Samsung Electronics made a black-and-white TV.",
-     "Samsung became a big memory chip maker.",
-     "Samsung sold Galaxy smartphones."
+     "Go skiing on a snowy mountain",
+     "Swim in a pool",
+     "Join the Ocean Explorers Club",
+     "Watch a magic show"
     ],
     "answer": 0,
     "evidence": [
-     1
+     5,
+     7
     ],
-    "explain": "The shop opened in 1938, long before TVs, chips, and smartphones."
+    "explain": "The passage lists pools, a kids club, shows, and stargazing. Skiing is not mentioned."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "Why did engineers work in super clean rooms?",
+    "prompt": "A family has 10 days and wants to visit Guam. Which trip should they choose?",
     "choices": [
-     "Because they liked white walls",
-     "Because even a speck of dust could ruin a chip",
-     "To keep the TVs bright",
-     "Because dried fish smells strong"
+     "The Asia Trip",
+     "The Europe Trip",
+     "The Pacific Islands Trip",
+     "None of the trips"
     ],
-    "answer": 1,
+    "answer": 2,
     "evidence": [
-     12
+     17
     ],
-    "explain": "Paragraph 3 says even a tiny speck of dust could ruin a chip, so the rooms had to be very clean."
+    "explain": "The Pacific Islands Trip lasts 10 days and visits Guam, so it fits the family."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the words \"paid off\" in paragraph 3?",
+    "prompt": "Which can replace the word \"cozy\" in paragraph 3?",
     "choices": [
-     "cost too much",
-     "stopped working",
-     "brought good results",
-     "was forgotten"
+     "dark and scary",
+     "warm and comfortable",
+     "very large",
+     "noisy"
     ],
-    "answer": 2,
+    "answer": 1,
     "evidence": [
      13
     ],
-    "explain": "When hard work pays off, it brings good results.",
+    "explain": "Cozy means warm, comfortable, and relaxing.",
     "target": [
-     "paid off"
+     "cozy"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "business",
+    "word": "cruise",
     "forms": [
-     "business"
+     "cruise"
     ],
     "pos": "noun",
-    "en": "A business is the work of making or selling things for money.",
-    "ko": "사업"
+    "en": "A cruise is a vacation trip on a big ship.",
+    "ko": "크루즈 여행"
    },
    {
-    "word": "insurance",
+    "word": "aboard",
     "forms": [
-     "insurance"
+     "aboard"
     ],
-    "pos": "noun",
-    "en": "Insurance is a plan that pays money if something bad happens.",
-    "ko": "보험"
+    "pos": "adverb",
+    "en": "Aboard means on a ship, train, or plane.",
+    "ko": "(배·비행기에) 탄"
    },
    {
-    "word": "electronics",
+    "word": "deck",
     "forms": [
-     "electronics"
+     "deck"
     ],
     "pos": "noun",
-    "en": "Electronics are machines that use electricity, like TVs and phones.",
-    "ko": "전자 제품, 전자"
+    "en": "A deck is a floor of a ship, often outside.",
+    "ko": "갑판"
    },
    {
-    "word": "memory chip",
+    "word": "chef",
     "forms": [
-     "memory chips",
-     "memory chip"
+     "chefs"
     ],
     "pos": "noun",
-    "en": "A memory chip is a tiny part that stores information.",
-    "ko": "메모리 칩"
+    "en": "A chef is a cook in a restaurant or ship.",
+    "ko": "요리사"
    },
    {
-    "word": "engineer",
+    "word": "sight",
     "forms": [
-     "Engineers"
+     "sights"
     ],
     "pos": "noun",
-    "en": "An engineer designs and builds machines or systems.",
-    "ko": "엔지니어, 기술자"
+    "en": "A sight is a famous place that people like to visit.",
+    "ko": "명소"
    },
    {
-    "word": "speck",
+    "word": "cabin",
     "forms": [
-     "speck"
+     "cabin"
     ],
     "pos": "noun",
-    "en": "A speck is a very tiny bit of something.",
-    "ko": "작은 얼룩, 티끌"
+    "en": "A cabin is a small room on a ship where you sleep.",
+    "ko": "선실"
    },
    {
-    "word": "courage",
+    "word": "cozy",
     "forms": [
-     "courage"
+     "cozy"
     ],
-    "pos": "noun",
-    "en": "Courage is being brave enough to do something hard.",
-    "ko": "용기"
+    "pos": "adjective",
+    "en": "Cozy means warm and comfortable.",
+    "ko": "아늑한"
    }
   ],
-  "summary": "In 1938, Lee Byung-chul opened a small shop in Daegu selling dried fish and noodles and named it Samsung, meaning three stars. The company tried many businesses and started Samsung Electronics in 1969. With hard work in super clean rooms, it became a top memory chip maker, and today it is known for phones and TVs.",
+  "summary": "Blue Wave Cruises invites people to travel on ships that are like floating hotels. Guests can swim, join a kids club, watch shows, eat food from around the world, and visit famous sights with guides. There are three trips: Asia for 7 days, Europe for 14 days, and the Pacific Islands for 10 days. All leave from Busan.",
   "factNotes": [
-   "Samsung founded 1938 in Daegu by Lee Byung-chul as trading company (dried fish, vegetables, noodles) (Samsung corporate history)",
-   "Samsung = three stars",
-   "Samsung Electronics founded 1969; early B&W TV (1970)",
-   "Major memory chip maker; Galaxy smartphones (general)",
-   "Corporate story kept factual, no advertising tone"
-  ],
-  "sentenceLab": [
-   {
-    "chunks": [
-     "He hoped",
-     "it would become big, strong,",
-     "and shine for a long time,",
-     "like stars in the sky."
-    ],
-    "core": "He hoped it would become big and strong.",
-    "easy": "He wished his company would grow big and strong. He wanted it to shine for a long time, like stars.",
-    "ko": "그는 회사가 하늘의 별처럼 크고 강해져 오랫동안 빛나기를 바랐다.",
-    "tip": "like stars in the sky는 무엇처럼 빛나기를 바랐는지 비유로 보여 줘요.",
-    "choices": [
-     "He wanted his company to be small.",
-     "He hoped his company would grow strong and last a long time, like shining stars.",
-     "He wanted to look at the stars."
-    ],
-    "answer": 1,
-    "sid": 4,
-    "text": "He hoped it would become big, strong, and shine for a long time, like stars in the sky."
-   },
-   {
-    "chunks": [
-     "Engineers worked day and night",
-     "in super clean rooms",
-     "where even a speck of dust",
-     "could ruin a chip."
-    ],
-    "core": "Engineers worked in clean rooms.",
-    "easy": "Engineers worked all the time in very clean rooms. In those rooms, even tiny dust could break a chip.",
-    "ko": "엔지니어들은 먼지 한 톨도 칩을 망칠 수 있는 초청정실에서 밤낮으로 일했다.",
-    "tip": "where 이하는 어떤 방인지 설명해 줘요.",
-    "choices": [
-     "Engineers liked dusty rooms.",
-     "Engineers only worked at night.",
-     "Engineers worked in very clean rooms because tiny dust could spoil a chip."
-    ],
-    "answer": 2,
-    "sid": 12,
-    "text": "Engineers worked day and night in super clean rooms where even a speck of dust could ruin a chip."
-   }
+   "Fictional advertisement (company, prices, routes invented) modeled on the genre and question types of Ed's textbook (Unit 1-01); no textbook sentences reused"
   ]
  },
  {
@@ -5899,35 +5852,43 @@
  },
  {
   "id": "S4-P2-03",
-  "title": "Nvidia: The Chips That Help AI Think",
-  "short": "Nvidia's AI Chips",
-  "topic": "science",
+  "title": "Mochi's New Home: A Diary",
+  "short": "Mochi's New Home",
+  "topic": "story",
   "level": 2,
+  "season": 4,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-12",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S4 구성안 2026-12-12)",
   "paragraphs": [
    [
-    "In 1993, three friends met at a small restaurant in California and sketched out a dream.",
-    "They wanted to build computer chips that could draw amazing 3D pictures for video games.",
-    "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child.",
-    "Together, they started a company called Nvidia."
+    "Saturday, December 12",
+    "When I came home from soccer practice today, Mom read me a story from a pet magazine.",
+    "It made me think so much that I wanted to write about it in my diary right away."
    ],
    [
-    "At first, Nvidia focused on games.",
-    "In 1999, it released a chip it called the world's first GPU, which stands for graphics processing unit.",
-    "A regular computer chip, called a CPU, is like one very smart worker who solves problems one after another.",
-    "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time.",
-    "This was perfect for games, where millions of dots on the screen must change color every second."
+    "The story was about a little white puppy named Mochi.",
+    "One morning, workers at an animal shelter found Mochi in a basket by the front door.",
+    "Next to the puppy were a blanket, a squeaky toy, and a note.",
+    "The note was from an old woman who had become too sick to take care of a dog.",
+    "She wrote that she loved Mochi very much and hoped he would find a kind family."
    ],
    [
-    "Years later, scientists made a surprising discovery.",
-    "Teaching artificial intelligence, or AI, also needs a huge number of small math problems to be solved at once.",
-    "In 2012, a team used Nvidia GPUs to train a program that could recognize objects in photos far better than earlier programs.",
-    "After that, more and more AI researchers began using GPUs."
+    "After the shelter told Mochi's story online, more than two hundred people called to adopt him.",
+    "That made me happy, because Mochi will surely get a good home.",
+    "But the shelter also said that more than eighty other dogs and cats were still waiting for families.",
+    "Many of them were older or shy, so people did not choose them as quickly."
    ],
    [
-    "Today, large AI systems that answer questions, translate languages, and help doctors are often trained on thousands of Nvidia chips working together.",
-    "Nvidia designs these chips, but factories run by other companies, such as TSMC in Taiwan, usually build them.",
-    "Because so many companies want them, Nvidia became one of the most valuable companies in the world.",
-    "Its story shows how a tool made for fun can end up changing science and technology."
+    "The story made me change my mind about something important.",
+    "For a long time, I have asked Mom and Dad to buy a puppy from a pet store.",
+    "Now I think that if we get a dog, we should adopt one from a shelter instead.",
+    "Maybe we could even choose a shy, older dog that nobody else picked.",
+    "Every animal deserves a warm home and people who love it.",
+    "I am going to talk to Mom and Dad about it at dinner tomorrow."
    ]
   ],
   "questions": [
@@ -5935,219 +5896,200 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is the main idea of the passage?",
+    "prompt": "What is the main idea of the diary?",
     "choices": [
-     "Jensen Huang was born in California.",
-     "CPUs are always better than GPUs.",
-     "Nvidia's chips, first made for games, became important for training AI.",
-     "Video games are the only use for computer chips."
+     "The writer wants to buy a puppy from a pet store.",
+     "A story about a shelter puppy made the writer want to adopt a dog from a shelter.",
+     "Mochi did not find a family.",
+     "Shelters do not have any cats."
     ],
-    "answer": 2,
+    "answer": 1,
     "evidence": [],
-    "explain": "The passage explains how Nvidia started with game chips and how GPUs became key tools for AI."
+    "explain": "After reading Mochi's story, the writer decides that a shelter dog would be a better choice."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "What does GPU stand for?",
+    "prompt": "Who wrote the note left with Mochi?",
     "choices": [
-     "Great power unit",
-     "Graphics processing unit",
-     "Game playing unit",
-     "General program unit"
+     "A young boy",
+     "A shelter worker",
+     "The writer's mom",
+     "An old woman who became too sick"
     ],
-    "answer": 1,
+    "answer": 3,
     "evidence": [
-     6
+     7
     ],
-    "explain": "Paragraph 2 says GPU stands for graphics processing unit."
+    "explain": "Paragraph 2 says the note was from an old woman who had become too sick to care for a dog."
    },
    {
     "qid": "q3",
     "type": "not",
-    "difficulty": 3,
-    "prompt": "Which is NOT true according to the passage?",
+    "difficulty": 2,
+    "prompt": "Which was NOT left next to Mochi?",
     "choices": [
-     "Nvidia usually builds all of its chips in its own factories.",
-     "Nvidia was started by three friends in 1993.",
-     "A GPU solves many small problems at the same time.",
-     "In 2012, a team used Nvidia GPUs to train an AI program."
+     "A bag of dog food",
+     "A blanket",
+     "A squeaky toy",
+     "A note"
     ],
     "answer": 0,
     "evidence": [
-     15
+     6
     ],
-    "explain": "Paragraph 4 says factories run by other companies, such as TSMC, usually build Nvidia's chips."
+    "explain": "Paragraph 2 lists a blanket, a squeaky toy, and a note. Dog food is not mentioned."
    },
    {
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "Why are GPUs good for both games and AI?",
+    "prompt": "Why might the writer want to choose a shy, older dog?",
     "choices": [
-     "Both need only one very smart worker.",
-     "Both were invented in 2012.",
-     "Both work without electricity.",
-     "Both need many small math problems solved at the same time."
+     "Because older dogs are cheaper at pet stores",
+     "Because Mochi was old and shy",
+     "Because those dogs are often not picked quickly and still need homes",
+     "Because shy dogs are better at soccer"
     ],
-    "answer": 3,
+    "answer": 2,
     "evidence": [
-     8,
-     11
+     12,
+     16
     ],
-    "explain": "A GPU works like thousands of workers at once. Games and AI both need many small problems solved at the same time."
+    "explain": "Paragraph 3 says older or shy animals are not chosen quickly. The writer wants to help one of them."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the word \"recognize\" in paragraph 3?",
+    "prompt": "Which can replace the word \"adopt\" in paragraph 3?",
     "choices": [
-     "paint",
-     "hide",
-     "identify",
-     "sell"
+     "sell",
+     "feed once",
+     "draw a picture of",
+     "take in as part of your family"
     ],
-    "answer": 2,
+    "answer": 3,
     "evidence": [
-     12
+     9
     ],
-    "explain": "To \"recognize\" objects means to know what they are, or identify them.",
+    "explain": "To adopt an animal means to take it home to be part of your family.",
     "target": [
-     "recognize"
+     "adopt"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "sketch",
+    "word": "diary",
     "forms": [
-     "sketched"
-    ],
-    "pos": "verb",
-    "en": "To sketch means to draw or plan something quickly.",
-    "ko": "대략 그리다, 구상하다"
-   },
-   {
-    "word": "chip",
-    "forms": [
-     "chips",
-     "chip"
+     "diary"
     ],
     "pos": "noun",
-    "en": "A chip is a tiny part that does the thinking in a computer.",
-    "ko": "칩, 반도체"
+    "en": "A diary is a book where you write about your day and feelings.",
+    "ko": "일기"
    },
    {
-    "word": "release",
+    "word": "shelter",
     "forms": [
-     "released"
-    ],
-    "pos": "verb",
-    "en": "To release means to make something available to people.",
-    "ko": "출시하다"
-   },
-   {
-    "word": "artificial intelligence",
-    "forms": [
-     "artificial intelligence"
+     "shelter"
     ],
     "pos": "noun",
-    "en": "Artificial intelligence is when computers learn and think like people.",
-    "ko": "인공지능"
+    "en": "An animal shelter is a place that cares for animals without homes.",
+    "ko": "보호소"
    },
    {
-    "word": "researcher",
+    "word": "squeaky",
     "forms": [
-     "researchers",
-     "researcher"
-    ],
-    "pos": "noun",
-    "en": "A researcher is a person who studies something carefully.",
-    "ko": "연구자"
-   },
-   {
-    "word": "valuable",
-    "forms": [
-     "valuable"
+     "squeaky"
     ],
     "pos": "adjective",
-    "en": "Valuable means worth a lot of money.",
-    "ko": "가치 있는"
+    "en": "Squeaky means making a short, high sound.",
+    "ko": "삑삑 소리 나는"
    },
    {
-    "word": "discovery",
+    "word": "adopt",
     "forms": [
-     "discovery"
+     "adopt"
     ],
-    "pos": "noun",
-    "en": "A discovery is finding something new.",
-    "ko": "발견"
+    "pos": "verb",
+    "en": "To adopt means to take someone into your family.",
+    "ko": "입양하다"
+   },
+   {
+    "word": "shy",
+    "forms": [
+     "shy"
+    ],
+    "pos": "adjective",
+    "en": "Shy means a little scared to meet new people.",
+    "ko": "수줍은"
+   },
+   {
+    "word": "deserve",
+    "forms": [
+     "deserves"
+    ],
+    "pos": "verb",
+    "en": "To deserve means to have earned or should have something.",
+    "ko": "~을 받을 만하다"
+   },
+   {
+    "word": "instead",
+    "forms": [
+     "instead"
+    ],
+    "pos": "adverb",
+    "en": "Instead means in place of something else.",
+    "ko": "대신에"
    }
   ],
-  "summary": "Nvidia was founded in 1993 by Jensen Huang and two friends to make 3D graphics chips for games. In 1999 it released a GPU, which solves many small problems at once. Researchers later found GPUs are great for training AI, so Nvidia became one of the world's most valuable companies.",
+  "summary": "The writer heard a story about Mochi, a puppy left at a shelter by an old woman who became too sick to care for him. Hundreds of people offered to adopt Mochi, but many other animals, especially older or shy ones, were still waiting. The writer decides that if the family gets a dog, they should adopt one from a shelter.",
   "factNotes": [
-   "Founded April 1993 by Jensen Huang, Chris Malachowsky, Curtis Priem; sketched at a Denny's; aim 3D graphics for gaming -> https://builtin.com/articles/what-is-nvidia",
-   "1999 GeForce 256 described as world's first GPU -> https://www.nvidia.com/object/1999_timeline.html",
-   "2012 AlexNet trained on Nvidia GPUs, breakthrough in image recognition -> https://www.aol.com/nvidia-chipmaker-evolved-gaming-startup-140140804.html",
-   "Jensen Huang born in Taiwan (1963), moved to US as a child -> https://en.wikipedia.org/wiki/Jensen_Huang",
-   "Nvidia is fabless; chips manufactured by TSMC -> https://en.wikipedia.org/wiki/Nvidia",
-   "Note: news in 2026 reports Huang stepping down as CEO; passage avoids current-role claims"
+   "Original diary modeled on the genre and question types of Ed's textbook (Unit 1-03); story is fictional and softened (no animal abuse) for a 6-year-old; no textbook sentences reused"
   ],
   "sentenceLab": [
    {
-    "sid": 3,
     "chunks": [
-     "One of them",
-     "was Jensen Huang,",
-     "who had been born in Taiwan",
-     "and moved to the United States",
-     "as a child."
+     "The note was from an old woman",
+     "who had become too sick",
+     "to take care of a dog."
     ],
-    "core": "One of them was Jensen Huang.",
-    "easy": "One friend was Jensen Huang. He was born in Taiwan and moved to America when he was a child.",
-    "ko": "그들 중 한 명은 대만에서 태어나 어린 시절 미국으로 이주한 젠슨 황이었다.",
-    "tip": "who 이하는 Jensen Huang이 어떤 사람인지 설명하는 말이에요.",
+    "core": "The note was from an old woman.",
+    "easy": "An old woman wrote the note. She was too sick to look after a dog anymore.",
+    "ko": "그 쪽지는 너무 아파져서 개를 돌볼 수 없게 된 한 할머니가 쓴 것이었다.",
+    "tip": "who 이하가 어떤 할머니인지 설명해 줘요. too ~ to …는 '너무 ~해서 …할 수 없는'이에요.",
     "choices": [
-     "Jensen Huang moved to Taiwan from the United States as a child.",
-     "All three friends were born in Taiwan.",
-     "One of the friends, Jensen Huang, was born in Taiwan and moved to America as a child."
+     "The old woman wanted a new dog.",
+     "The note was from a shelter worker.",
+     "The note was from a sick old woman who could not care for a dog anymore."
     ],
     "answer": 2,
-    "text": "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child."
+    "sid": 7,
+    "text": "The note was from an old woman who had become too sick to take care of a dog."
    },
    {
-    "sid": 8,
     "chunks": [
-     "A GPU,",
-     "however,",
-     "is like thousands of simple workers",
-     "who each solve",
-     "a tiny part of a problem",
-     "at the same time."
+     "Now I think",
+     "that if we get a dog,",
+     "we should adopt one",
+     "from a shelter instead."
     ],
-    "core": "A GPU is like workers.",
-    "easy": "A GPU is different. It is like thousands of workers. Each one solves a small part of a problem at the same time.",
-    "ko": "하지만 GPU는 각자가 문제의 아주 작은 부분을 동시에 푸는 수천 명의 단순한 일꾼과 같다.",
-    "tip": "however는 앞 문장의 CPU와 대조할 때 쓰는 말이에요.",
+    "core": "I think we should adopt one from a shelter.",
+    "easy": "Now my idea is this: if our family gets a dog, we should get it from a shelter, not a store.",
+    "ko": "이제 나는 우리가 개를 키운다면 대신 보호소에서 입양해야 한다고 생각한다.",
+    "tip": "if는 '만약 ~라면'이라는 조건, instead는 '(가게 대신) 대신에'라는 뜻이에요.",
     "choices": [
-     "A GPU is like many workers each solving a small part at the same time.",
-     "A GPU is one smart worker who solves problems one by one.",
-     "A GPU needs thousands of people to work."
+     "The writer wants a dog from a pet store.",
+     "The writer thinks they should get a dog from a shelter instead of a store.",
+     "The writer never wants a dog."
     ],
-    "answer": 0,
-    "text": "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time."
+    "answer": 1,
+    "sid": 15,
+    "text": "Now I think that if we get a dog, we should adopt one from a shelter instead."
    }
-  ],
-  "season": 4,
-  "league": "Rookie League",
-  "pool": "practice",
-  "dateAdded": "2026-12-12",
-  "status": "approved",
-  "lexileEst": "약 700~800L (추정)",
-  "source": "Claude 작성",
-  "reservedFrom": "S3-G2-06"
+  ]
  },
  {
   "id": "S4-P3-01",
