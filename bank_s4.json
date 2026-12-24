@@ -78,20 +78,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT a safety rule from the passage?",
+    "prompt": "Why did the writer include paragraph 4?",
     "choices": [
-     "Swim with a grown-up nearby.",
-     "Never run beside the pool.",
-     "Always swim alone to practice better.",
-     "Start with simple steps like floating."
+     "To name the fastest swimming stroke",
+     "To tell a funny story about a race at the pool",
+     "To explain how beginners learn and stay safe",
+     "To show that swimming is only for grown-ups"
     ],
     "answer": 2,
     "evidence": [
-     20
+     16
     ],
-    "explain": "Paragraph 4 says to always swim with a grown-up nearby. Swimming alone is not safe."
+    "explain": "Paragraph 4 gives the simple steps beginners follow and the safety rules at the pool."
    },
    {
     "qid": "q4",
@@ -489,20 +489,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 2,
-    "prompt": "Which is NOT true about Ulsan?",
+    "prompt": "What does the writer think about Ulsan today?",
     "choices": [
-     "The Taehwa River is still very dirty.",
-     "It builds giant ships.",
-     "It has one of the biggest car factories.",
-     "It has a whale museum."
+     "It is busy with factories but also green and happy.",
+     "It is too dirty for families to visit.",
+     "It was a better place long ago when people chased whales.",
+     "It should stop building ships and cars."
     ],
     "answer": 0,
     "evidence": [
-     18
+     21
     ],
-    "explain": "Paragraph 4 says the river was once dirty, but people cleaned it. Now fish swim in it again."
+    "explain": "The last sentence shows the writer's idea: a busy factory city can also be a green and happy place."
    },
    {
     "qid": "q4",
@@ -698,21 +698,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 2,
-    "prompt": "Which is NOT something running does for your body?",
+    "prompt": "What does the writer think about people who are new to running?",
     "choices": [
-     "Makes your heart stronger",
-     "Makes your eyes see farther",
-     "Makes your lungs stronger",
-     "Makes your leg bones stronger"
+     "They should run a marathon right away.",
+     "They can start small and get better little by little.",
+     "They need to buy a lot of special things first.",
+     "They should wait until they are much older to start."
     ],
     "answer": 1,
     "evidence": [
-     8,
-     9
+     22,
+     23
     ],
-    "explain": "The passage talks about the heart, lungs, bones, and muscles. It does not say running helps your eyes see farther."
+    "explain": "The writer cheers for beginners: start small, and step by step your body will thank you."
    },
    {
     "qid": "q4",
@@ -1313,20 +1313,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "change",
     "difficulty": 2,
-    "prompt": "Which is NOT true about Emma?",
+    "prompt": "How did Lily's feelings change after she splashed juice on Emma's jacket?",
     "choices": [
-     "She helps at the animal shelter.",
-     "She got angry about her jacket.",
-     "She forgave Lily at the farm.",
-     "She is Lily's big sister."
+     "She was happy at first, but then she got angry at Emma.",
+     "She was afraid at first, but then she felt forgiven.",
+     "She was bored at first, but then she wanted to go shopping.",
+     "She was proud at first, but then she felt jealous of Emma."
     ],
     "answer": 1,
     "evidence": [
+     12,
      13
     ],
-    "explain": "Paragraph 2 says Emma simply forgave Lily. She did not get angry."
+    "explain": "Lily was afraid Emma would be angry. But Emma simply forgave her."
    },
    {
     "qid": "q4",
@@ -1525,21 +1526,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "change",
     "difficulty": 2,
-    "prompt": "According to Dad, which is NOT what happens when people hear complaints?",
+    "prompt": "How did Jun change from the beginning to the end of the story?",
     "choices": [
-     "They want to protect themselves.",
-     "They feel important.",
-     "They stop listening.",
-     "They start pushing back."
+     "He stopped drawing pictures and began building taller block towers.",
+     "He stopped pointing out mistakes and began saying kind, true things.",
+     "He stopped listening to his dad and began winning more arguments.",
+     "He stopped playing with Sora and began playing with another friend."
     ],
     "answer": 1,
     "evidence": [
-     12,
-     13
+     17,
+     21
     ],
-    "explain": "Dad says people feel important when they hear something true and kind, not when they hear complaints."
+    "explain": "At first Jun said, \"That's wrong.\" At the end, he told Sora what he truly loved about her drawing."
    },
    {
     "qid": "q4",
@@ -1731,20 +1732,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "change",
     "difficulty": 2,
-    "prompt": "Which is NOT something Max did to make a friend?",
+    "prompt": "How did Max's feelings change from the beginning to the end?",
     "choices": [
-     "He smiled.",
-     "He asked an easy question.",
-     "He talked only about himself.",
-     "He listened to Theo's answer."
+     "From excited to sad because class was over",
+     "From angry to sorry because he did not share the ball",
+     "From nervous to excited about seeing his new friend",
+     "From sleepy to surprised by a loud noise"
     ],
     "answer": 2,
     "evidence": [
-     14
+     1,
+     22
     ],
-    "explain": "Paragraph 3 says Max did not talk about himself right away. He asked about Theo instead."
+    "explain": "Max felt nervous on the first day. By the end, he could not wait to see Theo again."
    },
    {
     "qid": "q4",
@@ -1934,20 +1936,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT something Egyptians made from papyrus?",
+    "prompt": "What is the main job of paragraph 2?",
     "choices": [
-     "Baskets",
-     "Sandals",
-     "Small boats",
-     "Clay tablets"
+     "To explain why papyrus grew beside the Nile River",
+     "To compare papyrus sheets with the paper we use today",
+     "To describe the people who wrote on the scrolls",
+     "To show step by step how papyrus sheets were made"
     ],
     "answer": 3,
     "evidence": [
-     18
+     5
     ],
-    "explain": "Paragraph 4 lists baskets, mats, ropes, sandals, and small boats. Clay tablets were made of clay, not papyrus."
+    "explain": "Paragraph 2 uses words like first, next, after that, and finally to show the steps."
    },
    {
     "qid": "q4",
@@ -2430,20 +2432,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the first B.League game?",
+    "prompt": "What is the main job of paragraph 1?",
     "choices": [
-     "It was held in Tokyo.",
-     "It was played outdoors on grass.",
-     "The court was made of LED screens.",
-     "Pictures flashed across the floor."
+     "To describe the lights and screens at the very first game",
+     "To tell about a problem in Japan and how it was solved",
+     "To list all the cities in Japan that have a team",
+     "To explain the rules that players must follow"
     ],
     "answer": 1,
     "evidence": [
-     6
+     2,
+     4
     ],
-    "explain": "Paragraph 2 says the court was made of LED screens. It was not played on grass."
+    "explain": "Paragraph 1 tells the problem (two leagues that did not work together) and the solution (they joined into one)."
    },
    {
     "qid": "q4",
@@ -2928,20 +2931,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "summary",
     "difficulty": 2,
-    "prompt": "Which is NOT true about carbon?",
+    "prompt": "Which sentence is the BEST summary of paragraph 3?",
     "choices": [
-     "Its symbol is C.",
-     "Its number is 6.",
-     "Diamonds are made of carbon.",
-     "It is found only in rocks."
+     "The gray lead in a pencil leaves a dark mark when you drag it on paper.",
+     "Pencils and diamonds are both useful, but people like shiny diamonds more.",
+     "Carbon travels through the air, the plants, and the animals.",
+     "Carbon can be soft or very hard, depending on how its atoms are arranged."
     ],
     "answer": 3,
     "evidence": [
-     4
+     14,
+     10
     ],
-    "explain": "Paragraph 1 says carbon is in every plant, animal, and your body, not only in rocks."
+    "explain": "A summary tells the big idea, not one small detail. Graphite is soft and diamond is hard because their atoms are arranged differently."
    },
    {
     "qid": "q4",
@@ -3173,21 +3177,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT something you can do on the ship?",
+    "prompt": "Why does the writer begin with a question about traveling in comfort?",
     "choices": [
-     "Play soccer on a field",
-     "Swim in a pool",
-     "Exercise in the gym",
-     "Watch a movie"
+     "To make readers curious and interested in a cruise",
+     "To test how much readers know about ships",
+     "To warn readers that traveling is hard work",
+     "To find out which country most of the readers live in"
     ],
     "answer": 0,
     "evidence": [
-     5,
-     6
+     1
     ],
-    "explain": "The passage mentions pools, a gym, a movie theater, and shows. A soccer field is not mentioned."
+    "explain": "Ads often begin with a question to catch your interest. This one makes you imagine a comfortable trip."
    },
    {
     "qid": "q4",
@@ -3415,20 +3418,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "summary",
     "difficulty": 3,
-    "prompt": "Which is NOT something Berkshire Hathaway owned?",
+    "prompt": "Which sentence is the BEST summary of paragraph 2?",
     "choices": [
-     "An insurance company",
-     "A soccer team",
-     "A railroad",
-     "A candy shop"
+     "Buffett knew that a share is a tiny piece of a company that people can own.",
+     "Buffett chose good companies carefully and waited patiently for them to grow.",
+     "Buffett wanted to become a real detective and solve hard mysteries by studying clues.",
+     "Buffett bought companies quickly and sold them as soon as the price went up."
     ],
     "answer": 1,
     "evidence": [
-     11
+     7,
+     8
     ],
-    "explain": "Paragraph 3 lists an insurance company, a railroad, a candy shop, and pieces of companies like Coca-Cola. A soccer team is not mentioned."
+    "explain": "Paragraph 2 is about how Buffett invested: study carefully, buy good businesses at a fair price, and wait."
    },
    {
     "qid": "q4",
@@ -3665,20 +3669,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT an example of an acid from the passage?",
+    "prompt": "Why did the writer include the examples of medicine and farmers in paragraph 4?",
     "choices": [
-     "Lemon",
-     "Vinegar",
-     "Soap",
-     "Orange juice"
+     "To prove that acids are always more useful than bases",
+     "To teach readers how to make medicine at home",
+     "To show how neutralizing helps people in real life",
+     "To explain why lemons taste sour and soap feels slippery"
     ],
     "answer": 2,
     "evidence": [
-     8
+     18
     ],
-    "explain": "Soap is a base, not an acid. Lemon, vinegar, and orange juice contain acids."
+    "explain": "The writer says people use neutralizing in everyday life. Then the medicine and the farmers show how."
    },
    {
     "qid": "q4",
@@ -4157,20 +4161,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "summary",
     "difficulty": 3,
-    "prompt": "Which is NOT something Cai Lun used to make paper?",
+    "prompt": "Which sentence is the BEST summary of paragraph 2?",
     "choices": [
-     "Plastic bags",
-     "Tree bark",
-     "Old rags",
-     "Fishing nets"
+     "Papermaking spread from China to other lands, and Koreans made strong hanji.",
+     "Cai Lun let the water drip away through a thin screen before the sheet dried.",
+     "People in Korea once used tough paper for their windows, lanterns, and clothing.",
+     "Papermaking stayed a secret in China, so no other country learned how to do it."
     ],
     "answer": 0,
     "evidence": [
-     4
+     7,
+     8
     ],
-    "explain": "Paragraph 1 lists tree bark, old rags, and fishing nets. Plastic bags are not mentioned."
+    "explain": "The best summary covers the whole paragraph: how papermaking spread and what Koreans made with it."
    },
    {
     "qid": "q4",
@@ -4866,20 +4871,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "summary",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the story?",
+    "prompt": "Which event is MOST important to include in a summary of the story?",
     "choices": [
-     "The brothers worked in the rice fields.",
-     "Both brothers carried rice at night.",
-     "Their piles stayed the same size.",
-     "The older brother took rice for himself."
+     "The bright moon was shining over the fields.",
+     "The brothers lived in a quiet village in Korea.",
+     "The brothers cut the rice and made two piles at harvest time.",
+     "Each brother secretly carried rice to the other brother."
     ],
     "answer": 3,
     "evidence": [
-     7
+     7,
+     10
     ],
-    "explain": "The older brother carried rice to his brother's pile. He did not take rice for himself."
+    "explain": "Without this event, the story would not make sense. The moon and the village are smaller details."
    },
    {
     "qid": "q4",
@@ -5275,20 +5281,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 2,
-    "prompt": "Which is NOT a good thing to do instead of picking your nose?",
+    "prompt": "How does the writer feel about your nose?",
     "choices": [
-     "Blow your nose into a tissue",
-     "Scratch the inside with your nail",
-     "Wash your hands with soap",
-     "Use a humidifier"
+     "It is a funny body part that does not do very much for you.",
+     "It is a hard worker that you should take good care of.",
+     "It is a scary place that nobody should talk about.",
+     "It is less important than your eyes and your ears."
     ],
     "answer": 1,
     "evidence": [
-     18
+     2,
+     22
     ],
-    "explain": "The passage says to blow your nose, wash your hands, and keep the air moist. Scratching hurts the membrane."
+    "explain": "The writer calls your nose a busy guard and tells you to take good care of it."
    },
    {
     "qid": "q4",
@@ -5488,20 +5495,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "role",
     "difficulty": 2,
-    "prompt": "Which is NOT true about mass?",
+    "prompt": "Why does the writer begin with a story about a bathroom scale?",
     "choices": [
-     "It is the amount of stuff in your body.",
-     "It becomes smaller on the Moon.",
-     "It stays the same on the Moon.",
-     "It goes with you everywhere."
+     "To teach you how to use a bathroom scale the right way",
+     "To make you wonder why the number changes on the Moon",
+     "To show that scales always break when they go to space",
+     "To tell you that everyone should weigh themselves every day"
     ],
     "answer": 1,
     "evidence": [
-     13
+     4,
+     3
     ],
-    "explain": "Paragraph 3 says your mass stays exactly the same on the Moon."
+    "explain": "The scale shows 30 on Earth but only 5 on the Moon. That surprise makes you curious about gravity."
    },
    {
     "qid": "q4",
@@ -5734,20 +5742,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "summary",
     "difficulty": 2,
-    "prompt": "Which is NOT true about Jupiter?",
+    "prompt": "Which sentence is the BEST summary of paragraph 3?",
     "choices": [
-     "It is the biggest planet.",
-     "It is made mostly of hydrogen and helium.",
-     "You could stand on its rocky ground.",
-     "A day there is about ten hours."
+     "The Great Red Spot has a color that makes it easy to see from far away.",
+     "Hurricanes on Earth can be very strong, but they do not last for hundreds of years.",
+     "The Great Red Spot is a giant, long-lasting storm that is slowly shrinking.",
+     "Scientists know the exact day when the Great Red Spot will disappear."
     ],
     "answer": 2,
     "evidence": [
-     5
+     10,
+     12
     ],
-    "explain": "Paragraph 2 says Jupiter does not have solid ground to stand on."
+    "explain": "The best summary tells the big ideas of the paragraph: a giant storm, hundreds of years old, and slowly shrinking."
    },
    {
     "qid": "q4",
@@ -5981,21 +5990,21 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 2,
-    "prompt": "Which is NOT true about the story?",
+    "prompt": "How did the writer feel after reading the story in the news?",
     "choices": [
-     "Andrés took the puppy back home.",
-     "The shelter is in Mexico.",
-     "About 300 people offered the puppy a home.",
-     "More than 120 other dogs needed homes."
+     "Deeply touched, so the story stayed in the writer's mind",
+     "Angry, because Dad had shown the wrong story",
+     "Bored, because the story was much too long to finish",
+     "Jealous, because Andrés had a puppy and a toy"
     ],
     "answer": 0,
     "evidence": [
-     8,
-     9
+     3,
+     15
     ],
-    "explain": "Andrés left the puppy at the shelter hoping it would be safe. He did not take it back."
+    "explain": "The writer says the story \"moved me so much\" and \"really made me think.\""
    },
    {
     "qid": "q4",
@@ -6479,20 +6488,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 3,
-    "prompt": "Which is NOT a clue for the asteroid hypothesis?",
+    "prompt": "What does the writer think good scientists should do?",
     "choices": [
-     "Floods of lava in India",
-     "A clay layer full of iridium",
-     "A buried crater near Mexico",
-     "The crater being the right age"
+     "Keep testing ideas and follow new evidence",
+     "Choose one idea and never change their minds",
+     "Believe the idea that sounds the most exciting",
+     "Stop asking questions about things nobody saw"
     ],
     "answer": 0,
     "evidence": [
-     11
+     15
     ],
-    "explain": "Lava floods in India are a clue for the volcano hypothesis, not the asteroid hypothesis."
+    "explain": "Paragraph 4 says good scientists keep testing their ideas and change their minds when new evidence appears."
    },
    {
     "qid": "q4",
@@ -6724,20 +6733,20 @@
    },
    {
     "qid": "q3",
-    "type": "not",
+    "type": "view",
     "difficulty": 3,
-    "prompt": "Which is NOT true about how chips are made at TSMC?",
+    "prompt": "What does the writer think about Morris Chang's idea?",
     "choices": [
-     "They are made in factories called fabs.",
-     "Workers draw the patterns by hand.",
-     "Workers wear full-body suits.",
-     "Machines use special light to draw patterns."
+     "It was a risky plan that made his customers angry with him.",
+     "It was a smart plan that was as powerful as an invention.",
+     "It was a simple plan that any other company had already tried.",
+     "It was a lucky plan that worked only for a very short time."
     ],
     "answer": 1,
     "evidence": [
-     12
+     16
     ],
-    "explain": "Paragraph 3 says giant machines use special light to draw the patterns, which are too tiny for human eyes."
+    "explain": "The writer says a smart new way of doing business can be just as powerful as a new invention."
    },
    {
     "qid": "q4",

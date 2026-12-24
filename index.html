@@ -799,7 +799,11 @@ const QTYPES = {
   inference:['🧠','Think Deeper','추론','#E0533D'],
   main:['🎯','Big Idea','주제','#2FA36B'],
   not:['🚫','True or NOT?','NOT·TRUE','#D9822B'],
-  sequence:['🔢','What Comes First?','순서','#3F8F8A']
+  sequence:['🔢','What Comes First?','순서','#3F8F8A'],
+  summary:['📝','Sum It Up','요약','#B8860B'],
+  role:['🧩','Why Is It Here?','문단의 역할','#5B7DB1'],
+  view:['💭','Writer\'s View','글쓴이 관점','#C2578A'],
+  change:['🦋','How Did They Change?','인물 변화','#7A6BC9']
 };
 const DIFF = {1:'하',2:'중',3:'상'};
 const STATUS = {sample:'예시(컨펌 전)', confirmed:'확정', draft:'초안', archived:'보관'};
@@ -923,8 +927,8 @@ function toast(t, ms){ const x = $('toast'); x.textContent = t; x.style.display 
 function topicOf(p){ return TOPICS[p.topic] || TOPICS.other; }
 function sentencesOf(p){ const out=[]; (p.paragraphs||[]).forEach((para,pi)=> para.forEach(s=> out.push({pi, text:s}))); return out; }
 function wordCount(p){ return sentencesOf(p).reduce((n,s)=> n + s.text.trim().split(/\s+/).length, 0); }
-function clockSec(type){ return (type === 'not' || type === 'inference' || type === 'sequence') ? 90 : 60; }
-function fastCut(type){ return (type === 'not' || type === 'inference' || type === 'sequence') ? 20 : 15; }
+function clockSec(type){ return (['not','inference','sequence','summary','role','view','change'].includes(type)) ? 90 : 60; }
+function fastCut(type){ return (['not','inference','sequence','summary','role','view','change'].includes(type)) ? 20 : 15; }
 function isFast(x){ return x && x.thinkSec != null && x.thinkSec < fastCut(x.type); }
 function isGame(p){ return p && p.pool === 'game'; }
 function gameAll(){ return passages.concat(drafts).filter(isGame); }
