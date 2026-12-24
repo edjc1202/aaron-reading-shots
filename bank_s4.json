@@ -89,7 +89,10 @@
     ],
     "answer": 2,
     "evidence": [
-     16
+     16,
+     17,
+     18,
+     20
     ],
     "explain": "Paragraph 4 gives the simple steps beginners follow and the safety rules at the pool."
    },
@@ -500,6 +503,7 @@
     ],
     "answer": 0,
     "evidence": [
+     17,
      21
     ],
     "explain": "The last sentence shows the writer's idea: a busy factory city can also be a green and happy place."
@@ -1318,14 +1322,15 @@
     "prompt": "How did Lily's feelings change after she splashed juice on Emma's jacket?",
     "choices": [
      "She was happy at first, but then she got angry at Emma.",
-     "She was afraid at first, but then she felt forgiven.",
+     "She was afraid at first, but she felt better when Emma forgave her.",
      "She was bored at first, but then she wanted to go shopping.",
      "She was proud at first, but then she felt jealous of Emma."
     ],
     "answer": 1,
     "evidence": [
      12,
-     13
+     13,
+     14
     ],
     "explain": "Lily was afraid Emma would be angry. But Emma simply forgave her."
    },
@@ -1537,7 +1542,9 @@
     ],
     "answer": 1,
     "evidence": [
+     3,
      17,
+     18,
      21
     ],
     "explain": "At first Jun said, \"That's wrong.\" At the end, he told Sora what he truly loved about her drawing."
@@ -1744,6 +1751,7 @@
     "answer": 2,
     "evidence": [
      1,
+     4,
      22
     ],
     "explain": "Max felt nervous on the first day. By the end, he could not wait to see Theo again."
@@ -1947,7 +1955,12 @@
     ],
     "answer": 3,
     "evidence": [
-     5
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
     ],
     "explain": "Paragraph 2 uses words like first, next, after that, and finally to show the steps."
    },
@@ -2443,7 +2456,9 @@
     ],
     "answer": 1,
     "evidence": [
+     1,
      2,
+     3,
      4
     ],
     "explain": "Paragraph 1 tells the problem (two leagues that did not work together) and the solution (they joined into one)."
@@ -2942,8 +2957,10 @@
     ],
     "answer": 3,
     "evidence": [
-     14,
-     10
+     10,
+     12,
+     13,
+     14
     ],
     "explain": "A summary tells the big idea, not one small detail. Graphite is soft and diamond is hard because their atoms are arranged differently."
    },
@@ -3188,7 +3205,8 @@
     ],
     "answer": 0,
     "evidence": [
-     1
+     1,
+     2
     ],
     "explain": "Ads often begin with a question to catch your interest. This one makes you imagine a comfortable trip."
    },
@@ -3429,6 +3447,7 @@
     ],
     "answer": 1,
     "evidence": [
+     6,
      7,
      8
     ],
@@ -3676,11 +3695,13 @@
      "To prove that acids are always more useful than bases",
      "To teach readers how to make medicine at home",
      "To show how neutralizing helps people in real life",
-     "To explain why lemons taste sour and soap feels slippery"
+     "To explain how red cabbage juice changes its color"
     ],
     "answer": 2,
     "evidence": [
-     18
+     18,
+     19,
+     20
     ],
     "explain": "The writer says people use neutralizing in everyday life. Then the medicine and the farmers show how."
    },
@@ -4173,7 +4194,8 @@
     "answer": 0,
     "evidence": [
      7,
-     8
+     8,
+     9
     ],
     "explain": "The best summary covers the whole paragraph: how papermaking spread and what Koreans made with it."
    },
@@ -4883,7 +4905,8 @@
     "answer": 3,
     "evidence": [
      7,
-     10
+     10,
+     16
     ],
     "explain": "Without this event, the story would not make sense. The moon and the village are smaller details."
    },
@@ -5292,6 +5315,7 @@
     ],
     "answer": 1,
     "evidence": [
+     1,
      2,
      22
     ],
@@ -5754,6 +5778,7 @@
     "answer": 2,
     "evidence": [
      10,
+     11,
      12
     ],
     "explain": "The best summary tells the big ideas of the paragraph: a giant storm, hundreds of years old, and slowly shrinking."
@@ -6002,7 +6027,8 @@
     "answer": 0,
     "evidence": [
      3,
-     15
+     15,
+     18
     ],
     "explain": "The writer says the story \"moved me so much\" and \"really made me think.\""
    },
@@ -6744,7 +6770,8 @@
     ],
     "answer": 1,
     "evidence": [
-     16
+     16,
+     17
     ],
     "explain": "The writer says a smart new way of doing business can be just as powerful as a new invention."
    },
