@@ -347,6 +347,8 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .lctype{display:flex;justify-content:space-between;padding:.3em 0;border-bottom:1px solid #E4E4E7;font-weight:800}
 .lcplay{display:grid;grid-template-columns:55% 1fr;gap:1.2em;min-height:100%}
 .lcclues,.lcq{padding:1.2em 1.5em;overflow-y:auto}
+body.pt .lcplay{grid-template-columns:1fr;grid-template-rows:auto auto;align-content:start;min-height:0}
+.lcplay>*{min-width:0}
 .lcpaper{background:#FFF3C4;border:2px dashed #C4922F;border-radius:.7em;padding:.5em .8em;margin-bottom:.7em;font-weight:900;color:#5E460F;font-size:1.05em}
 .lcrevrow{display:flex;justify-content:space-between;gap:1em;width:100%;text-align:left;padding:.45em .3em;border-bottom:1px solid #E4E4E7;font-weight:700;background:none;border-left:0;border-right:0;border-top:0;font-size:1em;cursor:pointer}
 .lcrevrow small{color:#6E6E73}
@@ -356,6 +358,10 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .lclines{padding-left:1.4em;font-size:1.25em;font-weight:800;line-height:1.5}
 .lclines li{margin:.25em 0;padding:.1em .3em;border-radius:.4em}
 .lclines li.hl{background:var(--yellow-l)}
+.lcpic{margin:.6em 0;padding:.6em;background:#fff;border:2px solid #E4E4E7;border-radius:.8em;text-align:center}
+.lcpic svg{width:100%;max-width:26em;max-height:17em;height:auto}.lcpic svg.row{max-width:40em}
+.lcpicch{display:inline-block}.lcpicch svg{width:6em;height:6em;display:block}
+#lcQ .choices.pics{display:grid;grid-template-columns:1fr 1fr;gap:.6em}#lcQ .choices.pics .choice{justify-content:center;align-items:center}
 .lclines.big{list-style:none;padding-left:0;font-size:2.2em;letter-spacing:.05em}
 .lctip{margin-top:.8em;font-size:.85em}
 .lw.looked{text-decoration:underline dotted var(--sky)}
@@ -2939,7 +2945,7 @@ const LC_TALK = [
 const LC_LEVELS = ['', '', '', '', '', '', '', '', '', '', ''];
 const LC_TIER = lv => lv <= 2 ? 'Easy' : lv <= 4 ? 'Steady' : lv <= 6 ? 'Tricky' : lv <= 8 ? 'Tough' : 'Expert';
 const LC_PTS = lv => lv <= 2 ? 1 : lv <= 6 ? 2 : 3;
-const LC_TYPES = {whos:['🕵️','Who\'s Who'], lineup:['📏','Line Up'], pattern:['🔢','Pattern'], canttell:['🤔','Can You Tell?'], claim:['🧱','Claim & Reason'], odd:['🧩','Odd One Out'], analogy:['🔗','Match the Pair']};
+const LC_TYPES = {whos:['🕵️','Who\'s Who'], lineup:['📏','Line Up'], pattern:['🔢','Pattern'], shape:['🔷','Shapes'], canttell:['🤔','Can You Tell?'], claim:['🧱','Claim & Reason'], odd:['🧩','Odd One Out'], analogy:['🔗','Match the Pair']};
 const LC_TRAPS = {
   backwards:['🔄 Backwards Trap','"All A are B" does not mean "all B are A".'],
   not:['🚫 Not-Trap','You missed a NOT in a clue.'],
@@ -2948,6 +2954,7 @@ const LC_TRAPS = {
   offtopic:['🌀 Off-Topic Trap','That is true, but it is not a reason for the claim.'],
   looks:['👀 Looks-Alike Trap','It looks similar, but the rule is different.'],
   rule:['🧮 Wrong-Rule Trap','Check the rule with every number, not just the first two.'],
+  shape:['🔷 Look-Again Trap','Slow down and check the picture piece by piece.'],
   step:['🪜 Missed-Step Trap','You needed one more step to get there.']
 };
 const LC_OB = 'rs-logic-outbox';
@@ -3029,6 +3036,8 @@ function lcState(){
   st.talkThisWeek = st.talk.some(t => lcWeek(t.date) === lcWeek(today));
   st.winOk = st.win.filter(Boolean).length;
   if (st.prog == null){ st.prog = st.winOk; st.acc = st.win.slice(); }
+  st.typeOff = {whos: 1, lineup: 1};
+  ['whos','lineup'].forEach(t => { let w = []; recs.forEach(r => { if (r.type !== t || r.mode !== 'set' || String(r.at || '') < LC_MIX_FROM) return; w.push(!!r.solved); if (w.length > 5) w.shift(); if (w.length === 5){ const ok = w.filter(Boolean).length; if (st.typeOff[t] === 1 && ok >= 4){ st.typeOff[t] = 0; w = []; } else if (st.typeOff[t] === 0 && ok <= 2){ st.typeOff[t] = 1; w = []; } } }); });
   st.accOk = lcAccOk(st.acc); st.full = st.prog >= LC_GOAL;
   const lastAt = st.acc.slice(-6); st.support = lastAt.length >= 6 && lastAt.filter(Boolean).length <= 2;
   return st;
@@ -3151,12 +3160,128 @@ function genPattern(lv, seed){
     explain: 'The rule: ' + rule + '. So the next one is ' + nextS + '.',
     trapFor: () => 'rule'};
 }
-const LC_GENS = {whos: genWhos, lineup: genLineup, pattern: genPattern};
+/* ---- generator: Shapes (2026-12-25, Ed): turn, mirror, count, blocks, picture patterns. Pictures are SVG built here. ---- */
+const LC_SC = ['#3F7FD9','#F2994A','#3FA34D','#D6322D'];
+function shSvg(w, h, body, cls){ return '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + h + '" class="' + (cls || 'shp') + '">' + body + '</svg>'; }
+function shOne(kind, color, cx, cy, R){
+  const c = ' fill="' + color + '" stroke="#1E2A4A" stroke-width="3" stroke-linejoin="round"';
+  if (kind === 'circle') return '<circle cx="' + cx + '" cy="' + cy + '" r="' + R + '"' + c + '/>';
+  if (kind === 'square') return '<rect x="' + (cx - R * .9) + '" y="' + (cy - R * .9) + '" width="' + R * 1.8 + '" height="' + R * 1.8 + '"' + c + '/>';
+  const n = {triangle: 3, diamond: 4, hexagon: 6}[kind], pts = [];
+  for (let i = 0; i < n; i++){ const a = -Math.PI / 2 + i * 2 * Math.PI / n; pts.push((cx + R * 1.08 * Math.cos(a)).toFixed(1) + ',' + (cy + R * 1.08 * Math.sin(a)).toFixed(1)); }
+  return '<polygon points="' + pts.join(' ') + '"' + c + '/>';
+}
+function shArrow(ang, color, cx, cy){ return '<g transform="translate(' + cx + ' ' + cy + ') rotate(' + ang + ')"><path d="M0 -34 L24 -4 L9 -4 L9 32 L-9 32 L-9 -4 L-24 -4 Z" fill="' + color + '" stroke="#1E2A4A" stroke-width="3" stroke-linejoin="round"/></g>'; }
+function shQ(cx, cy){ return '<rect x="' + (cx - 34) + '" y="' + (cy - 34) + '" width="68" height="68" rx="10" fill="#FFF3C4" stroke="#C4922F" stroke-width="3" stroke-dasharray="7 5"/><text x="' + cx + '" y="' + (cy + 15) + '" text-anchor="middle" font-size="44" font-weight="900" fill="#5E460F" font-family="Nunito,Arial,sans-serif">?</text>'; }
+function shRow(cells){ const W = 88; return shSvg(W * cells.length + 8, 96, cells.map((f, i) => f(W * i + 48, 48)).join(''), 'shp row'); }
+/* cell shapes */
+function shNorm(c){ const mx = Math.min(...c.map(p => p[0])), my = Math.min(...c.map(p => p[1])); return c.map(p => [p[0] - mx, p[1] - my]).sort((a, b) => a[0] - b[0] || a[1] - b[1]); }
+function shKey(c){ return JSON.stringify(shNorm(c)); }
+function shTurn(c, k){ let o = c; for (let i = 0; i < ((k % 4) + 4) % 4; i++) o = o.map(p => [-p[1], p[0]]); return shNorm(o); }
+function shFlip(c){ return shNorm(c.map(p => [-p[0], p[1]])); }
+function shCells(c, color, size){ c = shNorm(c); const w = Math.max(...c.map(p => p[0])) + 1, h = Math.max(...c.map(p => p[1])) + 1, N = size || 4, u = 30, ox = (N - w) * u / 2 + 4, oy = (N - h) * u / 2 + 4; return shSvg(N * u + 8, N * u + 8, c.map(p => '<rect x="' + (ox + p[0] * u) + '" y="' + (oy + p[1] * u) + '" width="' + u + '" height="' + u + '" fill="' + color + '" stroke="#1E2A4A" stroke-width="3"/>').join('')); }
+const SH_POLY = {small: [[[0,0],[0,1],[0,2],[1,2]], [[1,0],[2,0],[0,1],[1,1]]], mid: [[[0,0],[0,1],[0,2],[0,3],[1,3]], [[0,0],[1,0],[0,1],[1,1],[0,2]], [[0,0],[0,1],[1,1],[1,2],[1,3]]], big: [[[1,0],[2,0],[0,1],[1,1],[1,2]], [[0,0],[1,0],[1,1],[1,2],[1,3],[2,1]], [[0,0],[0,1],[0,2],[1,2],[2,2],[1,0]]]};
+function shPoly(lv, r){ return lcPick(lv <= 3 ? SH_POLY.small : lv <= 6 ? SH_POLY.mid : SH_POLY.big, r); }
+function shPics(right, wrongs, r){ const all = lcShuf([{s: right, ok: 1}].concat(wrongs.slice(0, 3).map(s => ({s}))), r), names = all.map((x, i) => 'Picture ' + 'ABCD'[i]); return {choices: names, choiceSvg: all.map(x => x.s), answerText: names[all.findIndex(x => x.ok)]}; }
+function shNums(ans, lures, r){ const o = [ans]; lures.concat([ans + 1, ans - 1, ans + 2, ans + 3, ans - 2]).forEach(x => { if (o.length < 4 && x > 0 && !o.includes(x)) o.push(x); }); return {choices: lcShuf(o.map(String), r), answerText: String(ans)}; }
+function shCubes(H){
+  const a = 26, b = 13, z = 28, R = H.length, C = H[0].length, mx = Math.max(...H.flat()), ox = R * a + 8, oy = mx * z + 8; let s = '';
+  const P = (x, y) => x.toFixed(1) + ',' + y.toFixed(1), st = ' stroke="#1E2A4A" stroke-width="2.2" stroke-linejoin="round"/>';
+  for (let i = 0; i < R; i++) for (let j = 0; j < C; j++) for (let k = 0; k < H[i][j]; k++){
+    const x = ox + (j - i) * a, y = oy + (i + j) * b - (k + 1) * z;
+    s += '<polygon points="' + [P(x, y), P(x + a, y + b), P(x, y + 2 * b), P(x - a, y + b)].join(' ') + '" fill="#FFD98A"' + st;
+    s += '<polygon points="' + [P(x - a, y + b), P(x, y + 2 * b), P(x, y + 2 * b + z), P(x - a, y + b + z)].join(' ') + '" fill="#F2994A"' + st;
+    s += '<polygon points="' + [P(x + a, y + b), P(x, y + 2 * b), P(x, y + 2 * b + z), P(x + a, y + b + z)].join(' ') + '" fill="#D97B2B"' + st;
+  }
+  return shSvg((R + C) * a + 16, (R + C) * b + mx * z + 16, s);
+}
+const SH_FIG = {
+  steps: {n: k => k * (k + 1) / 2, cells: k => { const o = []; for (let i = 0; i < k; i++) for (let j = 0; j <= i; j++) o.push([j, i]); return o; }, rule: 'each new row has one more square'},
+  square: {n: k => k * k, cells: k => { const o = []; for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) o.push([j, i]); return o; }, rule: 'the picture is a bigger square each time (1×1, 2×2, 3×3)'},
+  ell: {n: k => 2 * k - 1, cells: k => { const o = []; for (let i = 0; i < k; i++) o.push([0, i]); for (let j = 1; j < k; j++) o.push([j, k - 1]); return o; }, rule: 'two more squares each time'}
+};
+function genShape(lv, seed){
+  const r = lcRng(seed * 6151 + lv * 24593), ri = (a, b) => a + Math.floor(r() * (b - a + 1));
+  const kinds = {1: ['next','cubes'], 2: ['next','turn','tri'], 3: ['turn','mirror','cubes'], 4: ['mirror','tri','rot'], 5: ['rot','cubes','grow'], 6: ['rot','tri','turn'], 7: ['mirror','cubes','grow'], 8: ['rot','tri','cubes'], 9: ['tri','grow','both'], 10: ['cubes','grow','both']};
+  const k = lcPick(kinds[lv] || kinds[5], r), col = lcPick(LC_SC, r);
+  const base = {key: 'g:shape:' + lv + ':' + seed, gen: {t: 'shape', lv, seed}, type: 'shape', sub: k, lv, lines: [], reason: null, hint: {lines: [], text: ''}, trapFor: () => 'shape'};
+  const names = ['circle','square','triangle','diamond','hexagon'];
+  if (k === 'next'){
+    const sh = lcShuf(names, r).slice(0, 3), cs = lcShuf(LC_SC, r), pat = lv <= 1 ? lcPick([[0,1],[0,1,1]], r) : lcPick([[0,1,2],[0,0,1],[0,1,1,2]], r), n = pat.length < 3 ? 5 : 7;
+    const draw = i => (x, y) => shOne(sh[i], cs[i], x, y, 30), nx = pat[n % pat.length], one = (a, b) => shSvg(96, 96, shOne(sh[a], cs[b], 48, 48, 32));
+    const wr = []; [[(nx + 1) % 3, (nx + 1) % 3], [(nx + 2) % 3, (nx + 2) % 3], [nx, (nx + 1) % 3], [(nx + 1) % 3, nx]].forEach(p => wr.push(one(p[0], p[1])));
+    return Object.assign(base, {intro: 'Look at the pattern. Which shape comes next?', svg: shRow(Array.from({length: n}, (_, i) => draw(pat[i % pat.length])).concat([shQ])), q: 'Which shape comes next?', explain: 'The same group of ' + pat.length + ' shapes repeats again and again.'}, shPics(one(nx, nx), wr, r));
+  }
+  if (k === 'turn'){
+    const step = (lv >= 6 ? 45 : 90) * (r() < .5 ? 1 : -1), s = ri(0, 7) * (lv >= 6 ? 45 : 90), one = a => shSvg(96, 96, shArrow(a, col, 48, 48)), mod = a => ((a % 360) + 360) % 360, nx = mod(s + 4 * step);
+    const wr = lcShuf((lv >= 6 ? [45, 90, 135, 180, 225, 270, 315] : [90, 180, 270]).map(d => mod(nx + d)), r).map(one);
+    if (lv >= 6){ wr.unshift(one(mod(nx - step)), one(mod(nx + step))); }
+    return Object.assign(base, {intro: 'The arrow turns the same way each time.', svg: shRow([0,1,2,3].map(i => (x, y) => shArrow(s + i * step, col, x, y)).concat([shQ])), q: 'Which way will the arrow point next?', explain: 'The arrow makes ' + (lv >= 6 ? 'half of a quarter turn' : 'a quarter turn') + ' to the ' + (step > 0 ? 'right' : 'left') + ' each time.'}, shPics(one(nx), [...new Set(wr)].filter(x => x !== one(nx)), r));
+  }
+  if (k === 'both'){
+    const step = 90 * (r() < .5 ? 1 : -1), s = ri(0, 3) * 90, cs = lcShuf(LC_SC, r).slice(0, 3), mod = a => ((a % 360) + 360) % 360, one = (a, c) => shSvg(96, 96, shArrow(mod(a), c, 48, 48)), n = 5, A = s + n * step, c = n % 3;
+    return Object.assign(base, {intro: 'Two things change at the same time: the way it points and the color.', svg: shRow(Array.from({length: n}, (_, i) => (x, y) => shArrow(s + i * step, cs[i % 3], x, y)).concat([shQ])), q: 'Which arrow comes next?', explain: 'The arrow makes a quarter turn to the ' + (step > 0 ? 'right' : 'left') + ' each time, and three colors take turns.'}, shPics(one(A, cs[c]), [one(A, cs[(c + 1) % 3]), one(A + 180, cs[c]), one(A + step, cs[(c + 1) % 3])], r));
+  }
+  if (k === 'rot' || k === 'mirror'){
+    const c = shPoly(lv, r), f = shFlip(c), N = 4;
+    if (k === 'rot'){
+      const t = ri(1, 3), seen = new Set([0,1,2,3].map(i => shKey(shTurn(c, i)))), wr = [], put = x => { const y = shKey(x); if (!seen.has(y)){ seen.add(y); wr.push(shCells(x, col, N)); } };
+      const t2 = ri(0, 3); put(shTurn(f, t2)); if (lv >= 6) put(shTurn(f, t2 + 1));
+      const other = lcShuf([].concat(SH_POLY.small, SH_POLY.mid, SH_POLY.big).filter(x => x.length === c.length && shKey(x) !== shKey(c)), r); other.forEach(x => put(shTurn(x, ri(0, 3)))); put(shTurn(f, t2 + 1)); put(shTurn(f, t2 + 2));
+      return Object.assign(base, {intro: 'Turn this shape in your head. You may turn it, but you may not flip it over.', svg: shCells(c, col, N), q: 'Which picture is the same shape, only turned?', explain: 'Only one picture matches when you turn the shape. The others are flipped over or are different shapes.'}, shPics(shCells(shTurn(c, t), col, N), wr, r));
+    }
+    const seen = new Set([shKey(f)]), wr = [], put = x => { const y = shKey(x); if (!seen.has(y)){ seen.add(y); wr.push(shCells(x, col, N)); } };
+    put(c); put(shTurn(f, 2)); put(shTurn(c, 2)); put(shTurn(f, 1)); put(shTurn(c, 1));
+    const inner = shCells(c, col, N).replace(/^<svg[^>]*>|<\/svg>$/g, '');
+    return Object.assign(base, {intro: 'A mirror stands on the blue line. What does the shape look like in the mirror?', svg: shSvg(270, 128, inner + '<line x1="135" y1="4" x2="135" y2="124" stroke="#3FA9F5" stroke-width="6" stroke-dasharray="10 6"/><text x="200" y="80" text-anchor="middle" font-size="46" font-weight="900" fill="#5E460F" font-family="Nunito,Arial,sans-serif">?</text>'), q: 'Which picture do you see in the mirror?', explain: 'In a mirror, left and right change places, but up and down stay the same.'}, shPics(shCells(f, col, N), wr, r));
+  }
+  if (k === 'tri'){
+    if (lv >= 4 && r() < .4){
+      const g = lv <= 4 ? [2,2] : lv <= 6 ? [3,2] : lv <= 8 ? [3,3] : [4,3], u = 38; let n = 0, parts = [];
+      for (let z = 1; z <= Math.min(g[0], g[1]); z++){ const q = (g[0] - z + 1) * (g[1] - z + 1); n += q; parts.push(q + ' of size ' + z + '×' + z); }
+      let s = ''; for (let i = 0; i < g[0]; i++) for (let j = 0; j < g[1]; j++) s += '<rect x="' + (5 + i * u) + '" y="' + (5 + j * u) + '" width="' + u + '" height="' + u + '" fill="#E8F1FC" stroke="#1E2A4A" stroke-width="3"/>';
+      return Object.assign(base, {intro: 'Small squares can join to make bigger squares.', svg: shSvg(g[0] * u + 10, g[1] * u + 10, s), q: 'How many squares are there in all, big and small?', explain: 'Count by size: ' + parts.join(' + ') + ' = ' + n + '.'}, shNums(n, [g[0] * g[1], g[0] * g[1] + 1], r));
+    }
+    const p = lv <= 2 ? 2 : lv <= 4 ? 3 : lv <= 6 ? 4 : 3, m = lv >= 8 ? 2 : 1, one = p * (p + 1) / 2, n = one * m, W = 220, Hh = 150, X = 115, Y = 8;
+    let s = '<polygon points="' + X + ',' + Y + ' ' + (X - W / 2) + ',' + (Y + Hh) + ' ' + (X + W / 2) + ',' + (Y + Hh) + '" fill="#E8F7EF" stroke="#1E2A4A" stroke-width="3.5" stroke-linejoin="round"/>';
+    for (let i = 1; i < p; i++) s += '<line x1="' + X + '" y1="' + Y + '" x2="' + (X - W / 2 + W * i / p).toFixed(1) + '" y2="' + (Y + Hh) + '" stroke="#1E2A4A" stroke-width="3.5"/>';
+    if (m === 2) s += '<line x1="' + (X - W * .29).toFixed(1) + '" y1="' + (Y + Hh * .58).toFixed(1) + '" x2="' + (X + W * .29).toFixed(1) + '" y2="' + (Y + Hh * .58).toFixed(1) + '" stroke="#1E2A4A" stroke-width="3.5"/>';
+    const sum = Array.from({length: p}, (_, i) => p - i).join(' + ');
+    return Object.assign(base, {intro: 'Small triangles can join to make bigger triangles.', svg: shSvg(230, 166, s), q: 'How many triangles are there in all, big and small?', explain: m === 1 ? 'Count by size: ' + sum + ' = ' + n + '.' : 'Triangles that end at the middle line: ' + sum + ' = ' + one + '. Triangles that end at the bottom line: ' + one + ' more. In all: ' + n + '.'}, shNums(n, m === 1 ? [p, p + 1] : [one, p * 2, one + 1], r));
+  }
+  if (k === 'cubes'){
+    const d = lv <= 1 ? [1,3,2] : lv <= 3 ? [2,2,2] : lv <= 5 ? [2,3,3] : lv <= 8 ? [3,3,3] : [3,4,4], H = []; let n = 0;
+    for (let t = 0; t < 40; t++){ n = 0; for (let i = 0; i < d[0]; i++){ H[i] = []; for (let j = 0; j < d[1]; j++){ const top = Math.min(i ? H[i-1][j] : d[2], j ? H[i][j-1] : d[2]); H[i][j] = (i + j === 0) ? d[2] : Math.max(lv <= 1 ? 1 : 0, top - (r() < .5 ? 1 : 0)); n += H[i][j]; } } if (n >= d[2] + 2 && n < d[0] * d[1] * d[2]) break; }
+    const lay = []; for (let z = 0; z < d[2]; z++) lay.push(H.flat().filter(x => x > z).length);
+    let vis = 0; H.forEach((rw, i) => rw.forEach((h, j) => { for (let z = 0; z < h; z++){ const fr = i + 1 < d[0] ? H[i+1][j] : 0, sd = j + 1 < d[1] ? H[i][j+1] : 0; if (z === h - 1 || fr <= z || sd <= z) vis++; } }));
+    return Object.assign(base, {intro: 'The blocks are stacked. No block is floating, so there is always a block under a block.', svg: shCubes(H), q: 'How many blocks are there in all?', explain: 'Count one floor at a time from the bottom: ' + lay.filter(Boolean).join(' + ') + ' = ' + n + '.' + (vis < n ? ' Some blocks are hidden behind or under others.' : '')}, shNums(n, vis < n ? [vis] : [], r));
+  }
+  /* grow */
+  const fk = lcPick(lv <= 5 ? ['steps','ell'] : ['steps','square','ell'], r), F = SH_FIG[fk], ask = lv <= 5 ? 4 : lv <= 7 ? 5 : lv <= 9 ? 6 : 8, n = F.n(ask), u = 22; let x0 = 6, s = '';
+  [1,2,3].forEach(p => { F.cells(p).forEach(c => { s += '<rect x="' + (x0 + c[0] * u) + '" y="' + (6 + (3 - p + c[1]) * u) + '" width="' + u + '" height="' + u + '" fill="' + col + '" stroke="#1E2A4A" stroke-width="2.5"/>'; }); s += '<text x="' + (x0 + p * u / 2) + '" y="' + (6 + 3 * u + 20) + '" text-anchor="middle" font-size="16" font-weight="900" fill="#1E2A4A" font-family="Nunito,Arial,sans-serif">' + p + '</text>'; x0 += p * u + 34; });
+  const sq = Array.from({length: ask}, (_, i) => F.n(i + 1)).join(', ');
+  return Object.assign(base, {intro: 'The picture grows by the same rule each time. Here are pictures 1, 2, and 3.', svg: shSvg(x0 - 20, 6 + 3 * u + 28, s), q: 'How many squares will picture ' + ask + ' have?', explain: 'The rule: ' + F.rule + '. The numbers are ' + sq + '.'}, shNums(n, [F.n(ask - 1), F.n(3) + ask], r));
+}
+const LC_GENS = {whos: genWhos, lineup: genLineup, pattern: genPattern, shape: genShape};
 
 /* ---- item pools ---- */
 function lcHandFor(lv){ return (typeof LC_HAND !== 'undefined' ? LC_HAND : []).filter(x => x.lv === lv); }
 function lcFromHand(h){ return Object.assign({key: 'h:' + h.id, gen: null, lines: h.lines || [], intro: h.intro || ''}, h); }
 function lcTypesAt(lv){ const t = ['whos','lineup','pattern']; ['canttell','claim','odd','analogy'].forEach(x => { if (lcHandFor(lv).some(h => h.type === x)) t.push(x); }); if (lv <= 1) return t.filter(x => x !== 'canttell'); return t; }
+/* 2026-12-25 (Ed): mix = number patterns 25%, shapes 25%, all other types 50%. Balanced over the latest 8 cases. */
+const LC_SHAPES_ON = false, LC_MIX_FROM = '2026-12-25T00:00:00Z';
+function lcNextType(lv, hist){
+  const all = lcTypesAt(lv), rest = all.filter(t => t !== 'pattern'), last = hist.slice(-7), cnt = f => last.filter(f).length;
+  const want = LC_SHAPES_ON ? {pattern: .25, shape: .25, other: .5} : {pattern: .25, other: .75};
+  const have = {pattern: cnt(t => t === 'pattern'), shape: cnt(t => t === 'shape'), other: cnt(t => t !== 'pattern' && t !== 'shape')};
+  const cat = lcShuf(Object.keys(want), Math.random).sort((a, b) => (want[b] * (last.length + 1) - have[b]) - (want[a] * (last.length + 1) - have[a]))[0];
+  if (cat !== 'other') return cat;
+  const lastO = hist.filter(t => t !== 'pattern' && t !== 'shape').slice(-2), fresh = rest.filter(t => !lastO.includes(t));
+  return lcPick(fresh.length ? fresh : rest, Math.random);
+}
+/* Who's Who and Line Up start one level lower; 4 of 5 solved returns them to the normal level, 2 or fewer of 5 lowers them again. */
+function lcTypeLv(type, lv, st){ return Math.max(1, lv - ((type === 'whos' || type === 'lineup') ? st.typeOff[type] : 0)); }
+function lcHist(st){ return st.recs.filter(r => r.mode === 'set').slice(-10).map(r => r.type); }
 function lcMake(type, lv, st, salt){
   if (LC_GENS[type]){ let seed = 1 + Math.floor(Math.random() * 90000); for (let t = 0; t < 5 && st.seen['g:' + type + ':' + lv + ':' + seed]; t++) seed++; return LC_GENS[type](lv, seed); }
   const hs = lcHandFor(lv).filter(h => h.type === type); if (!hs.length) return LC_GENS.whos(lv, 1 + Math.floor(Math.random() * 90000));
@@ -3168,12 +3293,12 @@ function lcRematchItem(e){
   if (e.gen){ return Object.assign(LC_GENS[e.gen.t](e.gen.lv, e.gen.seed + 1000 * (e.n || 1)), {rmKey: e.key}); }
   const h = (typeof LC_HAND !== 'undefined' ? LC_HAND : []).find(x => 'h:' + x.id === e.key); return h ? Object.assign(lcFromHand(h), {rmKey: e.key}) : null;
 }
-const LC_NEXT = 'rs-lc-next';
+const LC_NEXT = LC_SHAPES_ON ? 'rs-lc-next3' : 'rs-lc-next2';
 function lcDesc(it){ return it.gen ? {gen: it.gen} : {hand: String(it.key).replace(/^h:/, '')}; }
 function lcFromDesc(d){ try { if (d.gen) return LC_GENS[d.gen.t](d.gen.lv, d.gen.seed); const h = (typeof LC_HAND !== 'undefined' ? LC_HAND : []).find(x => x.id === d.hand); return h ? lcFromHand(h) : null; } catch(e){ return null; } }
 function lcFresh(st){
-  const items = [], lv = st.level, types = lcShuf(lcTypesAt(lv), Math.random); let i = 0;
-  while (items.length < 5 && i < 30){ const useLv = st.support && lv > 1 && (items.length % 2 === 1) ? lv - 1 : lv; const it = lcMake(types[i % types.length], useLv, st); i++; if (!items.some(x => x.key === it.key)) items.push(it); }
+  const items = [], lv = st.level, hist = lcHist(st); let i = 0;
+  while (items.length < 5 && i < 30){ const useLv = st.support && lv > 1 && (items.length % 2 === 1) ? lv - 1 : lv; const ty = lcNextType(useLv, hist), it = lcMake(ty, lcTypeLv(ty, useLv, st), st); i++; if (!items.some(x => x.key === it.key)){ items.push(it); hist.push(it.type); } }
   return items;
 }
 function lcNextGet(st, renew){
@@ -3274,8 +3399,8 @@ function lcPickOne(st, diff){
     return it;
   }
   const lv = diff === 'easy' ? Math.max(1, st.level - 1) : Math.min(10, st.level + 1);
-  const types = lcShuf(lcTypesAt(lv), Math.random);
-  return lcMake(types[0], lv, st);
+  const ty = lcNextType(lv, lcHist(st));
+  return lcMake(ty, lcTypeLv(ty, lv, st), st);
 }
 function lcPicker(){
   return el('div',{class:'lcpicker'},
@@ -3301,6 +3426,7 @@ function lcPaperTip(it){
   const n = (it.table && it.table.rows.length) || 0, L = it.lv;
   if (it.type === 'whos' && L >= 3) return '✏️ Paper helps! Use the table below: tap ✕ for NO and ⭕ for YES. You can also draw the same table on paper.';
   if (it.type === 'lineup' && (L >= 3 || (it.lines || []).length >= 3)) return '✏️ Get paper! Write the names in a line, one clue at a time. Put the biggest at the top.';
+  if (it.type === 'shape' && it.sub === 'tri' && L >= 4) return '✏️ Get paper! Copy the picture and count the small ones first, then the bigger ones.';
   if (it.type === 'pattern' && L >= 5) return '✏️ Get paper! Write the numbers in a row and the jump between each pair (like +2, ×2).';
   if ((it.type === 'canttell' || it.type === 'claim') && L >= 6 && (it.lines || []).length >= 3) return '✏️ Get paper! Draw an arrow for each rule (A → B), then follow the arrows.';
   return null;
@@ -3319,6 +3445,7 @@ function lcCase(){
   const left = el('div',{class:'card lcclues'});
   const tip = lcPaperTip(it); if (tip) left.appendChild(el('div',{class:'lcpaper'}, tip));
   if (it.intro) left.appendChild(lcWordWrap(it.intro, 'lcintro'));
+  if (it.svg) left.appendChild(lcPic(it.svg, 'lcpic'));
   const ol = el('ol',{class:'lclines' + (it.big ? ' big' : '')});
   (it.lines || []).forEach((ln, i) => { const li = el('li',{'data-i': String(i)}); li.appendChild(lcWordWrap(ln)); ol.appendChild(li); });
   left.appendChild(ol);
@@ -3328,6 +3455,7 @@ function lcCase(){
   grid.appendChild(left); grid.appendChild(right); m.appendChild(grid);
   lcAsk();
 }
+function lcPic(svg, cls){ const d = el('div',{class: cls}); d.innerHTML = svg; return d; }
 function lcTable(tb){
   const t = el('table',{class:'lctable'});
   const hr = el('tr',null, el('th',null,'')); tb.cols.forEach(c => hr.appendChild(el('th',null, c))); t.appendChild(hr);
@@ -3338,8 +3466,8 @@ function lcAsk(){
   const c = LC.cur, it = c.it, q = $('lcQ'); q.innerHTML = '';
   const isR = c.stage === 'reason', Q = isR ? it.reason : it;
   q.appendChild(el('h3',{class:'lcqh'}, isR ? '🧠 ' + Q.q : '❓ ' + Q.q));
-  const box = el('div',{class:'choices'});
-  Q.choices.forEach((ch, i) => box.appendChild(el('button',{class:'choice', onclick: () => lcPickAns(i)}, el('span',{class:'L'}, 'ABCDE'[i]), el('span',null, ch))));
+  const pics = !isR && it.choiceSvg, box = el('div',{class:'choices' + (pics ? ' pics' : '')});
+  Q.choices.forEach((ch, i) => box.appendChild(el('button',{class:'choice', onclick: () => lcPickAns(i)}, el('span',{class:'L'}, 'ABCDE'[i]), pics ? lcPic(pics[i], 'lcpicch') : el('span',null, ch))));
   q.appendChild(box);
   q.appendChild(el('div',{id:'lcFb'}));
 }
@@ -3432,13 +3560,14 @@ function lcDetail(it, rec, ko){
   box.appendChild(el('h3',null, ty[0] + ' ' + ty[1] + (ko ? ' · Court Lv ' + it.lv : '')));
   const tip = lcPaperTip(it); if (tip) box.appendChild(el('div',{class:'lcpaper'}, tip));
   if (it.intro) box.appendChild(el('div',{class:'lcintro'}, it.intro));
+  if (it.svg) box.appendChild(lcPic(it.svg, 'lcpic'));
   const ol = el('ol',{class:'lclines' + (it.big ? ' big' : '')}); (it.lines || []).forEach(x => ol.appendChild(el('li',null, x))); box.appendChild(ol);
   const qs = [[it.q, it.choices, lcAnsIdx(it), rec ? [rec.ans1, rec.ans2] : []]];
   const rq = it.reason && it.reason.choices && it.reason.choices.length ? it.reason : null;
   if (rq) qs.push(['🧠 ' + rq.q, rq.choices, lcAnsIdx(rq), rec && rec.reasonAsked ? [rec.reasonOk ? rq.choices[lcAnsIdx(rq)] : '__wrong__'] : []]);
   qs.forEach(([q, ch, ai, picked]) => {
     box.appendChild(el('div',{class:'lcqh',style:'margin-top:.6em'}, '❓ ' + q));
-    ch.forEach((c, i) => { const mine = picked.includes(c); box.appendChild(el('div',{class:'lcch' + (i === ai ? ' right' : mine ? ' wrong' : '')}, (i === ai ? '✅ ' : mine ? '❌ ' : '') + c + (mine ? (ko ? '  ← 동빈 선택' : '  ← your answer') : ''))); });
+    ch.forEach((c, i) => { const mine = picked.includes(c); box.appendChild(el('div',{class:'lcch' + (i === ai ? ' right' : mine ? ' wrong' : '')}, (i === ai ? '✅ ' : mine ? '❌ ' : '') + c, (it.choiceSvg && ch === it.choices ? lcPic(it.choiceSvg[i], 'lcpicch') : null), (mine ? (ko ? '  ← 동빈 선택' : '  ← your answer') : ''))); });
     if (picked.includes('__wrong__')) box.appendChild(el('div',{class:'muted'}, ko ? '이유 단계에서 오답' : 'Your proof answer was not right.'));
   });
   if (it.explain) box.appendChild(el('div',{class:'lcexp',style:'margin-top:.6em'}, '📖 ' + it.explain));
@@ -3490,6 +3619,7 @@ function parentLogic(b){
   b.appendChild(el('h3',null,'⚖️ Logic Court'));
   if (!st.placed && !st.total){ b.appendChild(el('div',{class:'muted'},'아직 기록 없음 (배치 테스트 전)')); return; }
   b.appendChild(el('div',null, '현재 레벨: Court Lv ' + st.level + ' (' + LC_TIER(st.level) + ')' + (st.start ? ' · 시작 Lv ' + st.start : '') + ' · 별 ' + lcHalf(st.prog) + ' / 8 (2026-12-15부터 누적: 첫 시도 해결 1개, Rematch·하위 문항 0.5개) · 최근 ' + st.acc.length + '건 정답률 ' + (st.acc.length ? Math.round(st.acc.filter(Boolean).length / st.acc.length * 100) : 0) + '% (60% 이상 + 별 8개면 승급)'));
+  b.appendChild(el('div',{class:'muted'}, 'Who\'s Who 난이도: ' + (st.typeOff.whos ? '한 단계 쉽게' : '현재 레벨') + ' · Line Up 난이도: ' + (st.typeOff.lineup ? '한 단계 쉽게' : '현재 레벨') + ' (최근 5문제 중 4개 이상 해결 시 현재 레벨로 복귀, 2개 이하이면 한 단계 쉽게)'));
   b.appendChild(el('div',null, '전체 ' + st.total + '건 중 해결 ' + st.solved + '건' + (st.total ? ' (' + Math.round(st.solved / st.total * 100) + '%)' : '') + ' · Rematch 대기 ' + Object.keys(st.rm).length + '건 (오늘 ' + st.due.length + '건)'));
   const tb = el('table',{class:'ptable'}); tb.appendChild(el('tr',null, el('th',null,'유형'), el('th',null,'해결'), el('th',null,'이유 정답')));
   Object.keys(st.byType).forEach(k => { const x = st.byType[k]; tb.appendChild(el('tr',null, el('td',null, (LC_TYPES[k] || ['',k])[1]), el('td',null, x.ok + ' / ' + x.n), el('td',null, x.reasonN ? x.reasonOk + ' / ' + x.reasonN : '-'))); });
