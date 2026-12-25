@@ -54,7 +54,7 @@
     "choices": [
      "Elementary school is the same as kindergarten in every way.",
      "Starting school brings changes, but asking for help makes it easier.",
-     "A new backpack is the most important thing on the first day.",
+     "A new backpack is the most important thing to have on the first day of school.",
      "Children should stay quiet when they do not understand something."
     ],
     "answer": 1,
@@ -68,7 +68,7 @@
     "prompt": "When did the bell ring at Eli's school?",
     "choices": [
      "When it was time for a nap",
-     "When a student raised a hand",
+     "When a student raised a hand to ask",
      "When class began and when it ended",
      "When Dad came to pick up Eli"
     ],
@@ -123,7 +123,7 @@
      "a loud warning bell",
      "helpful words about what to do",
      "a long list of rules",
-     "a funny story about school"
+     "a funny story about a new school"
     ],
     "answer": 1,
     "evidence": [
@@ -250,7 +250,7 @@
      "Children should never sleep for more than nine hours.",
      "Every bedroom needs a big clock on the wall.",
      "Going to bed at regular times helps your body clock and your day.",
-     "Your body clock works only when you are at school."
+     "Your body clock works only when you are at school and wide awake."
     ],
     "answer": 2,
     "evidence": [],
@@ -281,7 +281,7 @@
     "choices": [
      "Changing bedtimes confuse your body clock and can make the next day hard.",
      "Some children go to bed at nine o'clock, and others go at midnight.",
-     "A basketball player should always know what time the game will start.",
+     "A basketball player should always know what time the next big game will start.",
      "Children who feel grumpy should go home early from their school."
     ],
     "answer": 0,
@@ -446,7 +446,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Satoshi Tajiri became famous for selling insects in Tokyo.",
+     "Satoshi Tajiri became famous because he sold insects to children all over Tokyo.",
      "Pokémon GO is the oldest Pokémon game in the world.",
      "It is dangerous to collect bugs near your own home.",
      "A boy's love of bugs grew into Pokémon, which is loved around the world."
@@ -462,7 +462,7 @@
     "prompt": "What is the name Pokémon short for?",
     "choices": [
      "Pocket Monsters",
-     "Park Monsters",
+     "Powerful Monsters",
      "Pocket Money",
      "Poke and Move"
     ],
@@ -497,7 +497,7 @@
     "prompt": "How was the first Pokémon game like Satoshi's hobby as a boy?",
     "choices": [
      "Players had to run through real fields to win.",
-     "Players could play only when it was dark outside.",
+     "Players could play only at night, when it was dark outside.",
      "Players collected creatures and traded them with friends.",
      "Players took care of real insects at home."
     ],
@@ -649,7 +649,7 @@
     "choices": [
      "Telling the truth builds trust, even when it is hard to do.",
      "Cats should not be allowed to sleep on the chairs.",
-     "It is fine to tell a lie if nobody gets angry.",
+     "It is fine to tell a lie if nobody gets angry about it later.",
      "You should never play with a ball at any time."
     ],
     "answer": 0,
@@ -664,7 +664,7 @@
     "choices": [
      "A warm sweater",
      "A tall tower of blocks",
-     "A real wolf",
+     "A real wolf in the hills",
      "A blue cup"
     ],
     "answer": 1,
@@ -719,7 +719,7 @@
     "choices": [
      "telling the truth",
      "very quiet",
-     "easily scared",
+     "easily scared of wolves",
      "full of jokes"
     ],
     "answer": 0,
@@ -795,6 +795,409 @@
   ]
  },
  {
+  "id": "S5-G1-06",
+  "title": "Jay Finds His Voice",
+  "short": "Jay Finds His Voice",
+  "topic": "story",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Jay had a great idea for the class picnic.",
+    "He wanted everyone to play a big relay game.",
+    "But when he stood up to speak, his knees shook.",
+    "He looked at the floor and spoke very fast.",
+    "\"What did he say?\" someone whispered.",
+    "Nobody understood, so the class chose another idea."
+   ],
+   [
+    "At home, Jay told his mom what had happened.",
+    "\"Your idea was good,\" she said, \"but a good idea needs a clear voice.\"",
+    "\"When you speak well, people can understand you, trust you, and help you.\"",
+    "\"Can I learn that?\" Jay asked.",
+    "\"Of course,\" Mom said. \"Speaking is like shooting a basketball. You get better with practice.\""
+   ],
+   [
+    "Every evening, Jay practiced for five minutes.",
+    "First, he stood in front of a mirror and held his head up.",
+    "Next, he said each sentence slowly and stopped for a breath after it.",
+    "Then he practiced in front of his family and looked at their eyes.",
+    "His dad recorded him on the phone, so Jay could hear which words were not clear."
+   ],
+   [
+    "Three weeks later, the class had to choose a name for their new fish.",
+    "Jay raised his hand and walked to the front.",
+    "His heart was still beating fast, but he took a deep breath.",
+    "He looked at his friends and spoke slowly.",
+    "\"I think we should call him Dunk, because he jumps like a basketball star!\"",
+    "Everyone laughed and clapped, and the fish became Dunk."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What lesson does the story teach?",
+    "choices": [
+     "You should speak as fast as you can so that people listen.",
+     "Only people who are never nervous can speak well in front of a class.",
+     "A class should always choose the first idea it hears.",
+     "With practice, you can learn to speak clearly and share your ideas."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "Jay practiced every evening. After that, his class understood his idea and liked it."
+   },
+   {
+    "qid": "q2",
+    "type": "sequence",
+    "difficulty": 1,
+    "prompt": "What did Jay do first when he practiced?",
+    "choices": [
+     "He stood in front of a mirror.",
+     "He spoke in front of his family.",
+     "He listened to himself on the phone.",
+     "He walked to the front of the class."
+    ],
+    "answer": 0,
+    "evidence": [
+     13
+    ],
+    "explain": "Paragraph 3 says, \"First, he stood in front of a mirror.\""
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How did Jay's way of speaking change?",
+    "choices": [
+     "At first he used a mirror, but later he used a phone.",
+     "At first he spoke fast and looked down, but later he spoke slowly and looked at people.",
+     "At first he spoke clearly and loudly, but later he became too shy to talk to his whole class.",
+     "At first he told jokes, but later he only talked about games."
+    ],
+    "answer": 1,
+    "evidence": [
+     4,
+     20
+    ],
+    "explain": "In paragraph 1 he looked at the floor and spoke fast. In paragraph 4 he looked at his friends and spoke slowly."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did the class choose another idea for the picnic?",
+    "choices": [
+     "They had already played a relay game that day.",
+     "They did not want to have a picnic at all.",
+     "They could not understand what Jay was saying.",
+     "They wanted to name their new fish first."
+    ],
+    "answer": 2,
+    "evidence": [
+     5,
+     6
+    ],
+    "explain": "Jay's idea was good, but nobody understood him because he spoke too fast."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"recorded\" in paragraph 3?",
+    "choices": [
+     "stopped",
+     "forgot",
+     "painted",
+     "took a video of"
+    ],
+    "answer": 3,
+    "evidence": [
+     16
+    ],
+    "explain": "To record someone means to save the person's voice or picture, like in a video.",
+    "target": [
+     "recorded"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "relay",
+    "forms": [
+     "relay"
+    ],
+    "pos": "noun",
+    "en": "A race where teammates take turns.",
+    "ko": "이어달리기"
+   },
+   {
+    "word": "whisper",
+    "forms": [
+     "whispered"
+    ],
+    "pos": "verb",
+    "en": "To speak in a very quiet voice.",
+    "ko": "속삭이다"
+   },
+   {
+    "word": "clear",
+    "forms": [
+     "clear"
+    ],
+    "pos": "adjective",
+    "en": "Easy to hear or understand.",
+    "ko": "분명한"
+   },
+   {
+    "word": "trust",
+    "forms": [
+     "trust"
+    ],
+    "pos": "verb",
+    "en": "To believe that someone is good and honest.",
+    "ko": "믿다"
+   },
+   {
+    "word": "mirror",
+    "forms": [
+     "mirror"
+    ],
+    "pos": "noun",
+    "en": "Glass that shows your own face.",
+    "ko": "거울"
+   },
+   {
+    "word": "record",
+    "forms": [
+     "recorded"
+    ],
+    "pos": "verb",
+    "en": "To save sound or pictures.",
+    "ko": "녹음하다, 녹화하다"
+   }
+  ],
+  "summary": "Jay has a good idea, but he speaks too fast, and nobody understands him. Every evening he practices with a mirror, slow sentences, and his family. Three weeks later, he looks at his friends, speaks slowly, and the class loves his idea.",
+  "factNotes": [
+   "창작 이야기. 연습 방법: 거울, 천천히 말하기, 눈 맞추기, 녹화 (일반 지식)"
+  ]
+ },
+ {
+  "id": "S5-G1-09",
+  "title": "Heungbu and Nolbu: The Swallow's Gift",
+  "short": "Heungbu and Nolbu",
+  "topic": "story",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Long ago in Korea, there lived two brothers named Nolbu and Heungbu.",
+    "Nolbu, the older brother, was rich but greedy.",
+    "Heungbu was poor but kind, and he had many children to feed.",
+    "When their father died, Nolbu kept all the money and sent Heungbu away."
+   ],
+   [
+    "One spring day, a baby swallow fell from its nest and broke its leg.",
+    "Heungbu gently tied the leg with a piece of cloth.",
+    "The bird got better and flew south for the winter.",
+    "The next spring, it came back and dropped a gourd seed into Heungbu's hand.",
+    "Heungbu planted the seed, and huge gourds grew on his roof.",
+    "When he and his wife cut them open, gold, rice, and silk came pouring out!"
+   ],
+   [
+    "Nolbu heard the news and felt jealous.",
+    "He wanted gold, too, so he caught a swallow and broke its leg on purpose.",
+    "Then he tied it up and waited for his seed.",
+    "The bird brought him a seed the next spring, and his gourds grew big.",
+    "But when Nolbu cut them open, goblins jumped out.",
+    "They scolded him and took away everything he had."
+   ],
+   [
+    "Nolbu sat on the ground and cried, because he had nothing left.",
+    "When Heungbu heard about it, he did not laugh.",
+    "He ran to his brother and said, \"Come and live with us.\"",
+    "Nolbu was deeply ashamed.",
+    "\"I was cruel to you, but you are kind to me,\" he said.",
+    "From that day on, Nolbu shared what he had, and the two brothers lived in peace."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What lesson does the story teach?",
+    "choices": [
+     "Kindness brings good things, but greed brings trouble.",
+     "You should plant seeds only in the spring.",
+     "Older brothers are always richer than their younger brothers.",
+     "Birds should not build nests near people's houses."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "Kind Heungbu got a gift, and greedy Nolbu lost everything."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did the swallow bring back to Heungbu?",
+    "choices": [
+     "A piece of cloth",
+     "A gourd seed",
+     "A bag of gold",
+     "A baby bird"
+    ],
+    "answer": 1,
+    "evidence": [
+     8
+    ],
+    "explain": "Paragraph 2 says the swallow dropped a gourd seed into Heungbu's hand."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How did Nolbu change by the end of the story?",
+    "choices": [
+     "He was poor and sad, but he became rich and proud.",
+     "He was afraid of birds, but he learned to love them.",
+     "He was greedy and cruel, but he became sorry and shared.",
+     "He was kind to his brother, but he became jealous of him."
+    ],
+    "answer": 2,
+    "evidence": [
+     2,
+     20,
+     22
+    ],
+    "explain": "At first Nolbu was greedy. At the end he felt ashamed and shared what he had."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did Nolbu break the swallow's leg on purpose?",
+    "choices": [
+     "He wanted to stop the bird from flying south.",
+     "He was angry that the bird had eaten his rice.",
+     "He wanted to show Heungbu how to help a bird.",
+     "He hoped the bird would bring him gold, too."
+    ],
+    "answer": 3,
+    "evidence": [
+     12,
+     13
+    ],
+    "explain": "Nolbu knew how Heungbu got his gold. He wanted the same thing to happen to him."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"greedy\" in paragraph 1?",
+    "choices": [
+     "always wanting more",
+     "easy to scare",
+     "good at singing songs",
+     "slow to wake up"
+    ],
+    "answer": 0,
+    "evidence": [
+     2
+    ],
+    "explain": "A greedy person always wants more and does not like to share.",
+    "target": [
+     "greedy"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "greedy",
+    "forms": [
+     "greedy"
+    ],
+    "pos": "adjective",
+    "en": "Always wanting more.",
+    "ko": "욕심 많은"
+   },
+   {
+    "word": "swallow",
+    "forms": [
+     "swallow"
+    ],
+    "pos": "noun",
+    "en": "A small bird with a long tail.",
+    "ko": "제비"
+   },
+   {
+    "word": "gourd",
+    "forms": [
+     "gourd",
+     "gourds"
+    ],
+    "pos": "noun",
+    "en": "A big, hard fruit that grows on a vine.",
+    "ko": "박"
+   },
+   {
+    "word": "silk",
+    "forms": [
+     "silk"
+    ],
+    "pos": "noun",
+    "en": "Smooth, shiny cloth.",
+    "ko": "비단"
+   },
+   {
+    "word": "jealous",
+    "forms": [
+     "jealous"
+    ],
+    "pos": "adjective",
+    "en": "Unhappy because someone has what you want.",
+    "ko": "질투하는"
+   },
+   {
+    "word": "goblin",
+    "forms": [
+     "goblins"
+    ],
+    "pos": "noun",
+    "en": "A magic creature in old stories.",
+    "ko": "도깨비"
+   },
+   {
+    "word": "scold",
+    "forms": [
+     "scolded"
+    ],
+    "pos": "verb",
+    "en": "To speak to someone in an angry way.",
+    "ko": "꾸짖다"
+   }
+  ],
+  "summary": "Kind Heungbu helps a baby swallow with a broken leg. The bird brings him a seed, and gold pours out of the gourds. Greedy Nolbu hurts a bird to get gold, but goblins take everything. Heungbu forgives him, and Nolbu learns to share.",
+  "factNotes": [
+   "한국 전래동화 「흥부와 놀부」 (공유 저작물) 재구성"
+  ]
+ },
+ {
   "id": "S5-G2-01",
   "title": "What Is IP? Ideas That Belong to Someone",
   "short": "What Is IP?",
@@ -848,7 +1251,7 @@
      "Pikachu is the only character in the world that is IP.",
      "IP is what people create with their minds, and laws protect it.",
      "People should build chairs instead of writing stories.",
-     "Anyone can copy a song or a story and sell it."
+     "IP means that anyone can copy a song or a story and then sell it."
     ],
     "answer": 1,
     "evidence": [],
@@ -878,7 +1281,7 @@
     "prompt": "Why does the writer talk about Pikachu in paragraph 3?",
     "choices": [
      "To explain how to win a video game",
-     "To tell readers which toys they should buy",
+     "To tell readers which toys and bags they should buy first",
      "To prove that airplanes are safe to ride",
      "To show how one piece of IP is used on many products"
     ],
@@ -917,7 +1320,7 @@
      "a big discount",
      "an OK to do something",
      "a secret recipe",
-     "a new kind of game"
+     "a new kind of game to play"
     ],
     "answer": 1,
     "evidence": [
@@ -1044,6 +1447,751 @@
   ]
  },
  {
+  "id": "S5-G2-02",
+  "title": "Inbee Park: Calm, Strong, and Golden",
+  "short": "Inbee Park",
+  "topic": "sports",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "In 1998, a Korean golfer named Se-ri Pak won a very big golf event in America.",
+    "Two days later, a nine-year-old girl in Korea picked up a golf club for the first time.",
+    "Her name was Inbee Park.",
+    "She practiced for years, and in 2008, she won the U.S. Women's Open when she was only nineteen.",
+    "At that time, she was the youngest winner ever."
+   ],
+   [
+    "Golf has a few very important events, and they are called majors.",
+    "After her first big win, Inbee waited four years for her next win on the American tour.",
+    "Many players would have given up, but she kept practicing her swing and her putting.",
+    "Putting means rolling the ball gently into the hole.",
+    "Then, in 2013, she won the first three majors of the year, which nobody had done since 1950."
+   ],
+   [
+    "In 2016, women's golf returned to the Olympics after more than one hundred years.",
+    "Inbee had a painful thumb, and she was not sure that she could play.",
+    "She went to Rio anyway and won the gold medal by five strokes.",
+    "In golf, a stroke is one hit of the ball, so the player with fewer strokes wins."
+   ],
+   [
+    "People said that Inbee almost never got angry, even after a bad shot.",
+    "In all, she won seven majors and twenty-one events on the American tour.",
+    "In 2026, the World Golf Hall of Fame chose her as a new member.",
+    "She is only the second Korean golfer to be chosen, after Se-ri Pak.",
+    "A girl who was inspired by a champion has now inspired many others."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Golf is a very easy sport that anyone can learn in two days.",
+     "Se-ri Pak won more golf events than any other player in the whole history of golf.",
+     "The Olympics have had women's golf every four years since 1900.",
+     "Inbee Park stayed calm, kept working, and became a great golf champion."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "The passage tells how Inbee Park worked through hard times and won many big events."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did Inbee Park win in Rio in 2016?",
+    "choices": [
+     "An Olympic gold medal",
+     "Her first golf club",
+     "The U.S. Women's Open",
+     "A trip to America"
+    ],
+    "answer": 0,
+    "evidence": [
+     13
+    ],
+    "explain": "Paragraph 3 says she went to Rio and won the gold medal."
+   },
+   {
+    "qid": "q3",
+    "type": "view",
+    "difficulty": 2,
+    "prompt": "What does the writer seem to admire most about Inbee Park?",
+    "choices": [
+     "She became rich and famous when she was a child.",
+     "She kept going calmly, even when things were hard.",
+     "She always played with other people on a big team.",
+     "She stopped playing as soon as her thumb hurt."
+    ],
+    "answer": 1,
+    "evidence": [
+     8,
+     13,
+     15
+    ],
+    "explain": "The writer tells how she kept practicing, played with a painful thumb, and stayed calm."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Mina and Jane finish a golf game. Mina used 70 strokes, and Jane used 75. Who wins?",
+    "choices": [
+     "Jane, because she hit the ball more times",
+     "Nobody, because the numbers are different",
+     "Mina, because she used fewer strokes",
+     "Both, because they finished the game"
+    ],
+    "answer": 2,
+    "evidence": [
+     14
+    ],
+    "explain": "In golf, the player with fewer strokes wins. 70 is fewer than 75, so Mina wins."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"inspired\" in paragraph 4?",
+    "choices": [
+     "made someone feel sleepy",
+     "took something away from",
+     "told someone to be quiet",
+     "made someone want to try"
+    ],
+    "answer": 3,
+    "evidence": [
+     19
+    ],
+    "explain": "To inspire someone means to make that person want to do something good.",
+    "target": [
+     "inspired"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "golf club",
+    "forms": [
+     "golf club"
+    ],
+    "pos": "noun",
+    "en": "The long stick used to hit a golf ball.",
+    "ko": "골프채"
+   },
+   {
+    "word": "major",
+    "forms": [
+     "majors"
+    ],
+    "pos": "noun",
+    "en": "One of the most important golf events of the year.",
+    "ko": "메이저 대회"
+   },
+   {
+    "word": "putting",
+    "forms": [
+     "putting"
+    ],
+    "pos": "noun",
+    "en": "Rolling the golf ball gently into the hole.",
+    "ko": "퍼팅"
+   },
+   {
+    "word": "stroke",
+    "forms": [
+     "stroke",
+     "strokes"
+    ],
+    "pos": "noun",
+    "en": "One hit of the ball in golf.",
+    "ko": "타(공을 한 번 치는 것)"
+   },
+   {
+    "word": "medal",
+    "forms": [
+     "medal"
+    ],
+    "pos": "noun",
+    "en": "A prize you wear around your neck.",
+    "ko": "메달"
+   },
+   {
+    "word": "champion",
+    "forms": [
+     "champion"
+    ],
+    "pos": "noun",
+    "en": "The winner of a big event.",
+    "ko": "챔피언"
+   },
+   {
+    "word": "Hall of Fame",
+    "forms": [
+     "Hall of Fame"
+    ],
+    "pos": "noun",
+    "en": "A special group of the best people in a sport.",
+    "ko": "명예의 전당"
+   }
+  ],
+  "summary": "Inbee Park began golf after Se-ri Pak's big win in 1998. She won the U.S. Women's Open at nineteen and three majors in a row in 2013. With a painful thumb, she won Olympic gold in 2016. She is known for staying calm.",
+  "factNotes": [
+   "1998 박세리 우승 이틀 뒤 골프채를 처음 잡음 (Fox News/AP)",
+   "2008 US여자오픈 19세 우승, 2021년 사소 유카가 타이 기록 → '그 당시 최연소'로 표기 (USGA)",
+   "2013 시즌 첫 메이저 3연승, 1950년 이후 처음 (NPR, Wikipedia)",
+   "2016 리우 금메달 5타 차, 엄지 부상 (LPGA, ESPN)",
+   "메이저 7승·LPGA 21승, 세계 골프 명예의 전당 한국인 2번째 (Korea Times 2026-12-08)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Two days later,",
+     "a nine-year-old girl in Korea",
+     "picked up a golf club",
+     "for the first time."
+    ],
+    "core": "A girl picked up a golf club.",
+    "easy": "It was only two days after the big win. A girl in Korea held a golf club, and she had never done that before.",
+    "ko": "이틀 뒤, 한국의 아홉 살 소녀가 처음으로 골프채를 손에 쥐었다.",
+    "tip": "nine-year-old처럼 붙임표로 이으면 '아홉 살인'이라는 뜻의 한 단어처럼 쓰여요.",
+    "choices": [
+     "A girl won a golf event in two days.",
+     "A young girl tried golf for the first time.",
+     "A girl lost her golf club."
+    ],
+    "answer": 1,
+    "sid": 2,
+    "text": "Two days later, a nine-year-old girl in Korea picked up a golf club for the first time."
+   },
+   {
+    "chunks": [
+     "A girl",
+     "who was inspired by a champion",
+     "has now inspired",
+     "many others."
+    ],
+    "core": "A girl has inspired others.",
+    "easy": "A champion once made this girl want to play golf. Now she makes many other people want to try.",
+    "ko": "한 챔피언에게서 영감을 받았던 소녀가 이제는 다른 많은 사람에게 영감을 주었다.",
+    "tip": "who부터 champion까지는 A girl을 설명하는 부분이에요.",
+    "choices": [
+     "Many champions are girls.",
+     "A champion was angry at a girl.",
+     "Someone helped her dream, and now she helps others dream."
+    ],
+    "answer": 2,
+    "sid": 19,
+    "text": "A girl who was inspired by a champion has now inspired many others."
+   }
+  ]
+ },
+ {
+  "id": "S5-G2-03",
+  "title": "Alone or Together? Two Kinds of Sports",
+  "short": "Alone or Together?",
+  "topic": "sports",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "In some sports, you play alone, and in other sports, you play with a team.",
+    "Swimming, golf, and tennis are often played alone, so they are called individual sports.",
+    "Basketball, soccer, and volleyball are team sports, because players must work together.",
+    "What can you learn from each kind?"
+   ],
+   [
+    "In an individual sport, you make every choice by yourself.",
+    "A golfer decides where to aim, and a swimmer decides when to go faster.",
+    "If you win, you know that your own hard work did it.",
+    "If you lose, you cannot blame anyone else, so you learn to be responsible.",
+    "It can feel lonely, however, because no teammate is there to help you in a hard moment."
+   ],
+   [
+    "In a team sport, you learn to share.",
+    "A basketball player may pass the ball to a friend who has a better shot.",
+    "When one player makes a mistake, the others can cheer that player up and help.",
+    "Five good players who work together can sometimes beat five stars who do not.",
+    "Still, it can be hard when teammates disagree or when you have to sit on the bench."
+   ],
+   [
+    "The two kinds of sports are not completely different.",
+    "A basketball player stands alone at the free-throw line while everyone watches.",
+    "A swimmer can join three others in a relay race, and a golfer listens to a coach.",
+    "Both kinds teach you to practice, follow rules, and respect the other side.",
+    "Many athletes try both when they are young, because each one teaches something special.",
+    "So you do not have to choose only one!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Individual and team sports teach different things, and both are good.",
+     "Team sports are always better than individual sports for young children to play.",
+     "Golf and swimming are too lonely for most young athletes.",
+     "Basketball players should never have to sit on the bench."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage tells what each kind of sport teaches and says you do not have to choose only one."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Which sport does the passage call an individual sport?",
+    "choices": [
+     "Volleyball",
+     "Golf",
+     "Soccer",
+     "Basketball"
+    ],
+    "answer": 1,
+    "evidence": [
+     2
+    ],
+    "explain": "Paragraph 1 says swimming, golf, and tennis are individual sports."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 2,
+    "prompt": "What is the main job of paragraph 4?",
+    "choices": [
+     "To tell the history of relay races",
+     "To teach readers how to shoot free throws and swim relays",
+     "To show what the two kinds of sports have in common",
+     "To prove that individual sports are harder"
+    ],
+    "answer": 2,
+    "evidence": [
+     15,
+     18
+    ],
+    "explain": "Paragraph 4 begins by saying the two kinds are not completely different. Then it shows how they are alike."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "How is a free throw a little like an individual sport?",
+    "choices": [
+     "The player can choose to use a tennis ball.",
+     "The player must swim before taking the shot.",
+     "The whole team holds the ball at the same time.",
+     "The player has to make the shot without any help."
+    ],
+    "answer": 3,
+    "evidence": [
+     16
+    ],
+    "explain": "At the free-throw line, the player stands alone, just like an athlete in an individual sport."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"disagree\" in paragraph 3?",
+    "choices": [
+     "have different ideas",
+     "run very fast",
+     "win a big game",
+     "become very good friends"
+    ],
+    "answer": 0,
+    "evidence": [
+     14
+    ],
+    "explain": "To disagree means to have a different idea from someone else.",
+    "target": [
+     "disagree"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "individual",
+    "forms": [
+     "individual"
+    ],
+    "pos": "adjective",
+    "en": "For one person.",
+    "ko": "개인의"
+   },
+   {
+    "word": "aim",
+    "forms": [
+     "aim"
+    ],
+    "pos": "verb",
+    "en": "To point at the place you want to hit.",
+    "ko": "겨냥하다"
+   },
+   {
+    "word": "responsible",
+    "forms": [
+     "responsible"
+    ],
+    "pos": "adjective",
+    "en": "Taking care of your own choices and jobs.",
+    "ko": "책임감 있는"
+   },
+   {
+    "word": "teammate",
+    "forms": [
+     "teammate",
+     "teammates"
+    ],
+    "pos": "noun",
+    "en": "A person on the same team.",
+    "ko": "팀 동료"
+   },
+   {
+    "word": "bench",
+    "forms": [
+     "bench"
+    ],
+    "pos": "noun",
+    "en": "The seat where players wait during a game.",
+    "ko": "벤치"
+   },
+   {
+    "word": "relay",
+    "forms": [
+     "relay"
+    ],
+    "pos": "noun",
+    "en": "A race where teammates take turns.",
+    "ko": "이어달리기, 계주"
+   },
+   {
+    "word": "respect",
+    "forms": [
+     "respect"
+    ],
+    "pos": "verb",
+    "en": "To treat someone as important.",
+    "ko": "존중하다"
+   }
+  ],
+  "summary": "In individual sports, you make every choice and learn to be responsible. In team sports, you learn to share and help. Both can be hard sometimes. They also have things in common, like practice, rules, and respect. You can enjoy both kinds.",
+  "factNotes": [
+   "개인·단체 종목 비교 (일반 지식). 우열을 정하지 않음"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "If you lose,",
+     "you cannot blame anyone else,",
+     "so you learn",
+     "to be responsible."
+    ],
+    "core": "You learn to be responsible.",
+    "easy": "When you lose, it is not another person's fault. So you learn to take care of your own choices.",
+    "ko": "지더라도 다른 사람을 탓할 수 없기 때문에 책임지는 법을 배운다.",
+    "tip": "so 앞은 이유, 뒤는 결과예요.",
+    "choices": [
+     "You should blame your coach.",
+     "When you play alone, you learn to take responsibility.",
+     "Losing means you must stop playing."
+    ],
+    "answer": 1,
+    "sid": 8,
+    "text": "If you lose, you cannot blame anyone else, so you learn to be responsible."
+   },
+   {
+    "chunks": [
+     "Five good players",
+     "who work together",
+     "can sometimes beat",
+     "five stars",
+     "who do not."
+    ],
+    "core": "Five good players can beat five stars.",
+    "easy": "Good players who help each other can win against star players who do not help each other.",
+    "ko": "함께 힘을 합치는 좋은 선수 다섯 명이 그러지 않는 스타 선수 다섯 명을 때로는 이길 수 있다.",
+    "tip": "who do not 뒤에는 work together가 숨어 있어요.",
+    "choices": [
+     "Star players always win.",
+     "Five players are not enough for a team.",
+     "Good teamwork can sometimes beat star players."
+    ],
+    "answer": 2,
+    "sid": 13,
+    "text": "Five good players who work together can sometimes beat five stars who do not."
+   }
+  ]
+ },
+ {
+  "id": "S5-G2-04",
+  "title": "Socrates: The Man Who Asked Questions",
+  "short": "Socrates",
+  "topic": "people",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "About 2,400 years ago, a man with bare feet walked around the busy market of Athens, in Greece.",
+    "His name was Socrates, and he was a philosopher.",
+    "A philosopher is a person who thinks deeply about big questions, such as \"What is fair?\" and \"What is a good life?\"",
+    "The word comes from Greek, and it means \"someone who loves wisdom.\""
+   ],
+   [
+    "Socrates did not write any books.",
+    "Instead, he asked people questions.",
+    "He might ask a soldier, \"What is courage?\"",
+    "The soldier might say, \"Courage means never running away.\"",
+    "Then Socrates would ask, \"What if running away is the only way to save your friends?\"",
+    "Soon the soldier would have to stop and think again."
+   ],
+   [
+    "One day, people heard a surprising message from a holy place called Delphi.",
+    "It said that nobody was wiser than Socrates.",
+    "Socrates was puzzled, because he did not think that he knew very much.",
+    "So he talked with many people who were famous for being wise.",
+    "He found that they often thought they knew things that they did not really know.",
+    "Socrates decided that he was wiser in just one small way: he knew that he did not know."
+   ],
+   [
+    "Some people were annoyed by all his questions, but many young people loved to listen to him.",
+    "One of them, Plato, wrote down conversations with Socrates, so we can still read about him today.",
+    "Teachers still use his way of asking questions, which is called the Socratic method.",
+    "The next time someone tells you something, try asking, \"How do we know that?\"",
+    "That is how a philosopher begins!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Socrates was a soldier who never ran away from a fight.",
+     "Socrates helped people think by asking questions, and we still learn from him.",
+     "Socrates wrote many famous books about Athens, and people still read them at school.",
+     "Socrates sold wise answers to people in the busy market."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage tells how Socrates used questions to help people think, and how teachers still do it."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "How can we still read about Socrates today?",
+    "choices": [
+     "He wrote a book about his own life.",
+     "A soldier drew pictures of him.",
+     "Plato wrote down conversations with him.",
+     "People in Delphi kept the letters he wrote."
+    ],
+    "answer": 2,
+    "evidence": [
+     18
+    ],
+    "explain": "Paragraph 4 says Plato wrote down conversations with Socrates."
+   },
+   {
+    "qid": "q3",
+    "type": "summary",
+    "difficulty": 3,
+    "prompt": "Which sentence is the BEST summary of paragraph 3?",
+    "choices": [
+     "Delphi was a holy place that sent messages to people in Greece.",
+     "Socrates met many famous people and became friends with them.",
+     "Socrates was sure that he knew more than everyone else in Athens.",
+     "Socrates learned that knowing what you do not know is a kind of wisdom."
+    ],
+    "answer": 3,
+    "evidence": [
+     16,
+     15
+    ],
+    "explain": "The whole paragraph leads to one idea: Socrates was wise because he knew what he did not know."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did Socrates ask the soldier about saving his friends?",
+    "choices": [
+     "To help him see that his first answer was not always right",
+     "To find out how many friends the soldier had in the army then",
+     "To teach him the fastest way to run from danger",
+     "To ask him to come and fight for the city"
+    ],
+    "answer": 0,
+    "evidence": [
+     9,
+     10
+    ],
+    "explain": "The new question made the soldier stop and think again about his first answer."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"puzzled\" in paragraph 3?",
+    "choices": [
+     "very proud",
+     "confused",
+     "angry",
+     "tired"
+    ],
+    "answer": 1,
+    "evidence": [
+     13
+    ],
+    "explain": "Puzzled means confused because you do not understand something.",
+    "target": [
+     "puzzled"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "philosopher",
+    "forms": [
+     "philosopher"
+    ],
+    "pos": "noun",
+    "en": "A person who thinks deeply about big questions.",
+    "ko": "철학자"
+   },
+   {
+    "word": "wisdom",
+    "forms": [
+     "wisdom"
+    ],
+    "pos": "noun",
+    "en": "Good understanding of life.",
+    "ko": "지혜"
+   },
+   {
+    "word": "courage",
+    "forms": [
+     "courage"
+    ],
+    "pos": "noun",
+    "en": "Being brave.",
+    "ko": "용기"
+   },
+   {
+    "word": "holy",
+    "forms": [
+     "holy"
+    ],
+    "pos": "adjective",
+    "en": "Special because of a god or a religion.",
+    "ko": "신성한"
+   },
+   {
+    "word": "puzzled",
+    "forms": [
+     "puzzled"
+    ],
+    "pos": "adjective",
+    "en": "Confused.",
+    "ko": "어리둥절한"
+   },
+   {
+    "word": "annoyed",
+    "forms": [
+     "annoyed"
+    ],
+    "pos": "adjective",
+    "en": "A little angry.",
+    "ko": "짜증 난"
+   },
+   {
+    "word": "conversation",
+    "forms": [
+     "conversations"
+    ],
+    "pos": "noun",
+    "en": "A talk between people.",
+    "ko": "대화"
+   }
+  ],
+  "summary": "Socrates was a philosopher in Athens about 2,400 years ago. He wrote no books but asked people questions to make them think. He believed that he was wise only because he knew what he did not know. Plato wrote about him, and teachers still use his method.",
+  "factNotes": [
+   "저서 없음, 플라톤 등의 기록으로 전해짐 (National Geographic, SEP)",
+   "델포이 신탁 (The Conversation)",
+   "맨발 (SEP)",
+   "병사와의 대화는 플라톤 「라케스」의 용기 논의를 바탕으로 한 가상 예시이므로 might로 표기",
+   "재판과 죽음은 제외 (Ed 확정)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "He found",
+     "that they often thought",
+     "they knew things",
+     "that they did not really know."
+    ],
+    "core": "He found something.",
+    "easy": "He learned that these people believed they knew a lot. But they did not really know those things.",
+    "ko": "그는 그들이 실제로는 모르는 것을 안다고 생각하는 경우가 많다는 것을 알게 되었다.",
+    "tip": "that이 두 번 나와요. 첫 번째는 '~라는 것을', 두 번째는 things를 설명해요.",
+    "choices": [
+     "The people knew everything.",
+     "He did not talk to anyone.",
+     "The people thought they knew things, but they really did not."
+    ],
+    "answer": 2,
+    "sid": 15,
+    "text": "He found that they often thought they knew things that they did not really know."
+   },
+   {
+    "chunks": [
+     "One of them, Plato,",
+     "wrote down conversations with Socrates,",
+     "so we can still read about him",
+     "today."
+    ],
+    "core": "Plato wrote down conversations.",
+    "easy": "Plato was a young person who listened to Socrates. He wrote things down, and that is why we can read about Socrates now.",
+    "ko": "그들 중 한 명인 플라톤이 소크라테스와의 대화를 적어 두었기 때문에 우리는 오늘날에도 그에 대해 읽을 수 있다.",
+    "tip": "쉼표 사이의 Plato는 One of them이 누구인지 알려 줘요.",
+    "choices": [
+     "We know about Socrates because Plato wrote things down.",
+     "Socrates wrote about Plato.",
+     "Plato could not read."
+    ],
+    "answer": 0,
+    "sid": 18,
+    "text": "One of them, Plato, wrote down conversations with Socrates, so we can still read about him today."
+   }
+  ]
+ },
+ {
   "id": "S5-G2-06",
   "title": "UNICEF: Helping Every Child",
   "short": "UNICEF",
@@ -1096,7 +2244,7 @@
      "UNICEF sells milk and blankets to rich countries.",
      "UNICEF was started to build tall buildings in Korea.",
      "UNICEF helps children everywhere, and people who got help can help others.",
-     "UNICEF works only in countries that are at war today."
+     "UNICEF works only in countries that are at war, and it leaves when the war ends."
     ],
     "answer": 2,
     "evidence": [],
@@ -1110,7 +2258,7 @@
     "choices": [
      "Toys, books, and balls",
      "Cars, phones, and ships",
-     "Tents, pipes, and coins",
+     "Tents, water pipes, and coins",
      "Milk, blankets, and clothes"
     ],
     "answer": 3,
@@ -1165,7 +2313,7 @@
      "very famous",
      "very rich",
      "usual, not special",
-     "angry and loud"
+     "angry and very loud"
     ],
     "answer": 2,
     "evidence": [
@@ -1295,6 +2443,263 @@
   ]
  },
  {
+  "id": "S5-G3-02",
+  "title": "Should We Have Zoos? Two Opinions",
+  "short": "Should We Have Zoos?",
+  "topic": "nature",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Mr. Han's class read about zoos, and then he asked everyone to write an opinion.",
+    "An opinion is what a person thinks, and a strong opinion always needs good reasons.",
+    "Two students, Hana and Daniel, gave very different answers."
+   ],
+   [
+    "\"I think we should keep zoos,\" Hana wrote.",
+    "\"First, zoos protect animals that are in danger of disappearing forever.",
+    "In 1985, only nine California condors were left in the wild, so zoos raised baby condors and set many of them free.",
+    "By 2016, there were 276 condors flying in the wild.",
+    "Second, many children live in cities and will never visit Africa or the Arctic.",
+    "When they see a real elephant, they start to care about elephants and want to protect them.\""
+   ],
+   [
+    "\"I think we should close zoos,\" Daniel wrote.",
+    "\"First, wild animals need a lot of space, and even a big zoo is tiny compared with their real home.",
+    "Some zoo animals walk back and forth all day or pull out their own hair, which can be a sign of stress.",
+    "Second, animals did not choose to live there, and it is not fair to keep them only so that people can look at them.",
+    "We can learn about animals from films and books, and we can protect the forests and oceans where they live.\""
+   ],
+   [
+    "Mr. Han read both opinions aloud and said that each one was strong.",
+    "\"Notice that both writers care about animals, but they disagree about the best way to help them,\" he said.",
+    "Then the class talked about ideas in the middle, such as zoos with much bigger spaces or parks that only take in hurt animals.",
+    "Nobody had to win, because the goal was to listen and think.",
+    "What is your opinion, and what are your two best reasons?"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "How to raise a baby condor at home or at school",
+     "Why every zoo in the world was closed in 2016",
+     "Two different opinions about zoos and the reasons for each one",
+     "A class trip to see elephants and other wild animals in Africa and the Arctic"
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "Hana wants to keep zoos, and Daniel wants to close them. Each gives reasons."
+   },
+   {
+    "qid": "q2",
+    "type": "proof",
+    "difficulty": 3,
+    "prompt": "Which sentence BEST supports the idea that zoos can save animals in danger?",
+    "choices": [
+     "\"Second, many children live in cities and will never visit Africa or the Arctic.\"",
+     "\"Nobody had to win, because the goal was to listen and think.\"",
+     "\"An opinion is what a person thinks, and a strong opinion always needs good reasons.\"",
+     "\"By 2016, there were 276 condors flying in the wild.\""
+    ],
+    "answer": 3,
+    "evidence": [
+     7,
+     6
+    ],
+    "explain": "The number of condors grew from nine to 276 with help from zoos. That shows zoos can save animals."
+   },
+   {
+    "qid": "q3",
+    "type": "view",
+    "difficulty": 3,
+    "prompt": "What do Hana and Daniel both believe?",
+    "choices": [
+     "Animals matter, and people should help them.",
+     "All zoos should be closed as soon as possible.",
+     "Children should never see an elephant in real life.",
+     "Books are the only good way to learn about animals."
+    ],
+    "answer": 0,
+    "evidence": [
+     16
+    ],
+    "explain": "Mr. Han says both writers care about animals. They only disagree about the best way to help."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Which new reason would fit best in Daniel's opinion?",
+    "choices": [
+     "Zoo doctors can help animals that are sick.",
+     "Zoo animals cannot travel far, as they would in the wild.",
+     "Many families enjoy a fun day together at the zoo.",
+     "Zoos teach visitors the names of many rare animals."
+    ],
+    "answer": 1,
+    "evidence": [
+     11,
+     13
+    ],
+    "explain": "Daniel says wild animals need a lot of space. The other three reasons are good points for zoos."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"stress\" in paragraph 3?",
+    "choices": [
+     "a kind of food",
+     "a long sleep in the winter",
+     "a worried, uneasy feeling",
+     "a happy song"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "Stress is a worried or uneasy feeling.",
+    "target": [
+     "stress"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "opinion",
+    "forms": [
+     "opinion",
+     "opinions"
+    ],
+    "pos": "noun",
+    "en": "What a person thinks about something.",
+    "ko": "의견"
+   },
+   {
+    "word": "reason",
+    "forms": [
+     "reasons"
+    ],
+    "pos": "noun",
+    "en": "Why someone thinks or does something.",
+    "ko": "이유"
+   },
+   {
+    "word": "condor",
+    "forms": [
+     "condors"
+    ],
+    "pos": "noun",
+    "en": "A very large bird.",
+    "ko": "콘도르(큰 새)"
+   },
+   {
+    "word": "disappear",
+    "forms": [
+     "disappearing"
+    ],
+    "pos": "verb",
+    "en": "To be gone.",
+    "ko": "사라지다"
+   },
+   {
+    "word": "Arctic",
+    "forms": [
+     "Arctic"
+    ],
+    "pos": "noun",
+    "en": "The very cold area at the top of the world.",
+    "ko": "북극"
+   },
+   {
+    "word": "compared with",
+    "forms": [
+     "compared with"
+    ],
+    "pos": "phrase",
+    "en": "Looking at how two things are different.",
+    "ko": "~와 비교하면"
+   },
+   {
+    "word": "stress",
+    "forms": [
+     "stress"
+    ],
+    "pos": "noun",
+    "en": "A worried, uneasy feeling.",
+    "ko": "스트레스"
+   },
+   {
+    "word": "aloud",
+    "forms": [
+     "aloud"
+    ],
+    "pos": "adverb",
+    "en": "In a voice others can hear.",
+    "ko": "소리 내어"
+   }
+  ],
+  "summary": "Two students write opinions about zoos. Hana says zoos save animals in danger and help children care about them. Daniel says wild animals need space and did not choose to live in zoos. Their teacher says both care about animals and that listening matters.",
+  "factNotes": [
+   "캘리포니아 콘도르 1985년 야생 9마리 → 2016년 야생 276마리 (ProCon)",
+   "갇힌 동물의 반복 행동·털 뽑기 (The Week)",
+   "찬반 어느 쪽도 결론 내리지 않음"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Some zoo animals",
+     "walk back and forth all day",
+     "or pull out their own hair,",
+     "which can be a sign of stress."
+    ],
+    "core": "Some zoo animals walk back and forth.",
+    "easy": "Some animals keep walking the same way or pull their hair. This can show that they feel worried.",
+    "ko": "어떤 동물원 동물들은 하루 종일 왔다 갔다 하거나 자기 털을 뽑는데, 이것은 스트레스의 신호일 수 있다.",
+    "tip": "which는 앞에서 말한 행동 전체를 가리켜요.",
+    "choices": [
+     "These actions can show that an animal feels stress.",
+     "Zoo animals like long walks.",
+     "All zoo animals have no hair."
+    ],
+    "answer": 0,
+    "sid": 12,
+    "text": "Some zoo animals walk back and forth all day or pull out their own hair, which can be a sign of stress."
+   },
+   {
+    "chunks": [
+     "Notice",
+     "that both writers care about animals,",
+     "but they disagree",
+     "about the best way to help them,",
+     "he said."
+    ],
+    "core": "Both writers care about animals.",
+    "easy": "The two writers both love animals. They just have different ideas about how to help.",
+    "ko": "두 글쓴이 모두 동물을 아끼지만, 동물을 돕는 가장 좋은 방법에 대해서는 생각이 다르다는 점에 주목해 보라고 그가 말했다.",
+    "tip": "but 앞은 같은 점, 뒤는 다른 점이에요.",
+    "choices": [
+     "Only one writer likes animals.",
+     "The writers agree about everything.",
+     "The writers share one goal but have different ideas."
+    ],
+    "answer": 2,
+    "sid": 16,
+    "text": "\"Notice that both writers care about animals, but they disagree about the best way to help them,\" he said."
+   }
+  ]
+ },
+ {
   "id": "S5-G3-04",
   "title": "How One Attack Became World War I",
   "short": "World War I",
@@ -1344,7 +2749,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "World War I was a short war that ended before Christmas.",
-     "Italy started World War I because it wanted to change sides.",
+     "Italy started World War I because it wanted to change sides and rule all of Europe.",
      "Soldiers in World War I liked living in long, muddy trenches.",
      "Alliances turned one attack into a huge war, and the peace afterward was weak."
     ],
@@ -1365,7 +2770,8 @@
     ],
     "answer": 0,
     "evidence": [
-     8
+     8,
+     9
     ],
     "explain": "This sentence shows friends joining to help friends. The others tell about a visit, the trenches, and the end."
    },
@@ -1377,7 +2783,7 @@
     "choices": [
      "To explain that people in Europe enjoyed playing games",
      "To show that one country's trouble could quickly pull in the others",
-     "To tell readers that the countries were all the same size",
+     "To tell readers that all of the countries in Europe were the same size",
      "To prove that the alliances kept everybody safe"
     ],
     "answer": 1,
@@ -1414,7 +2820,7 @@
     "choices": [
      "forgot",
      "won",
-     "refused",
+     "stayed away from",
      "announced"
     ],
     "answer": 3,
@@ -1577,13 +2983,13 @@
    [
     "The war soon spread much farther than the first one had.",
     "Germany, Italy, and Japan fought on one side, and Britain, the Soviet Union, the United States, and many others fought on the other.",
-    "Japan had already taken over Korea in 1910, and many Koreans were forced to work or fight for Japan.",
-    "Hitler's government also killed millions of Jewish people, a terrible crime that we remember today as the Holocaust.",
+    "Korea was under Japan's rule at that time, so many Koreans had to work or fight for Japan.",
+    "Hitler's government treated Jewish people terribly, and millions of them lost their lives.",
     "Tens of millions of people died in the war, and most of them were not even soldiers."
    ],
    [
     "In May 1945, Germany gave up, and the fighting in Europe ended.",
-    "In August, after two atomic bombs destroyed the cities of Hiroshima and Nagasaki, Japan gave up, too.",
+    "In August, after terrible bombs destroyed two of its cities, Japan gave up, too.",
     "Koreans celebrate August 15 every year, because on that day their country was freed from Japan's rule.",
     "But people everywhere were tired, hungry, and sad, and they asked how they could stop such a war from happening again."
    ],
@@ -1638,7 +3044,7 @@
      "It is finished, so nobody needs to think about it now.",
      "It can be made only by the leaders of big countries.",
      "It still needs work, and everyone's small actions can help.",
-     "It is impossible, so people should stop trying to make it."
+     "It is impossible, so people should stop trying so hard to make it."
     ],
     "answer": 2,
     "evidence": [
@@ -1653,7 +3059,7 @@
     "difficulty": 3,
     "prompt": "Why did some winning countries help Germany and Japan rebuild?",
     "choices": [
-     "They wanted to say sorry for winning the war.",
+     "They wanted to say sorry to them for winning the long war.",
      "They had too much food and money left at home.",
      "They wanted to start the same war one more time.",
      "They hoped that help would make the peace last longer."
@@ -1716,22 +3122,22 @@
     "ko": "증오에 찬"
    },
    {
-    "word": "Holocaust",
+    "word": "punish",
     "forms": [
-     "Holocaust"
+     "punishing"
     ],
-    "pos": "noun",
-    "en": "The killing of millions of Jewish people by Hitler's government.",
-    "ko": "홀로코스트(유대인 대학살)"
+    "pos": "verb",
+    "en": "To make someone suffer for doing something wrong.",
+    "ko": "벌주다"
    },
    {
-    "word": "atomic bomb",
+    "word": "partner",
     "forms": [
-     "atomic bombs"
+     "partners"
     ],
     "pos": "noun",
-    "en": "A very powerful bomb.",
-    "ko": "원자 폭탄"
+    "en": "Someone you work together with.",
+    "ko": "협력자, 짝"
    },
    {
     "word": "rule",
@@ -1764,7 +3170,7 @@
   "summary": "After World War I, Hitler took power in Germany, and in 1939 a second world war began. Tens of millions of people died before it ended in 1945, and Korea became free from Japan. Countries then started the United Nations to solve problems by talking.",
   "factNotes": [
    "1933 히틀러 집권, 1939-09 폴란드 침공 (일반 지식)",
-   "홀로코스트 유대인 약 600만 명 희생 → 본문은 millions로만 표기",
+   "홀로코스트·원자 폭탄은 용어 없이 아동 수준으로 완화 (2026-12-25 Ed 요청)",
    "1945-05 독일 항복, 1945-08-15 한국 광복 (일반 지식)",
    "1945-10-24 유엔 창설, 원회원국 51개국 (일반 지식)"
   ],
@@ -1867,7 +3273,7 @@
      "New York is a small, quiet town.",
      "The Statue of Liberty is in France.",
      "New York is a busy, famous city with a big statue, tall buildings, and a giant park.",
-     "Central Park is full of skyscrapers."
+     "New York is a quiet, sleepy town where families go to rest and there are no tall buildings."
     ],
     "answer": 2,
     "evidence": [],
@@ -1899,11 +3305,12 @@
      "Build skyscrapers",
      "Jog",
      "Ride bikes",
-     "Skate in winter"
+     "Skate on ice in winter"
     ],
     "answer": 0,
     "evidence": [
-     18
+     18,
+     19
     ],
     "explain": "Paragraph 4 says people jog, ride bikes, have picnics, and skate. They do not build skyscrapers there."
    },
@@ -1913,14 +3320,15 @@
     "difficulty": 3,
     "prompt": "Why was the Statue of Liberty a sign of hope for families arriving by ship?",
     "choices": [
-     "Because it gave them free food",
-     "Because it was the first thing they saw as they came to start a new life",
+     "Because it gave free food to every family that came by ship",
+     "Because it welcomed them as they came to start a new life",
      "Because it was made of gold",
      "Because it could talk"
     ],
     "answer": 1,
     "evidence": [
-     6,
+     8,
+     9,
      10
     ],
     "explain": "Ships pass the statue when they arrive. For families starting a new life, seeing it meant hope and freedom."
@@ -2068,7 +3476,7 @@
     "choices": [
      "The Golden Gate Bridge, its history, and its famous color",
      "How to paint a house orange",
-     "Why San Francisco has so much fog",
+     "Why San Francisco has so much fog in summer and what it looks like",
      "How ships travel in the ocean"
     ],
     "answer": 0,
@@ -2224,6 +3632,205 @@
   "note": "2026-12-15 코 파기 지문으로 교체되어 예비 보관"
  },
  {
+  "id": "S5-P1-03",
+  "title": "Nora's Falling Bridge",
+  "short": "Nora's Falling Bridge",
+  "topic": "story",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Nora's class was making bridges out of wooden sticks.",
+    "Each bridge had to hold three heavy books.",
+    "Nora worked all week and painted her bridge bright yellow.",
+    "On Friday, she put the first book on it, and it held.",
+    "Then she added the second book, and crack!",
+    "The bridge broke in the middle, and sticks flew across the table."
+   ],
+   [
+    "Nora's cheeks turned hot.",
+    "She wanted to hide the pieces in the trash.",
+    "\"I am bad at this,\" she whispered.",
+    "Her teacher, Mr. Park, sat down and picked up a broken stick.",
+    "\"A broken bridge is not something to be ashamed of,\" he said.",
+    "\"It is telling you a secret. Where did it break first?\""
+   ],
+   [
+    "Nora looked closely at the pieces.",
+    "The sides were fine, but the middle had only one thin row of sticks.",
+    "She drew the break in her notebook and wrote, \"Make the middle stronger.\"",
+    "Then she looked at a picture of a real bridge and saw many triangles.",
+    "On her second try, she added triangles, and the bridge held two books before it bent.",
+    "She wrote that down, too, and tried again."
+   ],
+   [
+    "On Monday, her third bridge held all three books.",
+    "The class clapped, and a boy named Sam looked at his own broken bridge.",
+    "\"Mine fell down,\" he said quietly.",
+    "Nora smiled and gave him a pencil.",
+    "\"Great! Let's find out what it is telling you,\" she said."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What lesson does the story teach?",
+    "choices": [
+     "You should paint a bridge before you test it.",
+     "It is better to work alone than with a teacher.",
+     "Failing is not shameful, because you can learn from it.",
+     "If something breaks, you should throw it away before others see it."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "Nora's first bridge broke, but she learned why. That helped her build a better one."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Where did Nora's first bridge break?",
+    "choices": [
+     "On the left side",
+     "At the very top",
+     "Under the table",
+     "In the middle"
+    ],
+    "answer": 3,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 1 says the bridge broke in the middle."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How did Nora's feelings about her broken bridge change?",
+    "choices": [
+     "First she wanted to hide it, but then she wanted to learn from it.",
+     "First she was proud of it, but then she wanted to sell it.",
+     "First she laughed at it, but then she got angry with Sam.",
+     "First she liked the color, but then she wanted a blue one."
+    ],
+    "answer": 0,
+    "evidence": [
+     8,
+     15,
+     23
+    ],
+    "explain": "At first Nora wanted to hide the pieces. Later she studied the break and even helped Sam do the same."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did Nora give Sam a pencil at the end?",
+    "choices": [
+     "So he could use it as a stick for his bridge",
+     "So he could draw or write what went wrong",
+     "So he could give it back to Mr. Park",
+     "So he could paint his bridge bright yellow"
+    ],
+    "answer": 1,
+    "evidence": [
+     15,
+     22,
+     23
+    ],
+    "explain": "Nora had drawn and written about her own bridge. She wanted Sam to learn in the same way."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"ashamed\" in paragraph 2?",
+    "choices": [
+     "very sleepy",
+     "full of energy",
+     "feeling bad about yourself",
+     "ready to laugh at a good joke"
+    ],
+    "answer": 2,
+    "evidence": [
+     11
+    ],
+    "explain": "Ashamed means feeling bad about something you did.",
+    "target": [
+     "ashamed"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "whisper",
+    "forms": [
+     "whispered"
+    ],
+    "pos": "verb",
+    "en": "To speak in a very quiet voice.",
+    "ko": "속삭이다"
+   },
+   {
+    "word": "ashamed",
+    "forms": [
+     "ashamed"
+    ],
+    "pos": "adjective",
+    "en": "Feeling bad about something you did.",
+    "ko": "부끄러운, 창피한"
+   },
+   {
+    "word": "secret",
+    "forms": [
+     "secret"
+    ],
+    "pos": "noun",
+    "en": "Something that only a few people know.",
+    "ko": "비밀"
+   },
+   {
+    "word": "triangle",
+    "forms": [
+     "triangles"
+    ],
+    "pos": "noun",
+    "en": "A shape with three sides.",
+    "ko": "삼각형"
+   },
+   {
+    "word": "bend",
+    "forms": [
+     "bent"
+    ],
+    "pos": "verb",
+    "en": "To stop being straight.",
+    "ko": "휘다"
+   },
+   {
+    "word": "row",
+    "forms": [
+     "row"
+    ],
+    "pos": "noun",
+    "en": "A line of things.",
+    "ko": "줄"
+   }
+  ],
+  "summary": "Nora's stick bridge breaks, and she wants to hide it. Her teacher says the broken bridge is telling her a secret. She studies the break, adds triangles, and tries again. Her third bridge holds three books, and she helps Sam learn from his mistake, too.",
+  "factNotes": [
+   "창작 이야기. 삼각형 구조가 튼튼함 (일반 지식)"
+  ]
+ },
+ {
   "id": "S5-P2-02",
   "title": "Nvidia: The Chips That Help AI Think",
   "short": "Nvidia's AI Chips",
@@ -2266,7 +3873,7 @@
      "Jensen Huang was born in California.",
      "CPUs are always better than GPUs.",
      "Nvidia's chips, first made for games, became important for training AI.",
-     "Video games are the only use for computer chips."
+     "Nvidia's chips are used only for video games, and scientists do not need them."
     ],
     "answer": 2,
     "evidence": [],
@@ -2280,7 +3887,7 @@
     "choices": [
      "Great power unit",
      "Graphics processing unit",
-     "Game playing unit",
+     "Great picture-drawing unit",
      "General program unit"
     ],
     "answer": 1,
@@ -2312,7 +3919,7 @@
     "difficulty": 3,
     "prompt": "Why are GPUs good for both games and AI?",
     "choices": [
-     "Both need only one very smart worker.",
+     "Both need only one very smart worker who does one job at a time.",
      "Both were invented in 2012.",
      "Both work without electricity.",
      "Both need many small math problems solved at the same time."
@@ -2331,7 +3938,7 @@
     "prompt": "Which can replace the word \"recognize\" in paragraph 3?",
     "choices": [
      "paint",
-     "hide",
+     "carry away",
      "identify",
      "sell"
     ],
@@ -2529,7 +4136,7 @@
     "choices": [
      "How magnets push and pull, and how Earth acts like a giant magnet",
      "How to build a compass at home",
-     "Why scrapyards collect old cars",
+     "Why scrapyards collect old cars and how workers lift them with giant cranes",
      "How hikers find their way in the forest"
     ],
     "answer": 0,
@@ -2578,7 +4185,7 @@
     "choices": [
      "The car would float in the air.",
      "The car would drop, because the magnet needs electricity to keep pulling.",
-     "The magnet would pull even harder.",
+     "The magnet would pull even harder, because it does not need electricity to work.",
      "The crane would point north like a compass."
     ],
     "answer": 1,
@@ -2596,7 +4203,7 @@
     "choices": [
      "lets go of",
      "grabs",
-     "paints",
+     "paints with care",
      "weighs"
     ],
     "answer": 0,
@@ -2736,6 +4343,265 @@
     ],
     "answer": 1,
     "text": "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet."
+   }
+  ]
+ },
+ {
+  "id": "S5-P3-03",
+  "title": "The Wrong Turn in Sarajevo",
+  "short": "The Wrong Turn",
+  "topic": "history",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "June 28, 1914, was a sunny Sunday in Sarajevo, a city in Bosnia.",
+    "Crowds lined the streets to see Franz Ferdinand, the prince who would someday rule the empire of Austria-Hungary.",
+    "He rode beside his wife, Sophie, in an open car, and everyone had been told which streets they would take.",
+    "However, not everyone was happy, because some people in Bosnia did not want the empire to rule them."
+   ],
+   [
+    "A small group of young men had come with a dangerous plan to attack the prince.",
+    "As the cars drove along the river, one of them threw a bomb.",
+    "It bounced off the prince's car and exploded near the car behind, so several people were hurt.",
+    "Franz Ferdinand was not hurt, and he went on to the city hall, where he complained angrily about the welcome.",
+    "It seemed that the plan had failed."
+   ],
+   [
+    "After the speeches, the prince wanted to visit the hurt people in the hospital before he left the city.",
+    "The plan for the drive was changed, but nobody told the drivers about it.",
+    "The first car turned right at the old corner, and the prince's car followed.",
+    "\"This is the wrong way!\" a general shouted, and the driver stopped the car to turn around.",
+    "By chance, it stopped just a few steps away from Gavrilo Princip, a nineteen-year-old from the same group.",
+    "Princip fired two shots, and both the prince and his wife died."
+   ],
+   [
+    "The news raced across Europe.",
+    "Austria-Hungary blamed Serbia, and exactly one month later, it declared war.",
+    "Historians still talk about that wrong turn and ask what would have happened if someone had told the drivers.",
+    "However, the countries of Europe already feared one another, so the wrong turn was only a spark that fell on dry grass.",
+    "Big events often have more than one cause, and small mistakes can matter more than anyone expects."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Sarajevo was a sunny city where many princes liked to live.",
+     "After a failed attack, a wrong turn led to a shooting that helped start a war.",
+     "Drivers in 1914 did not know how to use the streets of Sarajevo.",
+     "Franz Ferdinand visited a hospital in Sarajevo and made friends with all the people there."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage follows one day in Sarajevo and shows how it helped start a war."
+   },
+   {
+    "qid": "q2",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "Which of these happened first?",
+    "choices": [
+     "The prince's car took a wrong turn.",
+     "The prince complained at the city hall.",
+     "A bomb bounced off the prince's car.",
+     "Austria-Hungary declared war."
+    ],
+    "answer": 2,
+    "evidence": [
+     6,
+     7
+    ],
+    "explain": "The bomb came first. Then the prince went to the city hall, and later the car took a wrong turn."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer compare the wrong turn to a spark on dry grass?",
+    "choices": [
+     "To explain that a real fire burned the city that day",
+     "To tell readers that the weather was hot and dry",
+     "To prove that the driver wanted to start the war",
+     "To show that Europe was already close to war"
+    ],
+    "answer": 3,
+    "evidence": [
+     19,
+     20
+    ],
+    "explain": "Dry grass burns easily. Europe was already full of fear, so one small event was enough."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did the driver of the prince's car go the wrong way?",
+    "choices": [
+     "He followed the first car, and no one had told them about the new plan.",
+     "He wanted to show the prince a more beautiful street.",
+     "He was afraid of the people who were in the hospital.",
+     "He could not see the road because of the heavy rain."
+    ],
+    "answer": 0,
+    "evidence": [
+     11,
+     12
+    ],
+    "explain": "The plan had changed, but nobody told the drivers. The prince's car followed the first car."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "What does the phrase \"by chance\" mean in paragraph 3?",
+    "choices": [
+     "very slowly",
+     "without anyone planning it",
+     "after a long and loud fight",
+     "because of a rule"
+    ],
+    "answer": 1,
+    "evidence": [
+     14
+    ],
+    "explain": "By chance means it happened without a plan.",
+    "target": [
+     "By chance"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "empire",
+    "forms": [
+     "empire"
+    ],
+    "pos": "noun",
+    "en": "A group of lands ruled by one ruler.",
+    "ko": "제국"
+   },
+   {
+    "word": "crowd",
+    "forms": [
+     "Crowds"
+    ],
+    "pos": "noun",
+    "en": "A large group of people.",
+    "ko": "군중"
+   },
+   {
+    "word": "explode",
+    "forms": [
+     "exploded"
+    ],
+    "pos": "verb",
+    "en": "To burst with a loud noise.",
+    "ko": "폭발하다"
+   },
+   {
+    "word": "complain",
+    "forms": [
+     "complained"
+    ],
+    "pos": "verb",
+    "en": "To say that you are unhappy about something.",
+    "ko": "불평하다"
+   },
+   {
+    "word": "general",
+    "forms": [
+     "general"
+    ],
+    "pos": "noun",
+    "en": "A very important army officer.",
+    "ko": "장군"
+   },
+   {
+    "word": "historian",
+    "forms": [
+     "Historians"
+    ],
+    "pos": "noun",
+    "en": "A person who studies the past.",
+    "ko": "역사학자"
+   },
+   {
+    "word": "cause",
+    "forms": [
+     "cause"
+    ],
+    "pos": "noun",
+    "en": "The reason why something happens.",
+    "ko": "원인"
+   },
+   {
+    "word": "spark",
+    "forms": [
+     "spark"
+    ],
+    "pos": "noun",
+    "en": "A tiny bit of fire.",
+    "ko": "불꽃, 불씨"
+   }
+  ],
+  "summary": "On June 28, 1914, a bomb missed Prince Franz Ferdinand in Sarajevo. Later, his car took a wrong turn because nobody had told the drivers about a new plan. It stopped near Gavrilo Princip, who shot him. One month later, war began in Europe.",
+  "factNotes": [
+   "1914-06-28, 폭탄이 차에 맞고 튕김 (Open University, OUP Blog, History Hit)",
+   "병원 방문 계획 변경이 운전사에게 전달되지 않음 (NPR, History.com, Open University)",
+   "프린치프 19세 (History Hit)",
+   "1914-07-28 세르비아에 선전포고 (일반 지식)",
+   "프린치프의 카페 일화는 출처마다 달라 제외"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "The plan for the drive",
+     "was changed,",
+     "but nobody told the drivers",
+     "about it."
+    ],
+    "core": "The plan was changed.",
+    "easy": "People made a new plan for the drive. But the drivers did not hear about it.",
+    "ko": "이동 계획이 바뀌었지만, 아무도 운전사들에게 그 사실을 말해 주지 않았다.",
+    "tip": "it은 앞에 나온 '계획이 바뀐 일'을 가리켜요.",
+    "choices": [
+     "The drivers made a new plan.",
+     "Everyone knew about the new plan.",
+     "The drivers did not know that the plan had changed."
+    ],
+    "answer": 2,
+    "sid": 11,
+    "text": "The plan for the drive was changed, but nobody told the drivers about it."
+   },
+   {
+    "chunks": [
+     "Historians still talk about",
+     "that wrong turn",
+     "and ask what would have happened",
+     "if someone had told the drivers."
+    ],
+    "core": "Historians talk about that wrong turn.",
+    "easy": "People who study history still wonder about it. If the drivers had known, things might have been different.",
+    "ko": "역사학자들은 지금도 그 잘못 든 길에 대해 이야기하며, 누군가 운전사들에게 말해 주었다면 어떻게 되었을지 묻는다.",
+    "tip": "if someone had told는 실제로는 일어나지 않은 일을 상상하는 말이에요.",
+    "choices": [
+     "Historians wonder how things would be different if the drivers had known.",
+     "Historians told the drivers where to go.",
+     "Historians have forgotten the wrong turn."
+    ],
+    "answer": 0,
+    "sid": 18,
+    "text": "Historians still talk about that wrong turn and ask what would have happened if someone had told the drivers."
    }
   ]
  }
