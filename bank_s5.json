@@ -1,0 +1,2742 @@
+[
+ {
+  "id": "S5-G1-01",
+  "title": "Eli's First Day at Big School",
+  "short": "First Day of School",
+  "topic": "story",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Eli woke up before his alarm, because today was his first day of elementary school.",
+    "He had already packed his new backpack the night before.",
+    "In it were a pencil case, a notebook, and a pair of indoor shoes.",
+    "In kindergarten, his teacher had always packed his things for him.",
+    "\"Now it is your job,\" Dad said with a smile."
+   ],
+   [
+    "At school, many things were different.",
+    "Eli had his own desk with his name on it.",
+    "A timetable on the wall showed a new subject for each class.",
+    "A bell rang when class began, and it rang again when class ended.",
+    "Between classes, there was a short break to drink water or use the bathroom.",
+    "There was no nap time, and there were more rules to remember."
+   ],
+   [
+    "In the second class, the teacher explained what to do on a worksheet.",
+    "Eli did not understand, and his stomach felt tight.",
+    "He looked around, but everyone else was already writing.",
+    "Then he remembered Dad's advice: \"Asking is not a mistake.\"",
+    "Slowly, he raised his hand and said, \"Could you explain that again, please?\"",
+    "The teacher smiled, and three other children looked happy, too.",
+    "They had not understood it, either!"
+   ],
+   [
+    "At lunch, a girl named Yuna sat next to him.",
+    "\"Thank you for asking,\" she said. \"I was too shy to do it.\"",
+    "The two of them talked about basketball and laughed all through lunch.",
+    "On the way home, Dad asked how his day had been.",
+    "\"School has more rules, but I can do more things by myself,\" Eli said."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the story?",
+    "choices": [
+     "Elementary school is the same as kindergarten in every way.",
+     "Starting school brings changes, but asking for help makes it easier.",
+     "A new backpack is the most important thing on the first day.",
+     "Children should stay quiet when they do not understand something."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "Eli meets many changes at school. When he asks for help, the day gets better."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "When did the bell ring at Eli's school?",
+    "choices": [
+     "When it was time for a nap",
+     "When a student raised a hand",
+     "When class began and when it ended",
+     "When Dad came to pick up Eli"
+    ],
+    "answer": 2,
+    "evidence": [
+     9
+    ],
+    "explain": "Paragraph 2 says a bell rang when class began and again when class ended."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 2,
+    "prompt": "Why does the writer tell us about kindergarten in paragraph 1?",
+    "choices": [
+     "To show that Eli liked kindergarten more than school",
+     "To explain how Eli met his new friend Yuna",
+     "To describe the toys that Eli used to play with",
+     "To show that Eli must now do more things by himself"
+    ],
+    "answer": 3,
+    "evidence": [
+     4,
+     5
+    ],
+    "explain": "His teacher used to pack for him. Now it is Eli's job. The writer shows this change."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did three other children look happy when Eli asked his question?",
+    "choices": [
+     "They also needed the teacher to explain it again.",
+     "They wanted the class to end a little earlier.",
+     "They had already finished the whole worksheet.",
+     "They knew that Eli would share his lunch."
+    ],
+    "answer": 0,
+    "evidence": [
+     17,
+     18
+    ],
+    "explain": "The passage says they had not understood it, either. Eli's question helped them, too."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"advice\" in paragraph 3?",
+    "choices": [
+     "a loud warning bell",
+     "helpful words about what to do",
+     "a long list of rules",
+     "a funny story about school"
+    ],
+    "answer": 1,
+    "evidence": [
+     15
+    ],
+    "explain": "Advice is something helpful that a person tells you to do.",
+    "target": [
+     "advice"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "elementary school",
+    "forms": [
+     "elementary school"
+    ],
+    "pos": "noun",
+    "en": "The school children go to after kindergarten.",
+    "ko": "초등학교"
+   },
+   {
+    "word": "timetable",
+    "forms": [
+     "timetable"
+    ],
+    "pos": "noun",
+    "en": "A chart that shows when each class happens.",
+    "ko": "시간표"
+   },
+   {
+    "word": "subject",
+    "forms": [
+     "subject"
+    ],
+    "pos": "noun",
+    "en": "Something you study at school, like math or art.",
+    "ko": "과목"
+   },
+   {
+    "word": "worksheet",
+    "forms": [
+     "worksheet"
+    ],
+    "pos": "noun",
+    "en": "A paper with questions to answer in class.",
+    "ko": "학습지"
+   },
+   {
+    "word": "advice",
+    "forms": [
+     "advice"
+    ],
+    "pos": "noun",
+    "en": "Helpful words about what to do.",
+    "ko": "조언"
+   },
+   {
+    "word": "shy",
+    "forms": [
+     "shy"
+    ],
+    "pos": "adjective",
+    "en": "Nervous about talking to other people.",
+    "ko": "수줍은"
+   }
+  ],
+  "summary": "Eli starts elementary school and finds many changes. He packs his own bag, follows a timetable, and hears a bell for each class. When he does not understand a worksheet, he asks for help. His question helps other children, too, and he makes a new friend.",
+  "factNotes": [
+   "창작 이야기. 특정 학교 이름 없음 (Ed 승인 방향)"
+  ]
+ },
+ {
+  "id": "S5-G1-02",
+  "title": "The Clock Inside Your Body",
+  "short": "Your Body Clock",
+  "topic": "science",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Do you have a clock in your body?",
+    "You cannot see it or hear it, but scientists say you do.",
+    "It is a tiny part of your brain, and it is called your body clock.",
+    "It tells you when to feel awake and when to feel sleepy."
+   ],
+   [
+    "Your body clock follows light and habits.",
+    "In the morning, bright light tells it that the day has begun.",
+    "In the evening, when it gets dark, your brain makes something called melatonin.",
+    "Melatonin is like a quiet message that says, \"It is time to sleep.\"",
+    "If you go to bed at the same time each night, the message comes on time.",
+    "Then you can fall asleep quickly and wake up feeling fresh."
+   ],
+   [
+    "But what happens if your bedtime keeps changing?",
+    "Imagine that you sleep at nine one night and at midnight the next.",
+    "Your body clock gets confused, like a player who does not know when the game starts.",
+    "The next day, you may feel tired, grumpy, or unable to listen in class."
+   ],
+   [
+    "How much sleep do children need?",
+    "Doctors say that children from six to twelve need nine to twelve hours a night.",
+    "Enough sleep helps you pay attention, remember things, and stay in a good mood.",
+    "To help your body clock, choose a bedtime and keep it on weekends, too.",
+    "Turn off bright screens an hour before bed, and make the room dark.",
+    "In the morning, open the curtains and let the sunshine in.",
+    "Your body clock will thank you with a great day!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Children should never sleep for more than nine hours.",
+     "Every bedroom needs a big clock on the wall.",
+     "Going to bed at regular times helps your body clock and your day.",
+     "Your body clock works only when you are at school."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains the body clock and why regular, long sleep makes your day better."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What tells your body clock that the day has begun?",
+    "choices": [
+     "A loud alarm",
+     "A big breakfast",
+     "A warm bath",
+     "Bright light"
+    ],
+    "answer": 3,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says bright light in the morning tells your body clock that the day has begun."
+   },
+   {
+    "qid": "q3",
+    "type": "summary",
+    "difficulty": 2,
+    "prompt": "Which sentence is the BEST summary of paragraph 3?",
+    "choices": [
+     "Changing bedtimes confuse your body clock and can make the next day hard.",
+     "Some children go to bed at nine o'clock, and others go at midnight.",
+     "A basketball player should always know what time the game will start.",
+     "Children who feel grumpy should go home early from their school."
+    ],
+    "answer": 0,
+    "evidence": [
+     13,
+     14
+    ],
+    "explain": "The whole paragraph is about what happens when your bedtime keeps changing."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why is it a good idea to turn off bright screens before bed?",
+    "choices": [
+     "Because screens make the bedroom too cold for sleeping",
+     "Because bright light can make your body clock think it is still day",
+     "Because screens use up all of the melatonin in the room",
+     "Because your body clock is afraid of loud sounds at night"
+    ],
+    "answer": 1,
+    "evidence": [
+     6,
+     7,
+     19
+    ],
+    "explain": "Bright light tells your body clock it is day. Darkness helps your brain make melatonin."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"grumpy\" in paragraph 3?",
+    "choices": [
+     "full of energy",
+     "very hungry",
+     "in a bad mood",
+     "proud of yourself"
+    ],
+    "answer": 2,
+    "evidence": [
+     14
+    ],
+    "explain": "Grumpy means easily upset or in a bad mood.",
+    "target": [
+     "grumpy"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "body clock",
+    "forms": [
+     "body clock"
+    ],
+    "pos": "noun",
+    "en": "The part of your brain that tells you when to sleep and wake.",
+    "ko": "생체 시계"
+   },
+   {
+    "word": "melatonin",
+    "forms": [
+     "melatonin"
+    ],
+    "pos": "noun",
+    "en": "Something your brain makes in the dark that helps you feel sleepy.",
+    "ko": "멜라토닌(잠이 오게 하는 물질)"
+   },
+   {
+    "word": "habit",
+    "forms": [
+     "habits"
+    ],
+    "pos": "noun",
+    "en": "Something you do again and again.",
+    "ko": "습관"
+   },
+   {
+    "word": "confused",
+    "forms": [
+     "confused"
+    ],
+    "pos": "adjective",
+    "en": "Not sure what is happening.",
+    "ko": "혼란스러운"
+   },
+   {
+    "word": "grumpy",
+    "forms": [
+     "grumpy"
+    ],
+    "pos": "adjective",
+    "en": "In a bad mood.",
+    "ko": "짜증이 난"
+   },
+   {
+    "word": "attention",
+    "forms": [
+     "attention"
+    ],
+    "pos": "noun",
+    "en": "Careful listening or watching.",
+    "ko": "집중, 주의"
+   }
+  ],
+  "summary": "Your brain has a body clock that follows light and habits. A regular bedtime helps it send the sleep message on time. Changing bedtimes confuse it and make you tired. Children from six to twelve need nine to twelve hours of sleep each night.",
+  "factNotes": [
+   "AASM 권장: 6~12세 9~12시간 (PMC5078711, CDC)",
+   "충분한 수면은 집중·기억·감정 조절과 연관 (AASM)",
+   "멜라토닌·빛과 생체 시계 (일반 지식)"
+  ]
+ },
+ {
+  "id": "S5-G1-03",
+  "title": "The Boy Who Loved Bugs: How Pokémon Began",
+  "short": "How Pokémon Began",
+  "topic": "people",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Long ago in Japan, a boy named Satoshi Tajiri loved bugs.",
+    "He explored the fields near his home and looked for new insects.",
+    "He liked to collect them and trade them with his friends.",
+    "As his town grew, there were fewer green places for bugs to live.",
+    "Satoshi never forgot how exciting it was to find a new one."
+   ],
+   [
+    "When Satoshi grew up, he made video games.",
+    "One day, he thought about two Game Boys joined by a cable.",
+    "He imagined little bugs crawling from one machine to the other.",
+    "That gave him a wonderful idea for a game about collecting creatures.",
+    "His team worked on it for about six years, and they almost ran out of money.",
+    "On February 27, 1996, the first Pokémon games finally came out in Japan."
+   ],
+   [
+    "The name Pokémon is short for \"Pocket Monsters.\"",
+    "The first games had 151 different Pokémon to collect.",
+    "Players could not find all of them in one game, so they traded with friends.",
+    "Soon Pokémon jumped out of the game and into other things.",
+    "There were cards, comic books, and a cartoon about a boy and his partner, Pikachu.",
+    "In 2016, a phone game called Pokémon GO sent people outside to look for Pokémon."
+   ],
+   [
+    "In 2026, Pokémon turned thirty years old.",
+    "In the same year, a theme park called PokéPark Kanto opened in Tokyo.",
+    "Visitors can walk through a forest and look for Pokémon there.",
+    "All of this began with one boy who loved bugs.",
+    "So think about what you love, because it might become a big idea one day!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Satoshi Tajiri became famous for selling insects in Tokyo.",
+     "Pokémon GO is the oldest Pokémon game in the world.",
+     "It is dangerous to collect bugs near your own home.",
+     "A boy's love of bugs grew into Pokémon, which is loved around the world."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "The passage tells how Satoshi's hobby became a game and then many other things."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What is the name Pokémon short for?",
+    "choices": [
+     "Pocket Monsters",
+     "Park Monsters",
+     "Pocket Money",
+     "Poke and Move"
+    ],
+    "answer": 0,
+    "evidence": [
+     12
+    ],
+    "explain": "Paragraph 3 says the name Pokémon is short for \"Pocket Monsters.\""
+   },
+   {
+    "qid": "q3",
+    "type": "view",
+    "difficulty": 2,
+    "prompt": "What does the writer think about the things children love?",
+    "choices": [
+     "They are fun, but children should give them up later.",
+     "They can grow into something big and important one day.",
+     "They are good only if they earn money right away.",
+     "They should always be about animals or insects."
+    ],
+    "answer": 1,
+    "evidence": [
+     21,
+     22
+    ],
+    "explain": "The writer says to think about what you love, because it might become a big idea."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "How was the first Pokémon game like Satoshi's hobby as a boy?",
+    "choices": [
+     "Players had to run through real fields to win.",
+     "Players could play only when it was dark outside.",
+     "Players collected creatures and traded them with friends.",
+     "Players took care of real insects at home."
+    ],
+    "answer": 2,
+    "evidence": [
+     3,
+     14,
+     9
+    ],
+    "explain": "Satoshi collected and traded bugs. Players collected and traded Pokémon in the same way."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"joined\" in paragraph 2?",
+    "choices": [
+     "broken",
+     "painted",
+     "hidden",
+     "connected"
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "Joined means connected or put together.",
+    "target": [
+     "joined"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "insect",
+    "forms": [
+     "insects"
+    ],
+    "pos": "noun",
+    "en": "A small animal with six legs, like an ant or a beetle.",
+    "ko": "곤충"
+   },
+   {
+    "word": "trade",
+    "forms": [
+     "trade",
+     "traded"
+    ],
+    "pos": "verb",
+    "en": "To give something and get something else back.",
+    "ko": "교환하다"
+   },
+   {
+    "word": "cable",
+    "forms": [
+     "cable"
+    ],
+    "pos": "noun",
+    "en": "A thick wire that connects machines.",
+    "ko": "케이블, 연결선"
+   },
+   {
+    "word": "creature",
+    "forms": [
+     "creatures"
+    ],
+    "pos": "noun",
+    "en": "A living thing, real or make-believe.",
+    "ko": "생물, 생명체"
+   },
+   {
+    "word": "partner",
+    "forms": [
+     "partner"
+    ],
+    "pos": "noun",
+    "en": "Someone who works or plays together with you.",
+    "ko": "짝, 동료"
+   },
+   {
+    "word": "theme park",
+    "forms": [
+     "theme park"
+    ],
+    "pos": "noun",
+    "en": "A big park with rides and shows about one idea.",
+    "ko": "테마파크"
+   }
+  ],
+  "summary": "Satoshi Tajiri loved collecting and trading bugs as a boy in Japan. He turned that joy into a game, and the first Pokémon games came out in 1996. Pokémon spread to cards, comics, cartoons, and phones. In 2026, it turned thirty and got its own park.",
+  "factNotes": [
+   "1996-02-27 레드·그린 일본 발매, 개발 약 6년 (Smithsonian, SCMP)",
+   "곤충 채집·친구와 교환 (SCMP Young Post)",
+   "통신 케이블 일화 (Wikipedia, Kotaku)",
+   "1세대 151종 (Apple App Store Japan 기사)",
+   "PokéPark KANTO 2026-02-05 개장 (Jiji/Tuoi Tre)"
+  ]
+ },
+ {
+  "id": "S5-G1-04",
+  "title": "Owen and the Broken Cup",
+  "short": "Owen and the Truth",
+  "topic": "story",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Owen was playing with his ball in the living room, even though it was not allowed.",
+    "The ball hit Mom's blue cup, and the cup broke.",
+    "When Mom came in, Owen said quickly, \"The cat did it!\"",
+    "Mom looked at the cat, who was asleep on a chair in another room.",
+    "She did not shout, but she looked sad."
+   ],
+   [
+    "That night, Dad read him an old story about a shepherd boy.",
+    "The boy shouted \"Wolf!\" again and again, just for fun.",
+    "Each time, the villagers ran to help, but there was no wolf.",
+    "Then one day, a real wolf came.",
+    "The boy shouted as loudly as he could, but nobody believed him."
+   ],
+   [
+    "\"Trust is like a tall tower of blocks,\" Dad said.",
+    "\"It takes a long time to build, but one lie can knock it down.\"",
+    "Owen thought about Mom's sad face.",
+    "He went to her and told her the truth.",
+    "\"Thank you for being brave,\" Mom said, and she hugged him."
+   ],
+   [
+    "The next day, Owen had a question.",
+    "\"Grandma gave me a sweater I don't like,\" he said. \"Should I tell her?\"",
+    "Dad explained that some people tell a small lie to be kind, and it is called a white lie.",
+    "\"But you can often be kind and honest at the same time,\" he said.",
+    "Owen thought for a while and then called Grandma.",
+    "\"Thank you for thinking of me, Grandma,\" he said, and he really meant it."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What lesson does the story teach?",
+    "choices": [
+     "Telling the truth builds trust, even when it is hard to do.",
+     "Cats should not be allowed to sleep on the chairs.",
+     "It is fine to tell a lie if nobody gets angry.",
+     "You should never play with a ball at any time."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "Owen learns that lies break trust, and that telling the truth is brave."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What does Dad say trust is like?",
+    "choices": [
+     "A warm sweater",
+     "A tall tower of blocks",
+     "A real wolf",
+     "A blue cup"
+    ],
+    "answer": 1,
+    "evidence": [
+     11
+    ],
+    "explain": "In paragraph 3, Dad says trust is like a tall tower of blocks."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How did Owen change from paragraph 1 to paragraph 3?",
+    "choices": [
+     "He was angry at the cat, but then he played with it.",
+     "He was afraid of wolves, but then he felt brave.",
+     "He hid the truth at first, but then he told it bravely.",
+     "He liked the blue cup at first, but then he broke it."
+    ],
+    "answer": 2,
+    "evidence": [
+     3,
+     14,
+     15
+    ],
+    "explain": "First Owen blamed the cat. Later he told Mom the truth, and she called him brave."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did nobody believe the shepherd boy when the real wolf came?",
+    "choices": [
+     "Because the villagers had never seen a wolf before",
+     "Because the boy's voice was much too quiet to hear",
+     "Because the villagers were too far away to help him",
+     "Because he had tricked them many times before"
+    ],
+    "answer": 3,
+    "evidence": [
+     7,
+     8,
+     10
+    ],
+    "explain": "The boy had shouted \"Wolf!\" for fun many times, so the villagers stopped trusting him."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"honest\" in paragraph 4?",
+    "choices": [
+     "telling the truth",
+     "very quiet",
+     "easily scared",
+     "full of jokes"
+    ],
+    "answer": 0,
+    "evidence": [
+     19
+    ],
+    "explain": "Honest means telling the truth.",
+    "target": [
+     "honest"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "allowed",
+    "forms": [
+     "allowed"
+    ],
+    "pos": "adjective",
+    "en": "If something is allowed, you may do it.",
+    "ko": "허락된"
+   },
+   {
+    "word": "shepherd",
+    "forms": [
+     "shepherd"
+    ],
+    "pos": "noun",
+    "en": "A person who takes care of sheep.",
+    "ko": "양치기"
+   },
+   {
+    "word": "villager",
+    "forms": [
+     "villagers"
+    ],
+    "pos": "noun",
+    "en": "A person who lives in a village.",
+    "ko": "마을 사람"
+   },
+   {
+    "word": "trust",
+    "forms": [
+     "trust"
+    ],
+    "pos": "noun",
+    "en": "Believing that someone is honest and good.",
+    "ko": "신뢰"
+   },
+   {
+    "word": "honest",
+    "forms": [
+     "honest"
+    ],
+    "pos": "adjective",
+    "en": "Telling the truth.",
+    "ko": "정직한"
+   },
+   {
+    "word": "white lie",
+    "forms": [
+     "white lie"
+    ],
+    "pos": "noun",
+    "en": "A small lie told to be kind.",
+    "ko": "선의의 거짓말"
+   }
+  ],
+  "summary": "Owen breaks Mom's cup and blames the cat. Dad reads him the story of the boy who cried wolf and says trust is like a tower of blocks. Owen tells Mom the truth. Later, he learns that people can be kind and honest together.",
+  "factNotes": [
+   "창작 이야기. 이솝 우화 「양치기 소년」 요소 사용 (공유 저작물)",
+   "white lie는 정답을 정하지 않고 생각할 거리로 제시"
+  ]
+ },
+ {
+  "id": "S5-G2-01",
+  "title": "What Is IP? Ideas That Belong to Someone",
+  "short": "What Is IP?",
+  "topic": "other",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "If you build a chair, it is easy to see that the chair belongs to you.",
+    "But what if you make up a song, a story, or a funny cartoon character?",
+    "You cannot put a story in a box, yet it can still belong to you.",
+    "The things people create with their minds are called intellectual property, or IP for short."
+   ],
+   [
+    "Laws protect IP so that other people cannot simply copy it and sell it.",
+    "A copyright protects stories, songs, and pictures.",
+    "A trademark protects names and signs, so you know who really made a product.",
+    "A patent protects new inventions, such as a better kind of battery.",
+    "These rules are important because making something new takes time, money, and hard work.",
+    "If anyone could copy it for free, fewer people might want to create new things."
+   ],
+   [
+    "Pokémon is one of the most famous examples of IP in the world.",
+    "Pikachu began as a small character in a video game.",
+    "Today, Pikachu also appears on cards, T-shirts, lunch boxes, and even airplanes.",
+    "A bag company cannot just put Pikachu on its bags because it wants to.",
+    "It must first get permission, called a license, and it usually pays money for it.",
+    "In this way, one good character can earn money in many different places."
+   ],
+   [
+    "You create things, too, every time you draw a picture or write a story.",
+    "If a friend copied your drawing and said, \"I made this,\" how would you feel?",
+    "That is why it is fair to ask before you use someone else's work.",
+    "When you do use it, always say who made it.",
+    "Respecting other people's work helps everyone keep on creating."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Pikachu is the only character in the world that is IP.",
+     "IP is what people create with their minds, and laws protect it.",
+     "People should build chairs instead of writing stories.",
+     "Anyone can copy a song or a story and sell it."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage explains what IP is, how laws protect it, and why that is fair."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What protects a new invention, like a better battery?",
+    "choices": [
+     "A copyright",
+     "A trademark",
+     "A patent",
+     "A lunch box"
+    ],
+    "answer": 2,
+    "evidence": [
+     8
+    ],
+    "explain": "Paragraph 2 says a patent protects new inventions."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 2,
+    "prompt": "Why does the writer talk about Pikachu in paragraph 3?",
+    "choices": [
+     "To explain how to win a video game",
+     "To tell readers which toys they should buy",
+     "To prove that airplanes are safe to ride",
+     "To show how one piece of IP is used on many products"
+    ],
+    "answer": 3,
+    "evidence": [
+     11,
+     13,
+     16
+    ],
+    "explain": "Pikachu is an example. It shows how one character can be used in many places."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "A shop sells bags with Pikachu on them, but it never asked anyone. What did the shop do wrong?",
+    "choices": [
+     "It used someone's IP without getting a license.",
+     "It sold bags that were too small for children.",
+     "It invented a new battery without a patent.",
+     "It forgot to draw Pikachu in the right color."
+    ],
+    "answer": 0,
+    "evidence": [
+     14,
+     15
+    ],
+    "explain": "The passage says a company must first get permission, called a license."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"permission\" in paragraph 3?",
+    "choices": [
+     "a big discount",
+     "an OK to do something",
+     "a secret recipe",
+     "a new kind of game"
+    ],
+    "answer": 1,
+    "evidence": [
+     15
+    ],
+    "explain": "Permission means someone says you may do something.",
+    "target": [
+     "permission"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "intellectual property",
+    "forms": [
+     "intellectual property"
+    ],
+    "pos": "noun",
+    "en": "Things people create with their minds, like stories and inventions.",
+    "ko": "지식재산(IP)"
+   },
+   {
+    "word": "copyright",
+    "forms": [
+     "copyright"
+    ],
+    "pos": "noun",
+    "en": "A law that protects stories, songs, and pictures.",
+    "ko": "저작권"
+   },
+   {
+    "word": "trademark",
+    "forms": [
+     "trademark"
+    ],
+    "pos": "noun",
+    "en": "A protected name or sign of a company.",
+    "ko": "상표"
+   },
+   {
+    "word": "patent",
+    "forms": [
+     "patent"
+    ],
+    "pos": "noun",
+    "en": "A law that protects a new invention.",
+    "ko": "특허"
+   },
+   {
+    "word": "license",
+    "forms": [
+     "license"
+    ],
+    "pos": "noun",
+    "en": "Permission to use someone's IP.",
+    "ko": "사용 허락, 라이선스"
+   },
+   {
+    "word": "character",
+    "forms": [
+     "character"
+    ],
+    "pos": "noun",
+    "en": "A person or creature in a story or game.",
+    "ko": "캐릭터, 등장인물"
+   },
+   {
+    "word": "respect",
+    "forms": [
+     "Respecting"
+    ],
+    "pos": "verb",
+    "en": "To treat someone or something as important.",
+    "ko": "존중하다"
+   }
+  ],
+  "summary": "Intellectual property, or IP, is what people create with their minds. Copyrights, trademarks, and patents protect it. Pikachu is IP, so companies need a license to use it. We should ask before using other people's work and say who made it.",
+  "factNotes": [
+   "저작권·상표·특허 구분 (일반 지식)",
+   "포켓몬 캐릭터 상품·항공기 도장 (일반 지식)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "If anyone could copy it",
+     "for free,",
+     "fewer people",
+     "might want to create",
+     "new things."
+    ],
+    "core": "Fewer people might create new things.",
+    "easy": "When copying is free, people do not want to work hard on new things.",
+    "ko": "누구나 공짜로 베낄 수 있다면, 새로운 것을 만들고 싶어 하는 사람이 줄어들지도 모른다.",
+    "tip": "If로 시작하는 앞부분은 '만약 ~라면'이라는 상상이에요.",
+    "choices": [
+     "If copying were free, fewer people might make new things.",
+     "Everyone should copy things for free.",
+     "New things are always free to buy."
+    ],
+    "answer": 0,
+    "sid": 10,
+    "text": "If anyone could copy it for free, fewer people might want to create new things."
+   },
+   {
+    "chunks": [
+     "It must first get permission,",
+     "called a license,",
+     "and it usually pays money",
+     "for it."
+    ],
+    "core": "It must get permission.",
+    "easy": "The company has to ask first. The permission is called a license, and it often costs money.",
+    "ko": "그 회사는 먼저 라이선스라고 하는 허락을 받아야 하고, 보통 그 대가로 돈을 낸다.",
+    "tip": "쉼표 사이의 called a license는 permission을 다시 설명해 줘요.",
+    "choices": [
+     "A license is a kind of bag.",
+     "The company needs permission and usually pays for it.",
+     "The company never has to pay."
+    ],
+    "answer": 1,
+    "sid": 15,
+    "text": "It must first get permission, called a license, and it usually pays money for it."
+   }
+  ]
+ },
+ {
+  "id": "S5-G2-06",
+  "title": "UNICEF: Helping Every Child",
+  "short": "UNICEF",
+  "topic": "history",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "In 1946, World War II was over, but life was still very hard for many children.",
+    "In many countries, homes and schools were broken, and there was not enough food or medicine.",
+    "So the United Nations started a new group to help children, and it was called UNICEF.",
+    "UNICEF wanted to help every child, no matter which side their country had been on."
+   ],
+   [
+    "Korean children needed help, too.",
+    "When the Korean War began in 1950, many families lost their homes and had little to eat.",
+    "UNICEF sent milk, blankets, and clothes to Korea.",
+    "For more than forty years, it helped Korean children grow up healthy.",
+    "Then, in 1994, something special happened.",
+    "Korea stopped being a country that received this help and became a country that gives it."
+   ],
+   [
+    "Today, UNICEF works in more than 190 countries and areas.",
+    "Its workers bring vaccines, which protect children from dangerous diseases.",
+    "They help build wells and pipes so that families can drink clean water.",
+    "They also set up tents as schools when an earthquake or a war closes the real ones.",
+    "In 1965, UNICEF won the Nobel Peace Prize for its important work."
+   ],
+   [
+    "UNICEF's money comes from gifts, both from governments and from ordinary people.",
+    "Even children can help by saving coins or telling others about its work.",
+    "UNICEF also says that every child has rights, such as the right to learn, to play, and to be safe.",
+    "A child who received a cup of milk long ago may now be a grandparent who helps others.",
+    "That is how kindness travels from one person to another, and from one country to the next."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "UNICEF sells milk and blankets to rich countries.",
+     "UNICEF was started to build tall buildings in Korea.",
+     "UNICEF helps children everywhere, and people who got help can help others.",
+     "UNICEF works only in countries that are at war today."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage tells how UNICEF helps children, and how Korea now helps others, too."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did UNICEF send to Korea after the war began?",
+    "choices": [
+     "Toys, books, and balls",
+     "Cars, phones, and ships",
+     "Tents, pipes, and coins",
+     "Milk, blankets, and clothes"
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "Paragraph 2 says UNICEF sent milk, blankets, and clothes to Korea."
+   },
+   {
+    "qid": "q3",
+    "type": "summary",
+    "difficulty": 2,
+    "prompt": "Which sentence is the BEST summary of paragraph 2?",
+    "choices": [
+     "UNICEF helped Korean children, and later Korea began to help others.",
+     "The Korean War began in 1950, and many families lost their homes.",
+     "UNICEF sent blankets because Korean winters were cold and long.",
+     "Korea has always been a country that gives help to other countries."
+    ],
+    "answer": 0,
+    "evidence": [
+     7,
+     8,
+     10
+    ],
+    "explain": "The best summary has both parts: Korea got help first, and then it began to give help."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did UNICEF help children from both sides of the war?",
+    "choices": [
+     "Because both sides had paid it the same amount of money",
+     "Because it believed that all children need care, wherever they live",
+     "Because it did not know which countries had been in the war",
+     "Because the children on both sides went to the same school"
+    ],
+    "answer": 1,
+    "evidence": [
+     4,
+     18
+    ],
+    "explain": "UNICEF wanted to help every child, no matter which side their country had been on."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"ordinary\" in paragraph 4?",
+    "choices": [
+     "very famous",
+     "very rich",
+     "usual, not special",
+     "angry and loud"
+    ],
+    "answer": 2,
+    "evidence": [
+     16
+    ],
+    "explain": "Ordinary means usual or normal, like most people.",
+    "target": [
+     "ordinary"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "United Nations",
+    "forms": [
+     "United Nations"
+    ],
+    "pos": "noun",
+    "en": "A group of countries that work together for peace.",
+    "ko": "유엔(국제연합)"
+   },
+   {
+    "word": "blanket",
+    "forms": [
+     "blankets"
+    ],
+    "pos": "noun",
+    "en": "A warm cover for a bed.",
+    "ko": "담요"
+   },
+   {
+    "word": "vaccine",
+    "forms": [
+     "vaccines"
+    ],
+    "pos": "noun",
+    "en": "Medicine that keeps you from getting a disease.",
+    "ko": "백신, 예방 주사"
+   },
+   {
+    "word": "disease",
+    "forms": [
+     "diseases"
+    ],
+    "pos": "noun",
+    "en": "A sickness.",
+    "ko": "질병"
+   },
+   {
+    "word": "well",
+    "forms": [
+     "wells"
+    ],
+    "pos": "noun",
+    "en": "A deep hole in the ground for getting water.",
+    "ko": "우물"
+   },
+   {
+    "word": "government",
+    "forms": [
+     "governments"
+    ],
+    "pos": "noun",
+    "en": "The group of people who run a country.",
+    "ko": "정부"
+   },
+   {
+    "word": "right",
+    "forms": [
+     "rights",
+     "right"
+    ],
+    "pos": "noun",
+    "en": "Something every person should be allowed to have or do.",
+    "ko": "권리"
+   }
+  ],
+  "summary": "The United Nations started UNICEF in 1946 to help children after World War II. It sent milk and blankets to Korea during the Korean War. In 1994, Korea became a country that gives help. UNICEF brings vaccines, clean water, and schools to children around the world.",
+  "factNotes": [
+   "1946-12-11 설립, 1965 노벨평화상 (unicef.ie)",
+   "한국 1950~1993 지원, 약 2,300만 달러 (un-rok.org)",
+   "1994년 유니세프한국위원회 출범, 지원국 전환 (서울신문 1994-01-04)",
+   "우유·담요·의류 (서울신문 2001-03-19)",
+   "190여 개국·지역 (unicef.org)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "They also set up tents",
+     "as schools",
+     "when an earthquake or a war",
+     "closes the real ones."
+    ],
+    "core": "They set up tents as schools.",
+    "easy": "Sometimes schools close because of an earthquake or a war. Then UNICEF uses tents as schools.",
+    "ko": "지진이나 전쟁으로 진짜 학교가 문을 닫으면, 그들은 천막을 세워 학교로 쓰기도 한다.",
+    "tip": "the real ones는 앞에 나온 schools를 대신하는 말이에요.",
+    "choices": [
+     "They sleep in tents at school.",
+     "They close schools after an earthquake.",
+     "They use tents as schools when real schools are closed."
+    ],
+    "answer": 2,
+    "sid": 14,
+    "text": "They also set up tents as schools when an earthquake or a war closes the real ones."
+   },
+   {
+    "chunks": [
+     "A child",
+     "who received a cup of milk long ago",
+     "may now be a grandparent",
+     "who helps others."
+    ],
+    "core": "A child may now be a grandparent.",
+    "easy": "Long ago, a child got milk. Now that child is old and may help other people.",
+    "ko": "오래전에 우유 한 컵을 받았던 아이가 지금은 다른 사람을 돕는 할머니나 할아버지일지도 모른다.",
+    "tip": "who로 시작하는 부분은 바로 앞의 사람을 설명해 줘요.",
+    "choices": [
+     "Someone who got help long ago may be helping others now.",
+     "Grandparents should drink more milk.",
+     "A child gave milk to a grandparent."
+    ],
+    "answer": 0,
+    "sid": 19,
+    "text": "A child who received a cup of milk long ago may now be a grandparent who helps others."
+   }
+  ]
+ },
+ {
+  "id": "S5-G3-04",
+  "title": "How One Attack Became World War I",
+  "short": "World War I",
+  "topic": "history",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "In 1914, Europe looked peaceful, but many of its countries did not trust one another.",
+    "They were building bigger armies and stronger ships because each one was afraid of its neighbors.",
+    "They had also made promises called alliances, which meant, \"If someone attacks you, I will fight beside you.\"",
+    "These promises were supposed to keep everyone safe, but they tied the countries together like a row of dominoes."
+   ],
+   [
+    "On June 28, 1914, a prince from Austria-Hungary named Franz Ferdinand visited the city of Sarajevo.",
+    "He was going to be the next emperor, but a young man shot him and his wife.",
+    "Austria-Hungary blamed the small country of Serbia and declared war on it.",
+    "Russia got ready to help Serbia, so Germany, which was Austria-Hungary's friend, declared war on Russia.",
+    "Then France and Britain were pulled in, and within about a week, most of Europe's big countries were at war."
+   ],
+   [
+    "Many people thought the war would be over by Christmas, but it lasted more than four years.",
+    "Soldiers lived in long, muddy ditches called trenches, and neither side could move very far.",
+    "Countries from other parts of the world joined, too, including Japan and, in 1917, the United States.",
+    "Italy had been in an alliance with Germany, but it changed sides and joined Britain and France in 1915.",
+    "Millions of people lost their lives, and many towns were destroyed."
+   ],
+   [
+    "The fighting finally stopped on November 11, 1918, when Germany agreed to put down its weapons.",
+    "The next year, the winning countries wrote a peace agreement called the Treaty of Versailles.",
+    "It blamed Germany for the war and ordered it to pay an enormous amount of money.",
+    "Many Germans felt that this was unfair, and their anger did not go away.",
+    "The war had ended, but the peace was not strong, and a bigger war would come only about twenty years later."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "World War I was a short war that ended before Christmas.",
+     "Italy started World War I because it wanted to change sides.",
+     "Soldiers in World War I liked living in long, muddy trenches.",
+     "Alliances turned one attack into a huge war, and the peace afterward was weak."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "The passage explains how alliances spread the war and why the peace was not strong."
+   },
+   {
+    "qid": "q2",
+    "type": "proof",
+    "difficulty": 3,
+    "prompt": "Which sentence BEST shows that alliances made the war spread?",
+    "choices": [
+     "\"Russia got ready to help Serbia, so Germany, which was Austria-Hungary's friend, declared war on Russia.\"",
+     "\"On June 28, 1914, a prince from Austria-Hungary named Franz Ferdinand visited the city of Sarajevo.\"",
+     "\"Soldiers lived in long, muddy ditches called trenches, and neither side could move very far.\"",
+     "\"The fighting finally stopped on November 11, 1918, when Germany agreed to put down its weapons.\""
+    ],
+    "answer": 0,
+    "evidence": [
+     8
+    ],
+    "explain": "This sentence shows friends joining to help friends. The others tell about a visit, the trenches, and the end."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer compare the countries to a row of dominoes?",
+    "choices": [
+     "To explain that people in Europe enjoyed playing games",
+     "To show that one country's trouble could quickly pull in the others",
+     "To tell readers that the countries were all the same size",
+     "To prove that the alliances kept everybody safe"
+    ],
+    "answer": 1,
+    "evidence": [
+     4,
+     9
+    ],
+    "explain": "When one domino falls, the next ones fall, too. The countries were tied together in the same way."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "How could the Treaty of Versailles help lead to another war?",
+    "choices": [
+     "It gave Germany more land and much stronger ships.",
+     "It ordered all the countries to leave their alliances.",
+     "It left many Germans angry about a punishment they felt was unfair.",
+     "It made the soldiers go back to the trenches."
+    ],
+    "answer": 2,
+    "evidence": [
+     17,
+     18,
+     19
+    ],
+    "explain": "The treaty blamed Germany and made it pay. Many Germans stayed angry, so the peace was weak."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"declared\" in paragraph 2?",
+    "choices": [
+     "forgot",
+     "won",
+     "refused",
+     "announced"
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "To declare means to say something officially. The country announced a war.",
+    "target": [
+     "declared"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "alliance",
+    "forms": [
+     "alliances",
+     "alliance"
+    ],
+    "pos": "noun",
+    "en": "A promise between countries to help each other.",
+    "ko": "동맹"
+   },
+   {
+    "word": "domino",
+    "forms": [
+     "dominoes"
+    ],
+    "pos": "noun",
+    "en": "A small block that can knock over the next one.",
+    "ko": "도미노"
+   },
+   {
+    "word": "emperor",
+    "forms": [
+     "emperor"
+    ],
+    "pos": "noun",
+    "en": "A ruler of a large group of lands.",
+    "ko": "황제"
+   },
+   {
+    "word": "declare",
+    "forms": [
+     "declared"
+    ],
+    "pos": "verb",
+    "en": "To say something officially.",
+    "ko": "선언하다"
+   },
+   {
+    "word": "trench",
+    "forms": [
+     "trenches"
+    ],
+    "pos": "noun",
+    "en": "A long, deep ditch where soldiers stayed.",
+    "ko": "참호"
+   },
+   {
+    "word": "treaty",
+    "forms": [
+     "Treaty"
+    ],
+    "pos": "noun",
+    "en": "A written agreement between countries.",
+    "ko": "조약"
+   },
+   {
+    "word": "blame",
+    "forms": [
+     "blamed"
+    ],
+    "pos": "verb",
+    "en": "To say that someone caused something bad.",
+    "ko": "탓하다"
+   },
+   {
+    "word": "enormous",
+    "forms": [
+     "enormous"
+    ],
+    "pos": "adjective",
+    "en": "Very, very big.",
+    "ko": "엄청나게 큰"
+   }
+  ],
+  "summary": "In 1914, an attack in Sarajevo pulled Europe into war because countries had promised to help their friends. World War I lasted more than four years. In 1919, the Treaty of Versailles blamed Germany and made it pay. The peace was weak, and a bigger war came later.",
+  "factNotes": [
+   "1914-06-28 사라예보 사건, 7-28 개전, 8-04 영국 참전 (일반 지식)",
+   "1918-11-11 정전, 1919-06-28 베르사유 조약 (World History Encyclopedia, Wikipedia)",
+   "이탈리아 삼국동맹 → 1915년 연합국 참전 (일반 지식)",
+   "조약에 대한 반감이 나치 부상에 영향 (Wikipedia)",
+   "S3-G2-05 크리스마스 휴전, Book Class 「사라예보의 총소리」와 연계"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Russia got ready",
+     "to help Serbia,",
+     "so Germany,",
+     "which was Austria-Hungary's friend,",
+     "declared war on Russia."
+    ],
+    "core": "Germany declared war on Russia.",
+    "easy": "Russia wanted to help Serbia. Germany was a friend of Austria-Hungary, so it started a war with Russia.",
+    "ko": "러시아가 세르비아를 도울 준비를 하자, 오스트리아-헝가리의 친구였던 독일이 러시아에 전쟁을 선언했다.",
+    "tip": "쉼표 사이의 which 부분을 빼고 읽으면 뼈대가 잘 보여요.",
+    "choices": [
+     "Germany helped Serbia.",
+     "Germany went to war with Russia because Russia was going to help Serbia.",
+     "Russia and Germany were best friends."
+    ],
+    "answer": 1,
+    "sid": 8,
+    "text": "Russia got ready to help Serbia, so Germany, which was Austria-Hungary's friend, declared war on Russia."
+   },
+   {
+    "chunks": [
+     "These promises were supposed",
+     "to keep everyone safe,",
+     "but they tied the countries together",
+     "like a row of dominoes."
+    ],
+    "core": "They tied the countries together.",
+    "easy": "People thought the promises would make them safe. But the promises connected the countries, so trouble could spread.",
+    "ko": "이 약속들은 모두를 안전하게 지켜 줄 것이라 여겨졌지만, 나라들을 도미노처럼 한 줄로 묶어 놓았다.",
+    "tip": "but 뒤에 진짜 하고 싶은 말이 나와요.",
+    "choices": [
+     "The promises made every country safe forever.",
+     "The countries played dominoes together.",
+     "The promises should have kept people safe, but they connected the countries in a risky way."
+    ],
+    "answer": 2,
+    "sid": 4,
+    "text": "These promises were supposed to keep everyone safe, but they tied the countries together like a row of dominoes."
+   }
+  ]
+ },
+ {
+  "id": "S5-G3-05",
+  "title": "World War II and the Promise of Peace",
+  "short": "World War II",
+  "topic": "history",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "After World War I, Germany was poor, and many people there had lost their jobs and their hope.",
+    "A politician named Adolf Hitler promised to make the country strong again, and he became its leader in 1933.",
+    "He took away people's freedom and spread hateful lies, especially about Jewish people.",
+    "In 1939, his army attacked Poland, so Britain and France declared war on Germany."
+   ],
+   [
+    "The war soon spread much farther than the first one had.",
+    "Germany, Italy, and Japan fought on one side, and Britain, the Soviet Union, the United States, and many others fought on the other.",
+    "Japan had already taken over Korea in 1910, and many Koreans were forced to work or fight for Japan.",
+    "Hitler's government also killed millions of Jewish people, a terrible crime that we remember today as the Holocaust.",
+    "Tens of millions of people died in the war, and most of them were not even soldiers."
+   ],
+   [
+    "In May 1945, Germany gave up, and the fighting in Europe ended.",
+    "In August, after two atomic bombs destroyed the cities of Hiroshima and Nagasaki, Japan gave up, too.",
+    "Koreans celebrate August 15 every year, because on that day their country was freed from Japan's rule.",
+    "But people everywhere were tired, hungry, and sad, and they asked how they could stop such a war from happening again."
+   ],
+   [
+    "This time, leaders wanted to build a stronger peace.",
+    "In October 1945, fifty-one countries started the United Nations, a place where countries could solve problems by talking instead of fighting.",
+    "Some of the winning countries also helped Germany and Japan rebuild, instead of only punishing them.",
+    "Today, Germany and France, which fought each other in both wars, are close partners.",
+    "The world still has wars, so the work of peace is not finished.",
+    "It begins with small things, like telling the truth, listening to others, and treating everyone fairly."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "World War II caused great suffering, and afterward people tried to build a stronger peace.",
+     "World War II was fought only in Germany and Poland, and it ended very quickly.",
+     "The United Nations was started in 1914 to help armies win their battles.",
+     "Germany and France have been friends since long before the two world wars."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage tells how the war began, how terrible it was, and how people worked for peace."
+   },
+   {
+    "qid": "q2",
+    "type": "proof",
+    "difficulty": 3,
+    "prompt": "Which sentence BEST shows that countries wanted a new way to solve problems after the war?",
+    "choices": [
+     "\"In 1939, his army attacked Poland, so Britain and France declared war on Germany.\"",
+     "\"In October 1945, fifty-one countries started the United Nations, a place where countries could solve problems by talking instead of fighting.\"",
+     "\"In May 1945, Germany gave up, and the fighting in Europe ended.\"",
+     "\"The war soon spread much farther than the first one had.\""
+    ],
+    "answer": 1,
+    "evidence": [
+     15
+    ],
+    "explain": "The United Nations was a new place for talking instead of fighting. The other sentences are about the war itself."
+   },
+   {
+    "qid": "q3",
+    "type": "view",
+    "difficulty": 3,
+    "prompt": "What does the writer think about peace today?",
+    "choices": [
+     "It is finished, so nobody needs to think about it now.",
+     "It can be made only by the leaders of big countries.",
+     "It still needs work, and everyone's small actions can help.",
+     "It is impossible, so people should stop trying to make it."
+    ],
+    "answer": 2,
+    "evidence": [
+     18,
+     19
+    ],
+    "explain": "The writer says the work is not finished and that it begins with small things we all can do."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did some winning countries help Germany and Japan rebuild?",
+    "choices": [
+     "They wanted to say sorry for winning the war.",
+     "They had too much food and money left at home.",
+     "They wanted to start the same war one more time.",
+     "They hoped that help would make the peace last longer."
+    ],
+    "answer": 3,
+    "evidence": [
+     13,
+     14,
+     16
+    ],
+    "explain": "Leaders wanted a stronger peace this time, so they helped instead of only punishing."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"rebuild\" in paragraph 4?",
+    "choices": [
+     "build again",
+     "break down",
+     "run away",
+     "sell quickly"
+    ],
+    "answer": 0,
+    "evidence": [
+     16
+    ],
+    "explain": "Re- means again, so rebuild means to build again.",
+    "target": [
+     "rebuild"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "politician",
+    "forms": [
+     "politician"
+    ],
+    "pos": "noun",
+    "en": "A person who works in government.",
+    "ko": "정치인"
+   },
+   {
+    "word": "freedom",
+    "forms": [
+     "freedom"
+    ],
+    "pos": "noun",
+    "en": "Being able to choose and speak for yourself.",
+    "ko": "자유"
+   },
+   {
+    "word": "hateful",
+    "forms": [
+     "hateful"
+    ],
+    "pos": "adjective",
+    "en": "Full of strong dislike.",
+    "ko": "증오에 찬"
+   },
+   {
+    "word": "Holocaust",
+    "forms": [
+     "Holocaust"
+    ],
+    "pos": "noun",
+    "en": "The killing of millions of Jewish people by Hitler's government.",
+    "ko": "홀로코스트(유대인 대학살)"
+   },
+   {
+    "word": "atomic bomb",
+    "forms": [
+     "atomic bombs"
+    ],
+    "pos": "noun",
+    "en": "A very powerful bomb.",
+    "ko": "원자 폭탄"
+   },
+   {
+    "word": "rule",
+    "forms": [
+     "rule"
+    ],
+    "pos": "noun",
+    "en": "Control over a country.",
+    "ko": "지배, 통치"
+   },
+   {
+    "word": "United Nations",
+    "forms": [
+     "United Nations"
+    ],
+    "pos": "noun",
+    "en": "A group of countries that work together for peace.",
+    "ko": "유엔(국제연합)"
+   },
+   {
+    "word": "rebuild",
+    "forms": [
+     "rebuild"
+    ],
+    "pos": "verb",
+    "en": "To build something again.",
+    "ko": "다시 짓다"
+   }
+  ],
+  "summary": "After World War I, Hitler took power in Germany, and in 1939 a second world war began. Tens of millions of people died before it ended in 1945, and Korea became free from Japan. Countries then started the United Nations to solve problems by talking.",
+  "factNotes": [
+   "1933 히틀러 집권, 1939-09 폴란드 침공 (일반 지식)",
+   "홀로코스트 유대인 약 600만 명 희생 → 본문은 millions로만 표기",
+   "1945-05 독일 항복, 1945-08-15 한국 광복 (일반 지식)",
+   "1945-10-24 유엔 창설, 원회원국 51개국 (일반 지식)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "In October 1945,",
+     "fifty-one countries started",
+     "the United Nations,",
+     "a place where countries",
+     "could solve problems by talking",
+     "instead of fighting."
+    ],
+    "core": "Countries started the United Nations.",
+    "easy": "Fifty-one countries made the United Nations. There, countries can talk about problems and not fight.",
+    "ko": "1945년 10월, 51개 나라가 싸우는 대신 대화로 문제를 풀 수 있는 곳인 유엔을 만들었다.",
+    "tip": "쉼표 뒤의 a place where는 유엔이 어떤 곳인지 설명해 줘요.",
+    "choices": [
+     "Countries built the United Nations to talk about problems, not to fight.",
+     "The United Nations was a big army.",
+     "Fifty-one countries started a new war."
+    ],
+    "answer": 0,
+    "sid": 15,
+    "text": "In October 1945, fifty-one countries started the United Nations, a place where countries could solve problems by talking instead of fighting."
+   },
+   {
+    "chunks": [
+     "Today,",
+     "Germany and France,",
+     "which fought each other in both wars,",
+     "are close partners."
+    ],
+    "core": "Germany and France are close partners.",
+    "easy": "Germany and France were enemies in two wars. Now they work together.",
+    "ko": "두 전쟁에서 모두 서로 싸웠던 독일과 프랑스는 오늘날 가까운 협력 상대이다.",
+    "tip": "쉼표 사이를 빼고 읽어 보세요. Germany and France are close partners가 뼈대예요.",
+    "choices": [
+     "Germany and France are still fighting.",
+     "Germany and France were enemies before, but now they work together.",
+     "Germany and France never fought each other."
+    ],
+    "answer": 1,
+    "sid": 17,
+    "text": "Today, Germany and France, which fought each other in both wars, are close partners."
+   }
+  ]
+ },
+ {
+  "id": "S5-P1-01",
+  "title": "New York: The City That Never Sleeps",
+  "short": "New York",
+  "topic": "country",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-12",
+  "status": "reserve",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S4 구성안 2026-12-12)",
+  "paragraphs": [
+   [
+    "New York City is one of the busiest cities in the world.",
+    "More than eight million people live there, packed close together.",
+    "Its streets are full of yellow taxis, honking cars, and hurrying people.",
+    "Lights stay on all night, so people call it the city that never sleeps.",
+    "Its famous nickname is \"the Big Apple.\""
+   ],
+   [
+    "When ships sail into New York, they pass the Statue of Liberty.",
+    "This huge green statue was a gift from France in 1886.",
+    "She holds a torch high in the air to welcome people.",
+    "Long ago, many families came to America by ship to start a new life.",
+    "For them, the statue was a sign of hope and freedom."
+   ],
+   [
+    "New York is also a city of tall buildings called skyscrapers.",
+    "The Empire State Building was finished in 1931.",
+    "For about forty years, it was the tallest building in the world.",
+    "Today, even taller towers stand next to it and touch the clouds.",
+    "From the top, cars on the street look as small as ants."
+   ],
+   [
+    "In the middle of all those buildings lies Central Park.",
+    "It is a giant green park with lakes, trees, and playgrounds.",
+    "People jog, ride bikes, and have picnics there all year long.",
+    "In winter, children skate on an ice rink inside the park.",
+    "Even in the busiest city, people need a quiet place to rest and play.",
+    "Central Park gives New Yorkers that special place."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "New York is a small, quiet town.",
+     "The Statue of Liberty is in France.",
+     "New York is a busy, famous city with a big statue, tall buildings, and a giant park.",
+     "Central Park is full of skyscrapers."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage describes New York's busy streets, the Statue of Liberty, its skyscrapers, and Central Park."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Which country gave the Statue of Liberty as a gift?",
+    "choices": [
+     "Korea",
+     "Japan",
+     "Mexico",
+     "France"
+    ],
+    "answer": 3,
+    "evidence": [
+     7
+    ],
+    "explain": "Paragraph 2 says the statue was a gift from France in 1886."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT something people do in Central Park?",
+    "choices": [
+     "Build skyscrapers",
+     "Jog",
+     "Ride bikes",
+     "Skate in winter"
+    ],
+    "answer": 0,
+    "evidence": [
+     18
+    ],
+    "explain": "Paragraph 4 says people jog, ride bikes, have picnics, and skate. They do not build skyscrapers there."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why was the Statue of Liberty a sign of hope for families arriving by ship?",
+    "choices": [
+     "Because it gave them free food",
+     "Because it was the first thing they saw as they came to start a new life",
+     "Because it was made of gold",
+     "Because it could talk"
+    ],
+    "answer": 1,
+    "evidence": [
+     6,
+     10
+    ],
+    "explain": "Ships pass the statue when they arrive. For families starting a new life, seeing it meant hope and freedom."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"packed\" in paragraph 1?",
+    "choices": [
+     "sleeping",
+     "painted",
+     "squeezed",
+     "lost"
+    ],
+    "answer": 2,
+    "evidence": [
+     2
+    ],
+    "explain": "Packed means squeezed closely together, like many things in a small box.",
+    "target": [
+     "packed"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "nickname",
+    "forms": [
+     "nickname"
+    ],
+    "pos": "noun",
+    "en": "A nickname is a fun name people use instead of the real name.",
+    "ko": "별명"
+   },
+   {
+    "word": "statue",
+    "forms": [
+     "statue"
+    ],
+    "pos": "noun",
+    "en": "A statue is a large figure made of stone or metal.",
+    "ko": "조각상"
+   },
+   {
+    "word": "torch",
+    "forms": [
+     "torch"
+    ],
+    "pos": "noun",
+    "en": "A torch is a stick with fire or light at the top.",
+    "ko": "횃불"
+   },
+   {
+    "word": "freedom",
+    "forms": [
+     "freedom"
+    ],
+    "pos": "noun",
+    "en": "Freedom means being able to live and choose how you want.",
+    "ko": "자유"
+   },
+   {
+    "word": "skyscraper",
+    "forms": [
+     "skyscrapers"
+    ],
+    "pos": "noun",
+    "en": "A skyscraper is a very tall building.",
+    "ko": "고층 건물"
+   },
+   {
+    "word": "packed",
+    "forms": [
+     "packed"
+    ],
+    "pos": "adjective",
+    "en": "Packed means squeezed closely together.",
+    "ko": "빽빽한, 꽉 찬"
+   },
+   {
+    "word": "rink",
+    "forms": [
+     "rink"
+    ],
+    "pos": "noun",
+    "en": "A rink is a flat area of ice for skating.",
+    "ko": "(스케이트) 링크"
+   }
+  ],
+  "summary": "New York City is a busy city of more than eight million people, nicknamed the Big Apple. Ships pass the Statue of Liberty, a gift from France in 1886 that stood for hope. The Empire State Building was once the world's tallest, and Central Park gives people a green place to play.",
+  "factNotes": [
+   "NYC population ~8.3 million (US Census)",
+   "Statue of Liberty dedicated 1886, gift from France (NPS)",
+   "Empire State Building completed 1931, tallest building until ~1970 (general)",
+   "Central Park ice rinks (Wollman Rink)"
+  ],
+  "reservedFrom": "S4-G1-07",
+  "note": "2026-12-15 교재 형식 지문으로 교체되어 예비 보관 (다음 시즌 재사용)"
+ },
+ {
+  "id": "S5-P1-02",
+  "title": "The Orange Bridge Called Golden Gate",
+  "short": "Golden Gate Bridge",
+  "topic": "country",
+  "level": 1,
+  "paragraphs": [
+   [
+    "In San Francisco, a giant orange bridge reaches across the water.",
+    "It is called the Golden Gate Bridge.",
+    "Every day, thousands of cars, bikes, and walkers cross it.",
+    "It is one of the most photographed bridges in the world.",
+    "Tourists stand at the lookout points for hours to take the perfect picture."
+   ],
+   [
+    "The bridge was finished in 1937 after about four years of hard work.",
+    "It connects the city of San Francisco to the land to the north.",
+    "When it opened, it was the longest suspension bridge in the world.",
+    "In a suspension bridge, the road hangs from thick cables.",
+    "Those cables are held up by two tall towers that rise high above the water.",
+    "The towers are 746 feet tall, which is taller than a 60-story building."
+   ],
+   [
+    "Here is a surprising fact: the bridge is not golden at all.",
+    "It is named after the Golden Gate, the narrow strait under the bridge.",
+    "Its color is called International Orange.",
+    "The color was chosen because it looks good with the hills and sky.",
+    "It is also easy for ships to see, even in thick fog."
+   ],
+   [
+    "San Francisco gets a lot of fog, especially in summer.",
+    "Sometimes only the tops of the towers poke out above the clouds.",
+    "The whole bridge is about 1.7 miles long.",
+    "Painters work on it all the time to protect the steel from salty air.",
+    "When one job is finished, they often start again at the other end.",
+    "Today, the Golden Gate Bridge is a symbol of San Francisco and of the whole state of California."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "The Golden Gate Bridge, its history, and its famous color",
+     "How to paint a house orange",
+     "Why San Francisco has so much fog",
+     "How ships travel in the ocean"
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains when the bridge was built, how it works, its name, and its color."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "When was the Golden Gate Bridge finished?",
+    "choices": [
+     "In 1837",
+     "In 1973",
+     "In 2007",
+     "In 1937"
+    ],
+    "answer": 3,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says the bridge was finished in 1937."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT true about the Golden Gate Bridge?",
+    "choices": [
+     "Its road hangs from thick cables.",
+     "It is about 1.7 miles long.",
+     "It is painted gold.",
+     "It has two tall towers."
+    ],
+    "answer": 2,
+    "evidence": [
+     12,
+     14
+    ],
+    "explain": "Paragraph 3 says the bridge is not golden at all. Its color is International Orange."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why is it important that ships can see the bridge in fog?",
+    "choices": [
+     "So sailors can take better photos",
+     "So ships do not crash into it",
+     "So ships can go faster",
+     "So the fog goes away"
+    ],
+    "answer": 1,
+    "evidence": [
+     17,
+     16
+    ],
+    "explain": "San Francisco has a lot of fog. A bright color helps ships see the bridge so they can stay safe and not hit it."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"connects\" in paragraph 2?",
+    "choices": [
+     "joins",
+     "breaks",
+     "hides",
+     "colors"
+    ],
+    "answer": 0,
+    "evidence": [
+     7
+    ],
+    "explain": "The bridge \"connects\" the city to the land to the north, which means it joins them.",
+    "target": [
+     "connects"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "suspension bridge",
+    "forms": [
+     "suspension bridge",
+     "suspension"
+    ],
+    "pos": "noun",
+    "en": "A suspension bridge has a road that hangs from cables.",
+    "ko": "현수교"
+   },
+   {
+    "word": "cable",
+    "forms": [
+     "cables",
+     "cable"
+    ],
+    "pos": "noun",
+    "en": "A cable is a very thick, strong rope made of wire.",
+    "ko": "케이블, 강철 줄"
+   },
+   {
+    "word": "tower",
+    "forms": [
+     "towers",
+     "tower"
+    ],
+    "pos": "noun",
+    "en": "A tower is a tall, narrow building or structure.",
+    "ko": "탑"
+   },
+   {
+    "word": "strait",
+    "forms": [
+     "strait"
+    ],
+    "pos": "noun",
+    "en": "A strait is a narrow path of water between two lands.",
+    "ko": "해협"
+   },
+   {
+    "word": "fog",
+    "forms": [
+     "fog"
+    ],
+    "pos": "noun",
+    "en": "Fog is a cloud close to the ground that is hard to see through.",
+    "ko": "안개"
+   },
+   {
+    "word": "steel",
+    "forms": [
+     "steel"
+    ],
+    "pos": "noun",
+    "en": "Steel is a very strong metal made from iron.",
+    "ko": "강철"
+   }
+  ],
+  "summary": "The Golden Gate Bridge in San Francisco was finished in 1937 and was then the world's longest suspension bridge. It is named after the Golden Gate strait, not its color. Its International Orange paint looks good with nature and helps ships see it in fog.",
+  "factNotes": [
+   "Opened May 1937 after construction began January 1933; longest suspension bridge when completed; connects San Francisco to Marin County -> https://www.britannica.com/topic/Golden-Gate-Bridge",
+   "Name from Golden Gate strait not color; International Orange chosen to complement setting and be visible in fog -> https://goldengate.org/exhibits/facts-and-figures-about-the-bridge",
+   "Total length 1.7 miles; towers 746 ft -> https://www.nationalgeographic.com/travel/article/the-icon-golden-gate-bridge"
+  ],
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-03",
+  "status": "reserve",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성",
+  "note": "2026-12-15 코 파기 지문으로 교체되어 예비 보관"
+ },
+ {
+  "id": "S5-P2-02",
+  "title": "Nvidia: The Chips That Help AI Think",
+  "short": "Nvidia's AI Chips",
+  "topic": "science",
+  "level": 2,
+  "paragraphs": [
+   [
+    "In 1993, three friends met at a small restaurant in California and sketched out a dream.",
+    "They wanted to build computer chips that could draw amazing 3D pictures for video games.",
+    "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child.",
+    "Together, they started a company called Nvidia."
+   ],
+   [
+    "At first, Nvidia focused on games.",
+    "In 1999, it released a chip it called the world's first GPU, which stands for graphics processing unit.",
+    "A regular computer chip, called a CPU, is like one very smart worker who solves problems one after another.",
+    "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time.",
+    "This was perfect for games, where millions of dots on the screen must change color every second."
+   ],
+   [
+    "Years later, scientists made a surprising discovery.",
+    "Teaching artificial intelligence, or AI, also needs a huge number of small math problems to be solved at once.",
+    "In 2012, a team used Nvidia GPUs to train a program that could recognize objects in photos far better than earlier programs.",
+    "After that, more and more AI researchers began using GPUs."
+   ],
+   [
+    "Today, large AI systems that answer questions, translate languages, and help doctors are often trained on thousands of Nvidia chips working together.",
+    "Nvidia designs these chips, but factories run by other companies, such as TSMC in Taiwan, usually build them.",
+    "Because so many companies want them, Nvidia became one of the most valuable companies in the world.",
+    "Its story shows how a tool made for fun can end up changing science and technology."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Jensen Huang was born in California.",
+     "CPUs are always better than GPUs.",
+     "Nvidia's chips, first made for games, became important for training AI.",
+     "Video games are the only use for computer chips."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains how Nvidia started with game chips and how GPUs became key tools for AI."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What does GPU stand for?",
+    "choices": [
+     "Great power unit",
+     "Graphics processing unit",
+     "Game playing unit",
+     "General program unit"
+    ],
+    "answer": 1,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says GPU stands for graphics processing unit."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 3,
+    "prompt": "Which is NOT true according to the passage?",
+    "choices": [
+     "Nvidia usually builds all of its chips in its own factories.",
+     "Nvidia was started by three friends in 1993.",
+     "A GPU solves many small problems at the same time.",
+     "In 2012, a team used Nvidia GPUs to train an AI program."
+    ],
+    "answer": 0,
+    "evidence": [
+     15
+    ],
+    "explain": "Paragraph 4 says factories run by other companies, such as TSMC, usually build Nvidia's chips."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why are GPUs good for both games and AI?",
+    "choices": [
+     "Both need only one very smart worker.",
+     "Both were invented in 2012.",
+     "Both work without electricity.",
+     "Both need many small math problems solved at the same time."
+    ],
+    "answer": 3,
+    "evidence": [
+     8,
+     11
+    ],
+    "explain": "A GPU works like thousands of workers at once. Games and AI both need many small problems solved at the same time."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"recognize\" in paragraph 3?",
+    "choices": [
+     "paint",
+     "hide",
+     "identify",
+     "sell"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "To \"recognize\" objects means to know what they are, or identify them.",
+    "target": [
+     "recognize"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "sketch",
+    "forms": [
+     "sketched"
+    ],
+    "pos": "verb",
+    "en": "To sketch means to draw or plan something quickly.",
+    "ko": "대략 그리다, 구상하다"
+   },
+   {
+    "word": "chip",
+    "forms": [
+     "chips",
+     "chip"
+    ],
+    "pos": "noun",
+    "en": "A chip is a tiny part that does the thinking in a computer.",
+    "ko": "칩, 반도체"
+   },
+   {
+    "word": "release",
+    "forms": [
+     "released"
+    ],
+    "pos": "verb",
+    "en": "To release means to make something available to people.",
+    "ko": "출시하다"
+   },
+   {
+    "word": "artificial intelligence",
+    "forms": [
+     "artificial intelligence"
+    ],
+    "pos": "noun",
+    "en": "Artificial intelligence is when computers learn and think like people.",
+    "ko": "인공지능"
+   },
+   {
+    "word": "researcher",
+    "forms": [
+     "researchers",
+     "researcher"
+    ],
+    "pos": "noun",
+    "en": "A researcher is a person who studies something carefully.",
+    "ko": "연구자"
+   },
+   {
+    "word": "valuable",
+    "forms": [
+     "valuable"
+    ],
+    "pos": "adjective",
+    "en": "Valuable means worth a lot of money.",
+    "ko": "가치 있는"
+   },
+   {
+    "word": "discovery",
+    "forms": [
+     "discovery"
+    ],
+    "pos": "noun",
+    "en": "A discovery is finding something new.",
+    "ko": "발견"
+   }
+  ],
+  "summary": "Nvidia was founded in 1993 by Jensen Huang and two friends to make 3D graphics chips for games. In 1999 it released a GPU, which solves many small problems at once. Researchers later found GPUs are great for training AI, so Nvidia became one of the world's most valuable companies.",
+  "factNotes": [
+   "Founded April 1993 by Jensen Huang, Chris Malachowsky, Curtis Priem; sketched at a Denny's; aim 3D graphics for gaming -> https://builtin.com/articles/what-is-nvidia",
+   "1999 GeForce 256 described as world's first GPU -> https://www.nvidia.com/object/1999_timeline.html",
+   "2012 AlexNet trained on Nvidia GPUs, breakthrough in image recognition -> https://www.aol.com/nvidia-chipmaker-evolved-gaming-startup-140140804.html",
+   "Jensen Huang born in Taiwan (1963), moved to US as a child -> https://en.wikipedia.org/wiki/Jensen_Huang",
+   "Nvidia is fabless; chips manufactured by TSMC -> https://en.wikipedia.org/wiki/Nvidia",
+   "Note: news in 2026 reports Huang stepping down as CEO; passage avoids current-role claims"
+  ],
+  "sentenceLab": [
+   {
+    "sid": 3,
+    "chunks": [
+     "One of them",
+     "was Jensen Huang,",
+     "who had been born in Taiwan",
+     "and moved to the United States",
+     "as a child."
+    ],
+    "core": "One of them was Jensen Huang.",
+    "easy": "One friend was Jensen Huang. He was born in Taiwan and moved to America when he was a child.",
+    "ko": "그들 중 한 명은 대만에서 태어나 어린 시절 미국으로 이주한 젠슨 황이었다.",
+    "tip": "who 이하는 Jensen Huang이 어떤 사람인지 설명하는 말이에요.",
+    "choices": [
+     "Jensen Huang moved to Taiwan from the United States as a child.",
+     "All three friends were born in Taiwan.",
+     "One of the friends, Jensen Huang, was born in Taiwan and moved to America as a child."
+    ],
+    "answer": 2,
+    "text": "One of them was Jensen Huang, who had been born in Taiwan and moved to the United States as a child."
+   },
+   {
+    "sid": 8,
+    "chunks": [
+     "A GPU,",
+     "however,",
+     "is like thousands of simple workers",
+     "who each solve",
+     "a tiny part of a problem",
+     "at the same time."
+    ],
+    "core": "A GPU is like workers.",
+    "easy": "A GPU is different. It is like thousands of workers. Each one solves a small part of a problem at the same time.",
+    "ko": "하지만 GPU는 각자가 문제의 아주 작은 부분을 동시에 푸는 수천 명의 단순한 일꾼과 같다.",
+    "tip": "however는 앞 문장의 CPU와 대조할 때 쓰는 말이에요.",
+    "choices": [
+     "A GPU is like many workers each solving a small part at the same time.",
+     "A GPU is one smart worker who solves problems one by one.",
+     "A GPU needs thousands of people to work."
+    ],
+    "answer": 0,
+    "text": "A GPU, however, is like thousands of simple workers who each solve a tiny part of a problem at the same time."
+   }
+  ],
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-12",
+  "status": "reserve",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성",
+  "reservedFrom": "S4-P2-03",
+  "note": "2026-12-15 교재 형식 지문으로 교체되어 예비 보관 (다음 시즌 재사용)"
+ },
+ {
+  "id": "S5-P2-03",
+  "title": "Magnets: The Push and Pull Around Us",
+  "short": "Magnets: Push and Pull",
+  "topic": "science",
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "level": 2,
+  "dateAdded": "2026-12-03",
+  "status": "reserve",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성",
+  "paragraphs": [
+   [
+    "Hold two magnets close, and you can feel an invisible force.",
+    "Every magnet has two ends, called the north pole and the south pole.",
+    "When a north pole meets a south pole, they attract each other and snap together.",
+    "When two north poles meet, they push apart as if they were arguing.",
+    "Scientists sum it up with a simple rule: opposite poles pull, and like poles push."
+   ],
+   [
+    "A compass is a perfect tool to demonstrate this rule.",
+    "Its needle is a thin magnet that can spin freely.",
+    "No matter how you turn the compass, the needle's north end swings around to point north.",
+    "Hikers carry compasses to find their way through thick forests.",
+    "But what is pulling on that needle?"
+   ],
+   [
+    "Surprisingly, Earth itself is a giant magnet.",
+    "Deep inside our planet, a layer of hot, liquid iron is always moving.",
+    "This flowing metal carries electrical currents, which create a magnetic field around the whole planet.",
+    "Because opposite poles attract, the magnetic pole near the top of the world must actually be a south pole!",
+    "That is why the north end of a compass needle is drawn toward it.",
+    "This pole also wanders, and it has drifted up to 55 kilometers in a single year."
+   ],
+   [
+    "People can also build magnets that switch on and off.",
+    "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet.",
+    "Scrapyards hang huge electromagnets from cranes to lift old cars.",
+    "When the worker cuts the power, the magnet stops pulling and releases its load with a crash.",
+    "From compass needles to giant cranes, magnets connect our daily lives to hidden forces of nature."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "How magnets push and pull, and how Earth acts like a giant magnet",
+     "How to build a compass at home",
+     "Why scrapyards collect old cars",
+     "How hikers find their way in the forest"
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains magnet poles, why a compass points north, Earth as a magnet, and electromagnets."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What happens when two north poles meet?",
+    "choices": [
+     "They snap together with a click.",
+     "They spin around freely.",
+     "They become an electromagnet.",
+     "They push each other away."
+    ],
+    "answer": 3,
+    "evidence": [
+     4
+    ],
+    "explain": "Paragraph 1 says two north poles push each other away as if they were arguing."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 3,
+    "prompt": "Which is NOT true according to the passage?",
+    "choices": [
+     "A compass needle is a thin little magnet.",
+     "There is moving liquid iron deep inside Earth.",
+     "The magnetic pole near the top of the world is a north pole.",
+     "An electromagnet can be switched on and off."
+    ],
+    "answer": 2,
+    "evidence": [
+     14
+    ],
+    "explain": "Paragraph 3 says the magnetic pole near the top of the world must actually be a south pole."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "What would most likely happen if a scrapyard suddenly lost power while its crane was lifting a car?",
+    "choices": [
+     "The car would float in the air.",
+     "The car would drop, because the magnet needs electricity to keep pulling.",
+     "The magnet would pull even harder.",
+     "The crane would point north like a compass."
+    ],
+    "answer": 1,
+    "evidence": [
+     18,
+     20
+    ],
+    "explain": "An electromagnet works only while current flows (paragraph 4). When the power is cut, it lets go of its load."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"releases\" in paragraph 4?",
+    "choices": [
+     "lets go of",
+     "grabs",
+     "paints",
+     "weighs"
+    ],
+    "answer": 0,
+    "evidence": [
+     20
+    ],
+    "explain": "When the power is cut, the magnet stops pulling and drops the metal, so \"releases\" means \"lets go of.\"",
+    "target": [
+     "releases"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "pole",
+    "forms": [
+     "pole",
+     "poles"
+    ],
+    "pos": "noun",
+    "en": "one of the two ends of a magnet where it pulls hardest",
+    "ko": "극: 자석의 양쪽 끝으로, 힘이 가장 센 곳이에요"
+   },
+   {
+    "word": "attract",
+    "forms": [
+     "attract"
+    ],
+    "pos": "verb",
+    "en": "to pull something closer",
+    "ko": "끌어당기다: 무언가를 가까이 당기는 거예요"
+   },
+   {
+    "word": "demonstrate",
+    "forms": [
+     "demonstrate"
+    ],
+    "pos": "verb",
+    "en": "to show how something works",
+    "ko": "보여 주다: 어떻게 되는지 직접 보여 주는 거예요"
+   },
+   {
+    "word": "compass",
+    "forms": [
+     "compass",
+     "compasses"
+    ],
+    "pos": "noun",
+    "en": "a tool with a needle that always points north",
+    "ko": "나침반: 바늘이 늘 북쪽을 가리키는 도구예요"
+   },
+   {
+    "word": "electrical",
+    "forms": [
+     "electrical"
+    ],
+    "pos": "adjective",
+    "en": "having to do with electricity",
+    "ko": "전기의: 전기와 관련된 거예요"
+   },
+   {
+    "word": "current",
+    "forms": [
+     "current",
+     "currents"
+    ],
+    "pos": "noun",
+    "en": "a flow of electricity",
+    "ko": "전류: 전기가 흐르는 거예요"
+   },
+   {
+    "word": "electromagnet",
+    "forms": [
+     "electromagnet",
+     "electromagnets"
+    ],
+    "pos": "noun",
+    "en": "a magnet that works only when electricity flows through it",
+    "ko": "전자석: 전기가 흐를 때만 자석이 되는 거예요"
+   },
+   {
+    "word": "wander",
+    "forms": [
+     "wander",
+     "wanders"
+    ],
+    "pos": "verb",
+    "en": "to move around slowly without staying in one place",
+    "ko": "떠돌다: 한곳에 있지 않고 천천히 옮겨 다니는 거예요"
+   }
+  ],
+  "factNotes": [
+   "Opposite poles attract; Earth's magnetic pole near geographic north is magnetically a south pole, so the compass north end is drawn to it -> https://van.physics.illinois.edu/ask/listing/1332",
+   "Earth's field is generated in the outer core by moving liquid iron, which conducts electricity -> https://opentextbc.ca/physicalgeology2ed/chapter/9-3-earths-magnetic-field/",
+   "Magnetic north pole moved about 55 km per year (Canadian Arctic toward Siberia) -> https://www.npr.org/2019/02/04/691471616/as-magnetic-north-pole-zooms-toward-siberia-scientists-update-world-magnetic-mod",
+   "Current through coiled wire with iron core makes an electromagnet; scrapyard cranes cut power to release scrap -> https://www.howitworksdaily.com/how-do-electromagnets-work/"
+  ],
+  "summary": "Every magnet has a north pole and a south pole. Opposite poles pull together, and like poles push apart. A compass needle points north because Earth is a giant magnet made by moving iron deep inside. People also make electromagnets, which lift metal when the power is on and drop it when the power is off.",
+  "reservedFrom": "S2-P2-01",
+  "sentenceLab": [
+   {
+    "sid": 13,
+    "chunks": [
+     "This flowing metal",
+     "carries electrical currents,",
+     "which create a magnetic field",
+     "around the whole planet."
+    ],
+    "core": "This metal carries currents.",
+    "easy": "The moving metal carries electricity. The electricity makes a magnetic field around all of Earth.",
+    "ko": "이 흐르는 금속은 전류를 실어 나르고, 그 전류가 행성 전체를 둘러싼 자기장을 만든다.",
+    "tip": "which는 앞의 electrical currents를 받아서 그 전류가 하는 일을 설명해요.",
+    "choices": [
+     "The moving metal carries electricity, and that makes a magnetic field around Earth.",
+     "The magnetic field stops the metal from flowing.",
+     "Electrical currents freeze the metal inside Earth."
+    ],
+    "answer": 0,
+    "text": "This flowing metal carries electrical currents, which create a magnetic field around the whole planet."
+   },
+   {
+    "sid": 18,
+    "chunks": [
+     "When an electrical current flows",
+     "through a coil of wire",
+     "around iron,",
+     "the iron becomes an electromagnet."
+    ],
+    "core": "The iron becomes an electromagnet.",
+    "easy": "If electricity runs through wire wrapped around iron, the iron turns into a magnet.",
+    "ko": "철 주위에 감은 전선 코일에 전류가 흐르면, 그 철은 전자석이 된다.",
+    "tip": "When 부분이 조건이고, 결과는 the iron becomes ~ 부분이에요.",
+    "choices": [
+     "Iron always stays a magnet, even without electricity.",
+     "When electricity flows through wire around iron, the iron becomes a magnet.",
+     "Wire becomes iron when electricity flows."
+    ],
+    "answer": 1,
+    "text": "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet."
+   }
+  ]
+ }
+]
