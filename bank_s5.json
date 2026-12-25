@@ -991,6 +991,428 @@
   ]
  },
  {
+  "id": "S5-G1-07",
+  "title": "Potassium: The K in Your Banana",
+  "short": "Potassium",
+  "topic": "science",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Peel a banana and take a big bite.",
+    "You are eating a little bit of an element called potassium.",
+    "Your body needs potassium every day.",
+    "It helps your muscles move and your heart beat in a steady way.",
+    "It also helps your nerves carry messages around your body.",
+    "Bananas are famous for it, but potatoes, beans, and spinach have it, too."
+   ],
+   [
+    "Look for potassium on the periodic table, and you may be surprised.",
+    "Its symbol is not P, but K!",
+    "The K comes from an old Latin word, kalium.",
+    "The letter P already belongs to a different element, phosphorus."
+   ],
+   [
+    "Pure potassium is nothing like a banana.",
+    "It is a soft, silvery metal that you could cut with a knife.",
+    "If it touches water, it fizzes, gets very hot, and burns with a purple flame.",
+    "That is why scientists keep pure potassium in oil, away from water and air.",
+    "Never fear, because the potassium in food is safe.",
+    "It is joined with other things, so it does not burn or fizz."
+   ],
+   [
+    "In 1807, a scientist named Humphry Davy found pure potassium for the first time.",
+    "He sent electricity through a material called potash.",
+    "Tiny, shiny drops of metal appeared.",
+    "Some of them burst into flames right away!",
+    "His cousin said that Davy danced around the room with joy.",
+    "So the next time you eat a banana, look for the K.",
+    "You cannot see it, but it is hard at work inside you."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Bananas are the only food that has potassium in it.",
+     "Potassium is a wild metal, but in food it safely helps your body.",
+     "Humphry Davy was the first person to grow and eat a banana.",
+     "Potassium is a purple gas that people should never eat or even touch."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage tells about potassium in food, which helps the body, and pure potassium, which is a wild metal."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Where does the symbol K come from?",
+    "choices": [
+     "An old Latin word",
+     "The name of a scientist",
+     "The first letter of a fruit",
+     "The name of a king"
+    ],
+    "answer": 0,
+    "evidence": [
+     9
+    ],
+    "explain": "Paragraph 2 says the K comes from an old Latin word, kalium."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How is potassium in food different from pure potassium?",
+    "choices": [
+     "Potassium in food is purple, but pure potassium is yellow.",
+     "Potassium in food is a metal, but pure potassium is a kind of fruit.",
+     "Potassium in food needs oil, but pure potassium needs water.",
+     "Potassium in food is safe, but pure potassium burns in water."
+    ],
+    "answer": 3,
+    "evidence": [
+     15,
+     13,
+     16
+    ],
+    "explain": "Pure potassium burns when it touches water. The potassium in food is joined with other things, so it is safe."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 2,
+    "prompt": "What would most likely happen if a scientist dropped pure potassium into a cup of water?",
+    "choices": [
+     "It would turn into a piece of soft fruit.",
+     "It would sit quietly at the bottom of the cup.",
+     "It would fizz, get hot, and burn.",
+     "It would turn into oil after a few hours."
+    ],
+    "answer": 2,
+    "evidence": [
+     13,
+     14
+    ],
+    "explain": "The passage says it fizzes, gets very hot, and burns if it touches water."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"steady\" in paragraph 1?",
+    "choices": [
+     "loud and scary",
+     "even and regular",
+     "fast, then slow",
+     "weak and tired"
+    ],
+    "answer": 1,
+    "evidence": [
+     4
+    ],
+    "explain": "A steady heartbeat goes on in an even way: beat, beat, beat.",
+    "target": [
+     "steady"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "element",
+    "forms": [
+     "element"
+    ],
+    "pos": "noun",
+    "en": "One of the basic things that everything is made of.",
+    "ko": "원소"
+   },
+   {
+    "word": "potassium",
+    "forms": [
+     "potassium"
+    ],
+    "pos": "noun",
+    "en": "An element with the symbol K.",
+    "ko": "칼륨"
+   },
+   {
+    "word": "nerve",
+    "forms": [
+     "nerves"
+    ],
+    "pos": "noun",
+    "en": "A tiny path that carries messages in your body.",
+    "ko": "신경"
+   },
+   {
+    "word": "steady",
+    "forms": [
+     "steady"
+    ],
+    "pos": "adjective",
+    "en": "Even and regular.",
+    "ko": "고른, 일정한"
+   },
+   {
+    "word": "symbol",
+    "forms": [
+     "symbol"
+    ],
+    "pos": "noun",
+    "en": "A letter or picture that stands for something.",
+    "ko": "기호"
+   },
+   {
+    "word": "flame",
+    "forms": [
+     "flame",
+     "flames"
+    ],
+    "pos": "noun",
+    "en": "The hot, bright part of a fire.",
+    "ko": "불꽃"
+   },
+   {
+    "word": "fizz",
+    "forms": [
+     "fizzes",
+     "fizz"
+    ],
+    "pos": "verb",
+    "en": "To make many tiny bubbles.",
+    "ko": "쉬익 거품이 나다"
+   }
+  ],
+  "summary": "Potassium is an element that helps your muscles, heart, and nerves. Its symbol is K, from the Latin word kalium. Pure potassium is a soft metal that burns in water, but the potassium in food is safe. Humphry Davy first found the pure metal in 1807.",
+  "factNotes": [
+   "기호 K = kalium, 1807년 Humphry Davy가 전기로 분리, 물과 반응해 보라색 불꽃 (RSC, LiveScience)",
+   "사촌 Edmund Davy의 증언: 기뻐서 방을 돌며 춤췄다고 전해짐. 지문은 His cousin said로 표기",
+   "섭취량이나 건강 효능 수치는 쓰지 않음"
+  ]
+ },
+ {
+  "id": "S5-G1-08",
+  "title": "Why Is It Night in New York?",
+  "short": "Time Zones",
+  "topic": "science",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Ben lives in Seoul, and his cousin Ella lives in New York.",
+    "One Saturday morning in winter, Ben called her at nine o'clock.",
+    "Ella was wearing pajamas, and the sky behind her was dark.",
+    "\"Good morning!\" said Ben.",
+    "\"It is not morning here,\" said Ella, laughing.",
+    "\"It is seven o'clock on Friday evening!\""
+   ],
+   [
+    "Why was the time so different?",
+    "Earth is a giant ball that spins all day long.",
+    "The side that faces the sun has day, and the other side has night.",
+    "When Seoul turns toward the sun, New York turns away from it."
+   ],
+   [
+    "Earth needs 24 hours to spin around once.",
+    "So people cut the world into parts called time zones, a bit like slices of an orange.",
+    "As you move from one zone to the next, the clock usually changes by one hour.",
+    "Places to the east see the sun first, so their clocks are ahead."
+   ],
+   [
+    "Guam is east of Korea, so its clocks are one hour ahead of Seoul.",
+    "When it is noon in Seoul, it is already one o'clock in Guam.",
+    "Japan has the same time as Korea.",
+    "China is very wide, but the whole country uses just one time.",
+    "In winter, New York is 14 hours behind Seoul."
+   ],
+   [
+    "Ben looked at his clock again and smiled.",
+    "\"You are still in yesterday!\" he said.",
+    "\"And you are already in tomorrow,\" said Ella.",
+    "\"So tell me, is Saturday fun?\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Earth spins, so different places have different times.",
+     "People in New York always sleep later than people in Seoul.",
+     "The sun moves around Earth one time every single day.",
+     "Every country in the world uses the same clock."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The story and the facts both show that Earth's spin gives different places different times."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "How is the time in Guam different from the time in Seoul?",
+    "choices": [
+     "Guam is 14 hours behind.",
+     "Guam is one whole day behind.",
+     "The time is the same.",
+     "Guam is one hour ahead."
+    ],
+    "answer": 3,
+    "evidence": [
+     15,
+     16
+    ],
+    "explain": "Paragraph 4 says clocks in Guam are one hour ahead of Seoul."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer talk about slices of an orange?",
+    "choices": [
+     "To tell readers what Ella ate for dinner on Friday",
+     "To explain that Earth is orange when the sun shines on it",
+     "To help readers picture how the world is cut into time zones",
+     "To show that oranges grow in many different time zones all over the world"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "Slices of an orange are easy to picture. They help us see how the world is cut into parts."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 2,
+    "prompt": "It is three o'clock in the afternoon in Seoul. What time is it in Guam?",
+    "choices": [
+     "Two o'clock in the afternoon",
+     "Four o'clock in the afternoon",
+     "Three o'clock in the afternoon",
+     "Three o'clock in the morning"
+    ],
+    "answer": 1,
+    "evidence": [
+     15,
+     16
+    ],
+    "explain": "Guam is one hour ahead. One hour after three o'clock is four o'clock."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"spins\" in paragraph 2?",
+    "choices": [
+     "turns around",
+     "jumps up high",
+     "grows bigger",
+     "stands still"
+    ],
+    "answer": 0,
+    "evidence": [
+     8
+    ],
+    "explain": "To spin is to turn around and around, like a basketball on a finger.",
+    "target": [
+     "spins"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "time zone",
+    "forms": [
+     "time zones"
+    ],
+    "pos": "phrase",
+    "en": "A part of the world where clocks show the same time.",
+    "ko": "시간대"
+   },
+   {
+    "word": "spin",
+    "forms": [
+     "spins",
+     "spin"
+    ],
+    "pos": "verb",
+    "en": "To turn around and around.",
+    "ko": "돌다"
+   },
+   {
+    "word": "ahead",
+    "forms": [
+     "ahead"
+    ],
+    "pos": "adverb",
+    "en": "In front, or later on the clock.",
+    "ko": "앞선, 빠른"
+   },
+   {
+    "word": "behind",
+    "forms": [
+     "behind"
+    ],
+    "pos": "adverb",
+    "en": "After, or earlier on the clock.",
+    "ko": "뒤처진, 늦은"
+   },
+   {
+    "word": "east",
+    "forms": [
+     "east"
+    ],
+    "pos": "noun",
+    "en": "The side where the sun comes up.",
+    "ko": "동쪽"
+   },
+   {
+    "word": "slice",
+    "forms": [
+     "slices"
+    ],
+    "pos": "noun",
+    "en": "A thin piece cut from something.",
+    "ko": "조각"
+   },
+   {
+    "word": "noon",
+    "forms": [
+     "noon"
+    ],
+    "pos": "noun",
+    "en": "Twelve o'clock in the day.",
+    "ko": "정오"
+   }
+  ],
+  "summary": "Ben in Seoul calls Ella in New York, where it is still the evening before. Earth spins, so some places have day while others have night. People cut the world into time zones. Guam is one hour ahead of Seoul, and Japan has the same time as Korea.",
+  "factNotes": [
+   "서울 UTC+9, 괌 UTC+10, 뉴욕 겨울 UTC-5 (시차 14시간), 일본은 한국과 같음, 중국은 단일 시간대 (timeanddate 계열)",
+   "토요일 오전 9시 서울 = 금요일 저녁 7시 뉴욕 (겨울)",
+   "30분 단위 시간대는 난도를 고려해 usually로만 표현함"
+  ]
+ },
+ {
   "id": "S5-G1-09",
   "title": "Heungbu and Nolbu: The Swallow's Gift",
   "short": "Heungbu and Nolbu",
@@ -2192,6 +2614,254 @@
   ]
  },
  {
+  "id": "S5-G2-05",
+  "title": "Sono: From Building Houses to Flying Planes",
+  "short": "Sono",
+  "topic": "other",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Have you ever stayed at a Sono hotel or watched the Goyang Sono Skygunners play basketball?",
+    "The name Sono is now on hotels, pools, ski slopes, and jerseys.",
+    "But the company did not start with any of those things."
+   ],
+   [
+    "In 1979, a man named Seo Hong-song started a small company in the city of Pohang.",
+    "Its name was Daemyung Housing, and its job was to build homes.",
+    "Later, the company tried something new, and it began to build places where families could rest and play.",
+    "One of them was Vivaldi Park in Hongcheon, where people can ski in winter.",
+    "In summer, visitors splash in the big waves of its water park, Ocean World."
+   ],
+   [
+    "For about 40 years, people knew the company by the name Daemyung.",
+    "Then, in 2019, it began to use a new name, Sono.",
+    "The name comes from sogno, an Italian word that means \"dream.\"",
+    "It is short, so people in many countries can say it easily."
+   ],
+   [
+    "In 2023, Sono started a professional basketball team in Goyang.",
+    "In 2025, it took control of an airline called T'way Air, which now flies with the name Trinity Airways.",
+    "Why would a hotel company want an airline?",
+    "Think about a family trip: first you need a plane, and then you need a place to sleep.",
+    "Now one group can help with both parts of the trip."
+   ],
+   [
+    "Sono's story shows that a company can grow and change, one step at a time.",
+    "It began with homes, moved on to vacations, and then reached the sky."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Sono is a basketball team that later learned how to build homes.",
+     "Sono has been an airline since it started in Pohang in 1979.",
+     "Sono changed its name because nobody liked to stay at its hotels.",
+     "Sono started by building homes and grew into many businesses."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "The passage follows Sono from homes to resorts, a basketball team, and an airline."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What does the Italian word \"sogno\" mean?",
+    "choices": [
+     "House",
+     "Dream",
+     "Ocean",
+     "Plane"
+    ],
+    "answer": 1,
+    "evidence": [
+     11
+    ],
+    "explain": "Paragraph 3 says sogno is an Italian word that means \"dream.\""
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "Which one happened LAST?",
+    "choices": [
+     "The company began to use the name Sono.",
+     "The company started a team in Goyang.",
+     "The company took control of an airline.",
+     "The company began to build homes for people."
+    ],
+    "answer": 2,
+    "evidence": [
+     14
+    ],
+    "explain": "Homes came in 1979, the name Sono in 2019, the team in 2023, and the airline in 2025."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why does an airline fit well with a hotel company?",
+    "choices": [
+     "Travelers often need both a flight and a room.",
+     "Pilots are the only people who sleep in hotels.",
+     "Hotels need planes to carry their beds and pools.",
+     "An airline can make the ski slopes much colder."
+    ],
+    "answer": 0,
+    "evidence": [
+     16,
+     17
+    ],
+    "explain": "A family trip needs a plane and a place to sleep, so one group can help with both."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"professional\" in paragraph 4?",
+    "choices": [
+     "made of children",
+     "played just for fun",
+     "very old",
+     "doing it as a job"
+    ],
+    "answer": 3,
+    "evidence": [
+     13
+    ],
+    "explain": "Professional players play as their job, and they are paid for it.",
+    "target": [
+     "professional"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "company",
+    "forms": [
+     "company"
+    ],
+    "pos": "noun",
+    "en": "A group of people who work together to sell things or help people.",
+    "ko": "회사"
+   },
+   {
+    "word": "slope",
+    "forms": [
+     "slopes"
+    ],
+    "pos": "noun",
+    "en": "The side of a hill.",
+    "ko": "경사면"
+   },
+   {
+    "word": "housing",
+    "forms": [
+     "housing"
+    ],
+    "pos": "noun",
+    "en": "Homes for people to live in.",
+    "ko": "주택"
+   },
+   {
+    "word": "professional",
+    "forms": [
+     "professional"
+    ],
+    "pos": "adjective",
+    "en": "Doing something as a job.",
+    "ko": "프로의"
+   },
+   {
+    "word": "airline",
+    "forms": [
+     "airline"
+    ],
+    "pos": "noun",
+    "en": "A company that flies people on planes.",
+    "ko": "항공사"
+   },
+   {
+    "word": "take control of",
+    "forms": [
+     "took control of"
+    ],
+    "pos": "phrase",
+    "en": "To begin to lead or run something.",
+    "ko": "경영권을 갖다"
+   },
+   {
+    "word": "vacation",
+    "forms": [
+     "vacations"
+    ],
+    "pos": "noun",
+    "en": "A time to rest and travel.",
+    "ko": "휴가"
+   }
+  ],
+  "summary": "Sono began in 1979 as Daemyung Housing, a company that built homes. Later it built places like Vivaldi Park, and in 2019 it began to use the name Sono, from an Italian word for dream. It also has a basketball team in Goyang and an airline.",
+  "factNotes": [
+   "1979년 대명주택 창업 (서홍송), 2019년 소노 브랜드, 이탈리아어 sogno=꿈 (Bizhankook 2026)",
+   "2023년 고양 소노 스카이거너스 창단 (Wikipedia)",
+   "2025년 티웨이항공 경영권 확보, 2026-09-10 트리니티항공으로 운항 (Korea Times 2026-08-31)",
+   "그룹명은 2026년 소노트리니티그룹으로 변경 (JoongAng 2026-05). 지문은 Sono로 통일함"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Later,",
+     "the company tried something new,",
+     "and it began to build places",
+     "where families could rest and play."
+    ],
+    "core": "The company built places.",
+    "easy": "The company did a new thing. It built places, and families could rest and play there.",
+    "ko": "나중에 그 회사는 새로운 일을 시도했고, 가족들이 쉬고 놀 수 있는 장소를 짓기 시작했다.",
+    "tip": "where 뒤의 말은 places가 어떤 곳인지 설명해요.",
+    "choices": [
+     "The company built places for families to have fun.",
+     "The company stopped building things.",
+     "Families built the places by themselves."
+    ],
+    "answer": 0,
+    "sid": 6,
+    "text": "Later, the company tried something new, and it began to build places where families could rest and play."
+   },
+   {
+    "chunks": [
+     "In 2025,",
+     "it took control of an airline",
+     "called T'way Air,",
+     "which now flies with the name Trinity Airways."
+    ],
+    "core": "It took control of an airline.",
+    "easy": "Sono began to lead an airline. The airline was T'way Air, and its new name is Trinity Airways.",
+    "ko": "2025년에 그 회사는 티웨이항공의 경영권을 갖게 되었고, 그 항공사는 지금 트리니티항공이라는 이름으로 운항한다.",
+    "tip": "which는 바로 앞의 T'way Air를 다시 가리켜요.",
+    "choices": [
+     "Sono sold all of its planes.",
+     "The airline has a new name now.",
+     "Trinity Airways is a hotel."
+    ],
+    "answer": 1,
+    "sid": 14,
+    "text": "In 2025, it took control of an airline called T'way Air, which now flies with the name Trinity Airways."
+   }
+  ]
+ },
+ {
   "id": "S5-G2-06",
   "title": "UNICEF: Helping Every Child",
   "short": "UNICEF",
@@ -2439,6 +3109,269 @@
     "answer": 0,
     "sid": 19,
     "text": "A child who received a cup of milk long ago may now be a grandparent who helps others."
+   }
+  ]
+ },
+ {
+  "id": "S5-G3-01",
+  "title": "Descartes: The Man Who Doubted Everything",
+  "short": "Descartes",
+  "topic": "people",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Close your eyes and imagine that everything around you is only a dream.",
+    "How could you prove that it is not?",
+    "About 400 years ago, a French thinker named René Descartes asked himself this strange question."
+   ],
+   [
+    "Descartes was born in 1596, and he loved math because its answers were clear and certain.",
+    "He wanted other kinds of knowledge to be just as certain, so he tried an unusual game in his mind.",
+    "He decided to doubt everything, even the things that he could see and touch.",
+    "A stick in water looks bent, but it is really straight, so our eyes can fool us.",
+    "Dreams can feel real while we are asleep, so perhaps even his chair and his warm fire were not real."
+   ],
+   [
+    "Then Descartes noticed something that he could not doubt.",
+    "While he was doubting, he was thinking, and somebody had to be there to do the thinking.",
+    "He wrote a short sentence that became one of the most famous in history: \"I think, therefore I am.\"",
+    "It means that if you are thinking, you can be sure that you exist."
+   ],
+   [
+    "Descartes also changed the way people do math.",
+    "There is an old story that he was lying in bed one morning, watching a fly walk across the ceiling.",
+    "He wondered how to tell someone exactly where the fly was.",
+    "He realized that two numbers were enough: how far it was from one wall, and how far it was from the wall next to it.",
+    "Nobody knows if the fly was real, but Descartes did help to create this way of using numbers to show a place.",
+    "Today we call those numbers coordinates, and we use them in maps, graphs, and video games."
+   ],
+   [
+    "Doubting did not make Descartes give up.",
+    "Instead, it helped him look for ideas that were strong enough to trust.",
+    "The next time you feel sure about something, try his game and ask, \"Could I be wrong?\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Descartes used doubt to look for ideas he could trust, and he helped math, too.",
+     "Descartes was a dreamer who slept all day and never finished any of his work.",
+     "Descartes proved that everything we can see and touch is only a long dream.",
+     "Descartes became famous because he caught a fly on the ceiling of his bedroom."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage tells how Descartes doubted everything to find certain ideas, and how he helped math."
+   },
+   {
+    "qid": "q2",
+    "type": "proof",
+    "difficulty": 3,
+    "prompt": "Which sentence BEST supports the idea that our eyes can be wrong?",
+    "choices": [
+     "\"Descartes also changed the way people do math.\"",
+     "\"He wondered how to tell someone exactly where the fly was.\"",
+     "\"A stick in water looks bent, but it is really straight, so our eyes can fool us.\"",
+     "\"It means that if you are thinking, you can be sure that you exist.\""
+    ],
+    "answer": 2,
+    "evidence": [
+     7
+    ],
+    "explain": "The stick looks bent but is really straight. That is an example of our eyes being wrong."
+   },
+   {
+    "qid": "q3",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why could Descartes NOT doubt that he existed?",
+    "choices": [
+     "His friends told him that he was a real person.",
+     "Doubting is thinking, and someone must do the thinking.",
+     "He could see himself in a mirror every single morning.",
+     "He knew that people in dreams never ask any questions."
+    ],
+    "answer": 1,
+    "evidence": [
+     10,
+     12
+    ],
+    "explain": "While he was doubting, he was thinking. Someone had to be there to do the thinking."
+   },
+   {
+    "qid": "q4",
+    "type": "fact",
+    "difficulty": 2,
+    "prompt": "What do two numbers tell us in the story of the fly?",
+    "choices": [
+     "How many legs it has",
+     "How old the fly is",
+     "How fast the fly can walk",
+     "Where the fly is"
+    ],
+    "answer": 3,
+    "evidence": [
+     16,
+     15
+    ],
+    "explain": "The two numbers show how far the fly is from two walls, so they tell us where it is."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"certain\" in paragraph 2?",
+    "choices": [
+     "sure",
+     "strange",
+     "easy to forget",
+     "very funny"
+    ],
+    "answer": 0,
+    "evidence": [
+     4,
+     5
+    ],
+    "explain": "Certain means sure, with no doubt.",
+    "target": [
+     "certain"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "doubt",
+    "forms": [
+     "doubt",
+     "doubting",
+     "Doubting"
+    ],
+    "pos": "verb",
+    "en": "To think that something may not be true.",
+    "ko": "의심하다"
+   },
+   {
+    "word": "certain",
+    "forms": [
+     "certain"
+    ],
+    "pos": "adjective",
+    "en": "Sure.",
+    "ko": "확실한"
+   },
+   {
+    "word": "imagine",
+    "forms": [
+     "imagine"
+    ],
+    "pos": "verb",
+    "en": "To make a picture in your mind.",
+    "ko": "상상하다"
+   },
+   {
+    "word": "prove",
+    "forms": [
+     "prove"
+    ],
+    "pos": "verb",
+    "en": "To show that something is true.",
+    "ko": "증명하다"
+   },
+   {
+    "word": "exist",
+    "forms": [
+     "exist"
+    ],
+    "pos": "verb",
+    "en": "To be real.",
+    "ko": "존재하다"
+   },
+   {
+    "word": "therefore",
+    "forms": [
+     "therefore"
+    ],
+    "pos": "adverb",
+    "en": "So.",
+    "ko": "그러므로"
+   },
+   {
+    "word": "coordinate",
+    "forms": [
+     "coordinates"
+    ],
+    "pos": "noun",
+    "en": "A number that shows where something is.",
+    "ko": "좌표"
+   },
+   {
+    "word": "bent",
+    "forms": [
+     "bent"
+    ],
+    "pos": "adjective",
+    "en": "Not straight.",
+    "ko": "구부러진"
+   }
+  ],
+  "summary": "Descartes was a French thinker who tried to doubt everything. He found one thing he could not doubt: he was thinking, so he existed. He also helped create coordinates, two numbers that show where something is. His doubt helped him find ideas he could trust.",
+  "factNotes": [
+   "1596~1650, 프랑스 (Wikipedia). 「방법서설」 1637년의 I think, therefore I am",
+   "꿈과 난로 옆 의자의 비유는 「성찰」에서 옴",
+   "천장의 파리는 전해지는 이야기이며 사실 여부가 확인되지 않음 (plus.maths.org). 지문에 Nobody knows if the fly was real로 명시함",
+   "물속 막대는 감각의 착각을 보여 주는 전통적 예시"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "While he was doubting,",
+     "he was thinking,",
+     "and somebody had to be there",
+     "to do the thinking."
+    ],
+    "core": "He was thinking.",
+    "easy": "To doubt is to think. If there is thinking, there must be a person who thinks.",
+    "ko": "그가 의심하는 동안 그는 생각하고 있었고, 그 생각을 하는 누군가가 그곳에 있어야 했다.",
+    "tip": "While은 '~하는 동안'이라는 뜻이에요.",
+    "choices": [
+     "Nobody was thinking.",
+     "If there is thinking, there is a thinker.",
+     "He stopped thinking when he doubted."
+    ],
+    "answer": 1,
+    "sid": 10,
+    "text": "While he was doubting, he was thinking, and somebody had to be there to do the thinking."
+   },
+   {
+    "chunks": [
+     "Nobody knows if the fly was real,",
+     "but Descartes did help",
+     "to create this way of using numbers",
+     "to show a place."
+    ],
+    "core": "Descartes helped to create a way.",
+    "easy": "The fly story may not be true. But it is true that Descartes helped to make this number idea.",
+    "ko": "그 파리가 진짜였는지는 아무도 모르지만, 데카르트가 숫자로 위치를 나타내는 이 방법을 만드는 데 도움을 준 것은 사실이다.",
+    "tip": "did help는 '정말로 도왔다'라고 힘주어 말하는 표현이에요.",
+    "choices": [
+     "The fly story is surely true.",
+     "Descartes did not like numbers.",
+     "The story may not be true, but his math idea is real."
+    ],
+    "answer": 2,
+    "sid": 17,
+    "text": "Nobody knows if the fly was real, but Descartes did help to create this way of using numbers to show a place."
    }
   ]
  },
@@ -2696,6 +3629,264 @@
     "answer": 2,
     "sid": 16,
     "text": "\"Notice that both writers care about animals, but they disagree about the best way to help them,\" he said."
+   }
+  ]
+ },
+ {
+  "id": "S5-G3-03",
+  "title": "Donald Trump: Builder, TV Host, President",
+  "short": "Donald Trump",
+  "topic": "people",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Some people have one job for their whole life, but Donald Trump has had several very different ones.",
+    "He was born in 1946 in Queens, a part of New York City."
+   ],
+   [
+    "His father, Fred, built and rented out homes, and young Donald learned about the business from him.",
+    "After college, he joined the family company and began to work on large buildings in Manhattan, the busy center of the city.",
+    "In 1983, he opened Trump Tower, a tall building with shops, offices, and homes.",
+    "He put his name on hotels, golf courses, and many other things.",
+    "Not every plan worked, and some of his businesses, such as casinos, ran into serious money trouble."
+   ],
+   [
+    "In 2004, many Americans began to see him on television.",
+    "He was the host of The Apprentice, a show in which people competed for a job at one of his companies.",
+    "When someone lost, he said two short words that became famous: \"You're fired!\""
+   ],
+   [
+    "In 2015, Trump said that he wanted to be president of the United States.",
+    "He had never been elected to any job before, but he won the election in 2016.",
+    "He ran again in 2020 and lost to Joe Biden.",
+    "Then he won in 2024 and became president for the second time in January 2025.",
+    "Only one other president, Grover Cleveland, had ever left the job and come back after losing.",
+    "That is why Trump is called both the 45th and the 47th president."
+   ],
+   [
+    "A president makes decisions that change many lives, so people often have strong feelings about him.",
+    "Many Americans support Trump's ideas, and many others disagree with them.",
+    "In a democracy, people can say what they think, listen to each other, and choose their leaders by voting."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is this passage mainly about?",
+    "choices": [
+     "How to build a tall tower in the middle of a city",
+     "Why all Americans agree about their presidents",
+     "The different jobs Donald Trump has had in his life",
+     "How a television show chooses a new president"
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage follows his work in business, on television, and as president."
+   },
+   {
+    "qid": "q2",
+    "type": "proof",
+    "difficulty": 3,
+    "prompt": "Which sentence BEST supports the idea that Trump's businesses did not always do well?",
+    "choices": [
+     "\"He put his name on hotels, golf courses, and many other things.\"",
+     "\"Not every plan worked, and some of his businesses, such as casinos, ran into serious money trouble.\"",
+     "\"In 1983, he opened Trump Tower, a tall building with shops, offices, and homes.\"",
+     "\"In 2004, many Americans began to see him on television.\""
+    ],
+    "answer": 1,
+    "evidence": [
+     7
+    ],
+    "explain": "This sentence says some plans did not work and some businesses had money trouble."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "Which one happened FIRST?",
+    "choices": [
+     "He opened Trump Tower.",
+     "He became a television host.",
+     "He lost an election to Joe Biden.",
+     "He became president for the second time."
+    ],
+    "answer": 0,
+    "evidence": [
+     5
+    ],
+    "explain": "Trump Tower opened in 1983. The TV show began in 2004, and the elections came later."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why does Trump have two numbers, 45th and 47th?",
+    "choices": [
+     "He was president in two different countries.",
+     "He was 45 years old when he became the 47th president.",
+     "He won two elections in the very same year.",
+     "Another person was president between his two times."
+    ],
+    "answer": 3,
+    "evidence": [
+     13,
+     14,
+     16
+    ],
+    "explain": "He was the 45th president, then he lost to Joe Biden, who was the 46th. Later he came back as the 47th."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"competed\" in paragraph 3?",
+    "choices": [
+     "cooked dinner",
+     "tried to win",
+     "went to sleep",
+     "gave a present"
+    ],
+    "answer": 1,
+    "evidence": [
+     9
+    ],
+    "explain": "To compete is to try to win against other people.",
+    "target": [
+     "competed"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "host",
+    "forms": [
+     "host"
+    ],
+    "pos": "noun",
+    "en": "A person who leads a TV show.",
+    "ko": "진행자"
+   },
+   {
+    "word": "compete",
+    "forms": [
+     "competed"
+    ],
+    "pos": "verb",
+    "en": "To try to win against others.",
+    "ko": "경쟁하다"
+   },
+   {
+    "word": "elect",
+    "forms": [
+     "elected"
+    ],
+    "pos": "verb",
+    "en": "To choose someone by voting.",
+    "ko": "선출하다"
+   },
+   {
+    "word": "election",
+    "forms": [
+     "election"
+    ],
+    "pos": "noun",
+    "en": "A time when people vote for leaders.",
+    "ko": "선거"
+   },
+   {
+    "word": "democracy",
+    "forms": [
+     "democracy"
+    ],
+    "pos": "noun",
+    "en": "A country where people choose their leaders by voting.",
+    "ko": "민주주의"
+   },
+   {
+    "word": "support",
+    "forms": [
+     "support"
+    ],
+    "pos": "verb",
+    "en": "To agree with and help.",
+    "ko": "지지하다"
+   },
+   {
+    "word": "disagree",
+    "forms": [
+     "disagree"
+    ],
+    "pos": "verb",
+    "en": "To think in a different way.",
+    "ko": "동의하지 않다"
+   },
+   {
+    "word": "serious",
+    "forms": [
+     "serious"
+    ],
+    "pos": "adjective",
+    "en": "Not small; important.",
+    "ko": "심각한"
+   }
+  ],
+  "summary": "Donald Trump was born in New York in 1946. He worked in the building business, hosted a TV show, and became the 45th and 47th president of the United States. Many Americans support him, and many disagree with him. In a democracy, people choose their leaders by voting.",
+  "factNotes": [
+   "1946-06-14 퀸스 출생, 아버지 Fred는 부동산 사업가 (Trump Library, History.com)",
+   "Trump Tower 1983, The Apprentice 2004~2015 (Biography, Miller Center)",
+   "카지노 등 파산 신청 6건은 ran into serious money trouble로 표현 (Wikipedia)",
+   "2016 당선, 2020 패배, 2024 당선, 2025-01-20 취임. 연임이 끊긴 뒤 복귀한 대통령은 Cleveland 이후 두 번째 (Trump Library)",
+   "칭찬·비판·정책 평가 없이 이력만 기술함. 공개 직전 재확인 필요 (2026-12-25 기준 재임 중)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Only one other president, Grover Cleveland,",
+     "had ever left the job",
+     "and come back after losing."
+    ],
+    "core": "One other president had come back.",
+    "easy": "Trump lost and came back. Before him, just one president, Grover Cleveland, did the same thing.",
+    "ko": "선거에서 진 뒤 자리를 떠났다가 돌아온 대통령은 그로버 클리블랜드 한 명뿐이었다.",
+    "tip": "쉼표 사이의 이름은 바로 앞의 one other president가 누구인지 알려 줘요.",
+    "choices": [
+     "Many presidents came back after losing.",
+     "Grover Cleveland never became president.",
+     "Before Trump, just one president did this."
+    ],
+    "answer": 2,
+    "sid": 15,
+    "text": "Only one other president, Grover Cleveland, had ever left the job and come back after losing."
+   },
+   {
+    "chunks": [
+     "In a democracy,",
+     "people can say what they think,",
+     "listen to each other,",
+     "and choose their leaders by voting."
+    ],
+    "core": "People can say, listen, and choose.",
+    "easy": "In a democracy, people can do three things. They can speak, they can listen, and they can vote.",
+    "ko": "민주주의에서 사람들은 자신의 생각을 말하고, 서로의 말을 듣고, 투표로 지도자를 뽑을 수 있다.",
+    "tip": "can 하나가 say, listen, choose 세 가지에 모두 이어져요.",
+    "choices": [
+     "People can speak, listen, and vote.",
+     "Only leaders can speak.",
+     "People must all think the same thing."
+    ],
+    "answer": 0,
+    "sid": 19,
+    "text": "In a democracy, people can say what they think, listen to each other, and choose their leaders by voting."
    }
   ]
  },
@@ -3831,6 +5022,473 @@
   ]
  },
  {
+  "id": "S5-P1-04",
+  "title": "Magnesium: The Bright White Metal",
+  "short": "Magnesium",
+  "topic": "science",
+  "level": 1,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Boom! A firework bursts in the night sky with a bright white light.",
+    "The secret may be a metal called magnesium.",
+    "When magnesium burns, it makes a white light that is too bright to look at.",
+    "That is why people put it in fireworks and sparklers."
+   ],
+   [
+    "Magnesium is an element, and its symbol is Mg.",
+    "It is a silvery metal, and it is very light to carry.",
+    "Workers often mix it with other metals to make things strong but not heavy.",
+    "You can find it in some laptops, cameras, and car parts."
+   ],
+   [
+    "Now look at a green leaf.",
+    "There is magnesium in there, too!",
+    "Leaves are green because they have something called chlorophyll.",
+    "Chlorophyll catches sunlight, and the plant uses that light to make its food.",
+    "In the middle of each tiny piece of chlorophyll, there is one bit of magnesium.",
+    "Without magnesium, a leaf cannot stay green, and it slowly turns yellow."
+   ],
+   [
+    "Your body needs magnesium as well.",
+    "Much of it is in your bones, and it also helps your muscles work.",
+    "You can get it from nuts, beans, and dark green vegetables.",
+    "Even chocolate has some, but that does not mean you can have chocolate for dinner!"
+   ],
+   [
+    "So magnesium can light up the sky, help a leaf, and help you run.",
+    "Do not worry, because the magnesium in your food will not burn or flash.",
+    "The next time you see a firework or a leaf, you can say, \"Hello, Mg!\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Fireworks are dangerous, so people should stop using them.",
+     "Chocolate is the best food for people who want strong bones and big muscles.",
+     "Magnesium is useful in bright lights, light metals, plants, and our bodies.",
+     "Leaves turn yellow every time a firework bursts in the sky."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "Each paragraph tells about a different place where magnesium is useful."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What color of light does burning magnesium make?",
+    "choices": [
+     "White",
+     "Purple",
+     "Green",
+     "Yellow"
+    ],
+    "answer": 0,
+    "evidence": [
+     3
+    ],
+    "explain": "Paragraph 1 says burning magnesium makes a white light."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT true about magnesium?",
+    "choices": [
+     "Its symbol is Mg.",
+     "It is found in your bones.",
+     "It is used in some laptops.",
+     "It is a very heavy metal."
+    ],
+    "answer": 3,
+    "evidence": [
+     6
+    ],
+    "explain": "Magnesium is a light metal, not a heavy one. The other three are in the passage."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 2,
+    "prompt": "A plant does not have enough magnesium. What will most likely happen?",
+    "choices": [
+     "Its leaves will burn with a white light.",
+     "Its leaves will slowly turn yellow.",
+     "Its leaves will turn into silvery metal.",
+     "Its leaves will get greener every day."
+    ],
+    "answer": 1,
+    "evidence": [
+     14
+    ],
+    "explain": "The passage says a leaf cannot stay green without magnesium, and it slowly turns yellow."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"mix\" in paragraph 2?",
+    "choices": [
+     "take apart",
+     "paint white",
+     "put together",
+     "throw away"
+    ],
+    "answer": 2,
+    "evidence": [
+     7
+    ],
+    "explain": "To mix things is to put them together.",
+    "target": [
+     "mix"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "magnesium",
+    "forms": [
+     "magnesium"
+    ],
+    "pos": "noun",
+    "en": "A light metal element with the symbol Mg.",
+    "ko": "마그네슘"
+   },
+   {
+    "word": "burst",
+    "forms": [
+     "bursts"
+    ],
+    "pos": "verb",
+    "en": "To break open suddenly.",
+    "ko": "터지다"
+   },
+   {
+    "word": "sparkler",
+    "forms": [
+     "sparklers"
+    ],
+    "pos": "noun",
+    "en": "A small stick that burns with bright sparks.",
+    "ko": "스파클러(손에 드는 불꽃)"
+   },
+   {
+    "word": "chlorophyll",
+    "forms": [
+     "chlorophyll"
+    ],
+    "pos": "noun",
+    "en": "The green thing in leaves that catches sunlight.",
+    "ko": "엽록소"
+   },
+   {
+    "word": "mix",
+    "forms": [
+     "mix"
+    ],
+    "pos": "verb",
+    "en": "To put things together.",
+    "ko": "섞다"
+   },
+   {
+    "word": "muscle",
+    "forms": [
+     "muscles"
+    ],
+    "pos": "noun",
+    "en": "A part of the body that helps you move.",
+    "ko": "근육"
+   },
+   {
+    "word": "flash",
+    "forms": [
+     "flash"
+    ],
+    "pos": "verb",
+    "en": "To shine brightly for a short time.",
+    "ko": "번쩍이다"
+   }
+  ],
+  "summary": "Magnesium is a light, silvery metal with the symbol Mg. It burns with a bright white light, so it is used in fireworks. Plants need it to stay green, and people need it for their bones and muscles. It is found in nuts, beans, and green vegetables.",
+  "factNotes": [
+   "밝은 흰빛, 불꽃놀이·스파클러, 노트북·카메라 소재, 엽록소 중심 원자 (RSC)",
+   "몸속 마그네슘은 뼈에 많음, 견과류·콩·녹색 채소·초콜릿에 있음 (RSC Education). 지문에는 양을 쓰지 않음",
+   "마그네슘 부족 시 잎이 노래짐 (식물 영양 일반 사실)"
+  ]
+ },
+ {
+  "id": "S5-P2-01",
+  "title": "Jung Kwan Jang and the Little Red Root",
+  "short": "Jung Kwan Jang",
+  "topic": "other",
+  "level": 2,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Look at a ginseng root, and you may see something funny.",
+    "It often looks like a little person with arms and legs!",
+    "In Korea, people have grown ginseng and used it for a very long time.",
+    "One of the most famous ginseng names in Korea is Jung Kwan Jang."
+   ],
+   [
+    "What does the company make?",
+    "It takes fresh ginseng roots that have grown for six years.",
+    "Workers wash the roots, steam them, and then dry them.",
+    "This turns the pale roots a deep red brown, so they are called red ginseng.",
+    "The company sells the whole roots, and it also makes them into thick syrup, small drink packs, and candy."
+   ],
+   [
+    "The story began long ago, in 1899.",
+    "At that time, King Gojong's government opened an office to take care of red ginseng.",
+    "For almost one hundred years, only the government could make and sell it.",
+    "Some sellers tried to trick people with fake ginseng.",
+    "So the real product got a special name, Jung Kwan Jang, which told buyers, \"This one was made the right way.\""
+   ],
+   [
+    "In 1996, the rule changed, and other companies could sell red ginseng, too.",
+    "Now Jung Kwan Jang had to work hard to win customers.",
+    "Today, it sells its products in many countries.",
+    "It also has a professional basketball team, the Anyang Jung Kwan Jang Red Boosters.",
+    "Can you guess where the \"Red\" might come from?"
+   ],
+   [
+    "Red ginseng tastes strong and bitter, so many children make a face when they try it.",
+    "But now you know that a small, wrinkled root can have a big story."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Red ginseng is a sweet candy that was first made by children for a king long ago.",
+     "Jung Kwan Jang turns ginseng roots into products and has a long history.",
+     "A king started a basketball team so that people would eat ginseng.",
+     "Ginseng roots grow arms and legs after six years in the ground."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage tells what the company makes from ginseng and how its story began in 1899."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What do workers do right after they wash the roots?",
+    "choices": [
+     "Steam them",
+     "Paint them",
+     "Plant them",
+     "Freeze them"
+    ],
+    "answer": 0,
+    "evidence": [
+     7
+    ],
+    "explain": "Paragraph 2 says workers wash the roots, steam them, and then dry them."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer tell us about fake ginseng?",
+    "choices": [
+     "To teach readers how to make fake ginseng at home",
+     "To show that red ginseng and candy look the same",
+     "To explain why the basketball team from Anyang wears red",
+     "To explain why the real product needed a special name"
+    ],
+    "answer": 3,
+    "evidence": [
+     13,
+     14
+    ],
+    "explain": "Fake ginseng was a problem. So the real product got a name that buyers could trust."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why did Jung Kwan Jang have to work harder after 1996?",
+    "choices": [
+     "The roots stopped growing in Korea.",
+     "The king closed the ginseng office.",
+     "Buyers could choose other companies.",
+     "People forgot how to steam the roots."
+    ],
+    "answer": 2,
+    "evidence": [
+     15,
+     16
+    ],
+    "explain": "After 1996, other companies could sell red ginseng, too. So buyers had more choices."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"fake\" in paragraph 3?",
+    "choices": [
+     "not real",
+     "very old",
+     "quite tasty",
+     "freshly cut"
+    ],
+    "answer": 0,
+    "evidence": [
+     13
+    ],
+    "explain": "Fake means not real.",
+    "target": [
+     "fake"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ginseng",
+    "forms": [
+     "ginseng"
+    ],
+    "pos": "noun",
+    "en": "A plant with a thick root that people eat or drink.",
+    "ko": "인삼"
+   },
+   {
+    "word": "root",
+    "forms": [
+     "root",
+     "roots"
+    ],
+    "pos": "noun",
+    "en": "The part of a plant that grows under the ground.",
+    "ko": "뿌리"
+   },
+   {
+    "word": "steam",
+    "forms": [
+     "steam"
+    ],
+    "pos": "verb",
+    "en": "To cook with hot, wet air.",
+    "ko": "찌다"
+   },
+   {
+    "word": "pale",
+    "forms": [
+     "pale"
+    ],
+    "pos": "adjective",
+    "en": "Light in color.",
+    "ko": "색이 옅은"
+   },
+   {
+    "word": "government",
+    "forms": [
+     "government"
+    ],
+    "pos": "noun",
+    "en": "The people who lead a country.",
+    "ko": "정부"
+   },
+   {
+    "word": "fake",
+    "forms": [
+     "fake"
+    ],
+    "pos": "adjective",
+    "en": "Not real.",
+    "ko": "가짜의"
+   },
+   {
+    "word": "customer",
+    "forms": [
+     "customers"
+    ],
+    "pos": "noun",
+    "en": "A person who buys something.",
+    "ko": "손님"
+   },
+   {
+    "word": "wrinkled",
+    "forms": [
+     "wrinkled"
+    ],
+    "pos": "adjective",
+    "en": "With many small lines.",
+    "ko": "쭈글쭈글한"
+   }
+  ],
+  "summary": "Jung Kwan Jang makes red ginseng products by washing, steaming, and drying ginseng roots. Its story began in 1899 with a government office. The name showed buyers that the ginseng was real. Since 1996, other companies can sell red ginseng too. It also has a basketball team in Anyang.",
+  "factNotes": [
+   "1899년 고종 때 삼정과 설치 (KGC, 아시아경제)",
+   "1899~1996년 국가 전매 (Korea JoongAng Daily)",
+   "정관장 이름은 진품 구별을 위한 것이며 1940년대 초 일제 전매국 시기에 시작됨 (Korea JoongAng Daily). 지문은 시기를 쓰지 않고 이유만 설명함",
+   "안양 정관장 레드부스터스 (KGC 스포츠단, 2026-27 시즌)",
+   "건강 효능은 쓰지 않음"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "So the real product",
+     "got a special name, Jung Kwan Jang,",
+     "which told buyers,",
+     "\"This one was made the right way.\""
+    ],
+    "core": "The product got a name.",
+    "easy": "The real ginseng got a special name. When buyers saw the name, they knew that it was real.",
+    "ko": "그래서 진짜 제품은 정관장이라는 특별한 이름을 갖게 되었고, 그 이름은 구매자에게 '이것은 올바르게 만들어졌다'고 알려 주었다.",
+    "tip": "which는 앞에 나온 특별한 이름을 가리켜요.",
+    "choices": [
+     "Buyers made the ginseng.",
+     "The fake ginseng got a better name.",
+     "The name showed that the ginseng was real."
+    ],
+    "answer": 2,
+    "sid": 14,
+    "text": "So the real product got a special name, Jung Kwan Jang, which told buyers, \"This one was made the right way.\""
+   },
+   {
+    "chunks": [
+     "Red ginseng tastes strong and bitter,",
+     "so many children make a face",
+     "when they try it."
+    ],
+    "core": "Red ginseng tastes strong.",
+    "easy": "The taste is strong. Children often do not like it, and you can see that on their faces.",
+    "ko": "홍삼은 맛이 강하고 써서, 많은 아이들이 먹어 보면 얼굴을 찡그린다.",
+    "tip": "make a face는 얼굴을 찡그린다는 뜻이에요.",
+    "choices": [
+     "Children draw faces on the ginseng.",
+     "Many children do not like the taste.",
+     "Red ginseng tastes like sugar."
+    ],
+    "answer": 1,
+    "sid": 20,
+    "text": "Red ginseng tastes strong and bitter, so many children make a face when they try it."
+   }
+  ]
+ },
+ {
   "id": "S5-P2-02",
   "title": "Nvidia: The Chips That Help AI Think",
   "short": "Nvidia's AI Chips",
@@ -4343,6 +6001,525 @@
     ],
     "answer": 1,
     "text": "When an electrical current flows through a coil of wire around iron, the iron becomes an electromagnet."
+   }
+  ]
+ },
+ {
+  "id": "S5-P3-01",
+  "title": "How Three Kingdoms Became One",
+  "short": "Silla Unites",
+  "topic": "history",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Long ago, Korea was not one country.",
+    "Three kingdoms, Goguryeo, Baekje, and Silla, shared the land, and they often fought with each other.",
+    "Goguryeo in the north was large and strong, while Silla, in the southeast corner, seemed too small to win."
+   ],
+   [
+    "In the 600s, Silla was in danger because Baekje kept attacking its castles.",
+    "Two friends worked together to save their kingdom: Kim Chunchu, who was good at talking with other countries, and Kim Yusin, who was a brave general.",
+    "Kim Chunchu crossed the sea to China and asked the powerful Tang dynasty for help.",
+    "Tang agreed, and later Kim Chunchu became the king of Silla."
+   ],
+   [
+    "In 660, the armies of Silla and Tang attacked Baekje together.",
+    "A Baekje general named Gyebaek fought bravely with a much smaller army, but Baekje fell.",
+    "In 668, Silla and Tang defeated Goguryeo as well.",
+    "By then, Kim Chunchu had died, and his son, King Munmu, was leading Silla."
+   ],
+   [
+    "However, the story was not over.",
+    "Silla had thought of Tang as a helper, but now Tang wanted to rule the land by itself.",
+    "So Silla had to fight its old partner.",
+    "Some people from Baekje and Goguryeo, who had been Silla's enemies, joined Silla in this fight.",
+    "In 676, after years of war, the Tang army finally left."
+   ],
+   [
+    "Silla now ruled most of the Korean Peninsula, but it did not hold all of Goguryeo's northern land.",
+    "There, people from Goguryeo later helped to build a new kingdom called Balhae.",
+    "Even so, people from three kingdoms began to live together under one king.",
+    "They shared their skills, their songs, and their ideas, and little by little they became neighbors.",
+    "Today, in the city of Gyeongju, you can visit a quiet green tomb that is believed to be the resting place of General Kim Yusin."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Goguryeo was the largest kingdom, so it won every war against Silla and Baekje.",
+     "Silla defeated two kingdoms with Tang's help and then made Tang leave.",
+     "Kim Yusin crossed the sea to China and became the king of the Tang dynasty.",
+     "Baekje, Goguryeo, and Silla never fought because they were good neighbors."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "Silla worked with Tang to defeat Baekje and Goguryeo, and then it fought Tang until the army left."
+   },
+   {
+    "qid": "q2",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "What happened right after Silla and Tang defeated Goguryeo?",
+    "choices": [
+     "Baekje kept attacking Silla's castles.",
+     "Gyebaek fought with a small army.",
+     "Kim Chunchu asked Tang for help.",
+     "Tang and Silla became enemies."
+    ],
+    "answer": 3,
+    "evidence": [
+     13,
+     14
+    ],
+    "explain": "Paragraph 4 says Tang then wanted to rule the land, so Silla had to fight it. The other three happened earlier."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 3,
+    "prompt": "How did some people from Baekje and Goguryeo change?",
+    "choices": [
+     "They were Silla's enemies first, but later they joined Silla against Tang.",
+     "They were Silla's friends first, but later they attacked Silla with Tang.",
+     "They lived in China first, but later they moved to an island in the south.",
+     "They were generals first, but later they all became the kings of Silla."
+    ],
+    "answer": 0,
+    "evidence": [
+     15
+    ],
+    "explain": "They had been Silla's enemies, but they joined Silla in the fight against Tang."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why was Kim Chunchu's skill at talking important for Silla?",
+    "choices": [
+     "It taught his soldiers how to sing better songs.",
+     "It made Goguryeo's army fall asleep at night.",
+     "It helped Silla get a strong partner.",
+     "It helped Silla build taller castles."
+    ],
+    "answer": 2,
+    "evidence": [
+     5,
+     6,
+     7
+    ],
+    "explain": "He talked with Tang and asked for help, and Tang agreed. So Silla got a strong partner."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"defeated\" in paragraph 3?",
+    "choices": [
+     "helped",
+     "beat",
+     "visited",
+     "painted"
+    ],
+    "answer": 1,
+    "evidence": [
+     10
+    ],
+    "explain": "To defeat is to beat someone in a fight or a game.",
+    "target": [
+     "defeated"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "kingdom",
+    "forms": [
+     "kingdom",
+     "kingdoms"
+    ],
+    "pos": "noun",
+    "en": "A land ruled by a king or a queen.",
+    "ko": "왕국"
+   },
+   {
+    "word": "general",
+    "forms": [
+     "general"
+    ],
+    "pos": "noun",
+    "en": "A leader of an army.",
+    "ko": "장군"
+   },
+   {
+    "word": "dynasty",
+    "forms": [
+     "dynasty"
+    ],
+    "pos": "noun",
+    "en": "A family of kings that rules for a long time.",
+    "ko": "왕조"
+   },
+   {
+    "word": "defeat",
+    "forms": [
+     "defeated"
+    ],
+    "pos": "verb",
+    "en": "To beat someone in a fight or a game.",
+    "ko": "이기다"
+   },
+   {
+    "word": "rule",
+    "forms": [
+     "rule",
+     "ruled"
+    ],
+    "pos": "verb",
+    "en": "To lead a country.",
+    "ko": "다스리다"
+   },
+   {
+    "word": "enemy",
+    "forms": [
+     "enemies"
+    ],
+    "pos": "noun",
+    "en": "Someone who fights against you.",
+    "ko": "적"
+   },
+   {
+    "word": "peninsula",
+    "forms": [
+     "Peninsula"
+    ],
+    "pos": "noun",
+    "en": "Land with water on three sides.",
+    "ko": "반도"
+   },
+   {
+    "word": "attack",
+    "forms": [
+     "attacked",
+     "attacking"
+    ],
+    "pos": "verb",
+    "en": "To start a fight against someone.",
+    "ko": "공격하다"
+   }
+  ],
+  "summary": "Goguryeo, Baekje, and Silla once shared Korea. Silla joined with Tang China and defeated Baekje in 660 and Goguryeo in 668. Then Tang wanted the land, so Silla fought Tang until it left in 676. Balhae later rose in the north.",
+  "factNotes": [
+   "660년 백제, 668년 고구려, 670~676년 나당전쟁 (Wikipedia, Korea Times, Met Museum)",
+   "김춘추·김유신, 문무왕 (Korea Times)",
+   "고구려·백제 유민 일부가 신라 편에서 당과 싸움 (Wikipedia Silla-Tang War)",
+   "고구려 북쪽 땅은 포함되지 않음, 698년 발해 (Met Museum 연표). 이 점을 지문에 명시함"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Silla had thought of Tang",
+     "as a helper,",
+     "but now Tang wanted",
+     "to rule the land by itself."
+    ],
+    "core": "Tang wanted to rule the land.",
+    "easy": "At first, Silla believed that Tang was helping. Then Tang wanted all the land for itself.",
+    "ko": "신라는 당나라를 도와주는 나라로 생각했지만, 이제 당나라는 혼자서 그 땅을 다스리고 싶어 했다.",
+    "tip": "think of A as B는 'A를 B로 생각하다'라는 뜻이에요.",
+    "choices": [
+     "Tang wanted the land for itself.",
+     "Tang gave its own land to Silla.",
+     "Silla did not know about Tang."
+    ],
+    "answer": 0,
+    "sid": 13,
+    "text": "Silla had thought of Tang as a helper, but now Tang wanted to rule the land by itself."
+   },
+   {
+    "chunks": [
+     "Some people from Baekje and Goguryeo,",
+     "who had been Silla's enemies,",
+     "joined Silla in this fight."
+    ],
+    "core": "Some people joined Silla.",
+    "easy": "These people fought against Silla before. Now they fought on Silla's side.",
+    "ko": "전에 신라의 적이었던 백제와 고구려의 일부 사람들이 이 싸움에서 신라 편에 섰다.",
+    "tip": "두 쉼표 사이의 말을 빼고 읽으면 뼈대가 보여요.",
+    "choices": [
+     "Silla's enemies joined Tang.",
+     "Old enemies helped Silla.",
+     "Nobody helped Silla."
+    ],
+    "answer": 1,
+    "sid": 15,
+    "text": "Some people from Baekje and Goguryeo, who had been Silla's enemies, joined Silla in this fight."
+   }
+  ]
+ },
+ {
+  "id": "S5-P3-02",
+  "title": "Our Warm Planet and the People Who Protect It",
+  "short": "A Warmer Planet",
+  "topic": "nature",
+  "level": 3,
+  "season": 5,
+  "league": "Rookie League",
+  "pool": "practice",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Imagine that you are in bed with one blanket, and you feel just right.",
+    "Then someone puts another blanket on you, and another, until you are much too hot.",
+    "Something like this is happening to Earth."
+   ],
+   [
+    "Around our planet, there are gases that hold in some of the sun's heat.",
+    "We need them, because without them Earth would be freezing cold.",
+    "But when people burn coal, oil, and gas for cars, factories, and electricity, more of these gases go into the air.",
+    "The blanket gets thicker, and Earth slowly gets warmer, which is called global warming.",
+    "Scientists at NASA say that the ten warmest years since 1880 have all come in recent times, and that 2024 was the hottest one."
+   ],
+   [
+    "A few degrees may sound small, but they can change a lot.",
+    "Ice melts, the sea rises, and some animals lose the places where they live.",
+    "Heat waves and heavy rains can become stronger, too."
+   ],
+   [
+    "Many groups are working to protect nature.",
+    "The WWF began in 1961, and its symbol is a panda because a real panda named Chi-Chi was famous at the London Zoo at that time.",
+    "It helps to protect wild animals and the forests, rivers, and oceans where they live.",
+    "Another group, Greenpeace, began in 1971, when a small crew sailed an old fishing boat toward Alaska.",
+    "They wanted to stop a test of a giant bomb, and although they could not stop it, people around the world heard about them."
+   ],
+   [
+    "You do not need a boat or a panda to help.",
+    "You can turn off the lights, walk short distances, and finish the food on your plate.",
+    "One child cannot cool the whole planet, but millions of people doing small things, together with leaders making good rules, can make a real difference."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Pandas in London are in danger because their blankets are too warm.",
+     "Earth needs a much thicker blanket of gases to stop the ice from melting.",
+     "Greenpeace and the WWF started because it was too cold in the winter.",
+     "Earth is getting warmer, and groups and ordinary people can help."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "The passage explains why Earth is getting warmer, and then it tells who is helping and what we can do."
+   },
+   {
+    "qid": "q2",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer begin with blankets on a bed?",
+    "choices": [
+     "To teach readers how to sleep better when it is cold",
+     "To help readers understand how gases keep heat in",
+     "To show that blankets are the reason Earth is warm",
+     "To tell readers to buy a thick blanket before winter comes"
+    ],
+    "answer": 1,
+    "evidence": [
+     3,
+     7
+    ],
+    "explain": "We know how blankets keep us warm. The writer uses this to explain the gases around Earth."
+   },
+   {
+    "qid": "q3",
+    "type": "fact",
+    "difficulty": 2,
+    "prompt": "Why is a panda the symbol of the WWF?",
+    "choices": [
+     "A real panda was famous when the group began.",
+     "Pandas were the first animals to live in the sea.",
+     "A panda sailed on a fishing boat to Alaska.",
+     "Pandas are the only animals the group protects."
+    ],
+    "answer": 0,
+    "evidence": [
+     13
+    ],
+    "explain": "Paragraph 4 says a real panda named Chi-Chi was famous at the London Zoo at that time."
+   },
+   {
+    "qid": "q4",
+    "type": "view",
+    "difficulty": 3,
+    "prompt": "What does the writer think about small things that children do?",
+    "choices": [
+     "They are useless because the planet is too big.",
+     "They should be done only by children in big cities.",
+     "They can help when many people do them together.",
+     "They are more important than anything leaders do."
+    ],
+    "answer": 2,
+    "evidence": [
+     19
+    ],
+    "explain": "The writer says one child cannot do it alone, but millions of people doing small things can make a real difference."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 3,
+    "prompt": "Which can replace the word \"rises\" in paragraph 3?",
+    "choices": [
+     "turns blue",
+     "gets higher",
+     "dries up",
+     "gets quiet"
+    ],
+    "answer": 1,
+    "evidence": [
+     10
+    ],
+    "explain": "When the sea rises, the water gets higher.",
+    "target": [
+     "rises"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "planet",
+    "forms": [
+     "planet"
+    ],
+    "pos": "noun",
+    "en": "A big round thing that moves around the sun, like Earth.",
+    "ko": "행성"
+   },
+   {
+    "word": "gas",
+    "forms": [
+     "gases"
+    ],
+    "pos": "noun",
+    "en": "Something like air that has no shape.",
+    "ko": "기체"
+   },
+   {
+    "word": "global warming",
+    "forms": [
+     "global warming"
+    ],
+    "pos": "phrase",
+    "en": "When Earth slowly gets warmer.",
+    "ko": "지구 온난화"
+   },
+   {
+    "word": "melt",
+    "forms": [
+     "melts"
+    ],
+    "pos": "verb",
+    "en": "To turn from ice into water.",
+    "ko": "녹다"
+   },
+   {
+    "word": "rise",
+    "forms": [
+     "rises"
+    ],
+    "pos": "verb",
+    "en": "To go up.",
+    "ko": "올라가다"
+   },
+   {
+    "word": "symbol",
+    "forms": [
+     "symbol"
+    ],
+    "pos": "noun",
+    "en": "A picture that stands for something.",
+    "ko": "상징"
+   },
+   {
+    "word": "crew",
+    "forms": [
+     "crew"
+    ],
+    "pos": "noun",
+    "en": "The people who work on a boat.",
+    "ko": "선원들"
+   },
+   {
+    "word": "protect",
+    "forms": [
+     "protect"
+    ],
+    "pos": "verb",
+    "en": "To keep safe.",
+    "ko": "보호하다"
+   }
+  ],
+  "summary": "Gases around Earth hold in heat like a blanket. People burn coal, oil, and gas, so the blanket gets thicker and Earth gets warmer. Groups such as the WWF and Greenpeace work to protect nature. Many small actions, together with good rules, can help.",
+  "factNotes": [
+   "최근 10년이 1880년 관측 이후 가장 따뜻한 10년, 최고는 2024년 (NASA 2026-01). 2026년 연간 값은 2027년 1월 발표 예정이므로 공개 전에 재확인 필요",
+   "WWF 1961년, 판다 치치 (WWF)",
+   "Greenpeace 1971년, 밴쿠버에서 알래스카 암치트카로 출항, 핵실험은 막지 못함 (Greenpeace). 지문은 a test of a giant bomb로 표현"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "They wanted to stop a test of a giant bomb,",
+     "and although they could not stop it,",
+     "people around the world",
+     "heard about them."
+    ],
+    "core": "They wanted to stop a test, and people heard about them.",
+    "easy": "They did not stop the test. But many people learned about them.",
+    "ko": "그들은 거대한 폭탄의 실험을 막고 싶어 했고, 비록 막지는 못했지만 전 세계 사람들이 그들에 대해 듣게 되었다.",
+    "tip": "although는 '비록 ~이지만'이라는 뜻이에요.",
+    "choices": [
+     "They stopped the test easily.",
+     "Nobody ever heard about the crew.",
+     "They did not stop the test, but people learned about them."
+    ],
+    "answer": 2,
+    "sid": 16,
+    "text": "They wanted to stop a test of a giant bomb, and although they could not stop it, people around the world heard about them."
+   },
+   {
+    "chunks": [
+     "One child cannot cool the whole planet,",
+     "but millions of people doing small things,",
+     "together with leaders making good rules,",
+     "can make a real difference."
+    ],
+    "core": "Millions of people can make a difference.",
+    "easy": "One person is not enough. But many people and good leaders can really help.",
+    "ko": "한 아이가 지구 전체를 시원하게 할 수는 없지만, 작은 일을 하는 수백만 명의 사람들과 좋은 규칙을 만드는 지도자들이 함께하면 진짜 변화를 만들 수 있다.",
+    "tip": "doing small things는 people이 무엇을 하는지 설명해요.",
+    "choices": [
+     "Many people and leaders can help together.",
+     "One child can cool the planet alone.",
+     "Rules do not matter."
+    ],
+    "answer": 0,
+    "sid": 19,
+    "text": "One child cannot cool the whole planet, but millions of people doing small things, together with leaders making good rules, can make a real difference."
    }
   ]
  },
