@@ -628,9 +628,14 @@ body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
 
 
 .lcstars{display:flex;gap:.25em;margin:.45em 0 .3em;flex-wrap:wrap}
-.lcstar{font-size:1.7em;line-height:1;filter:grayscale(1) opacity(.35)}
-.lcstar.full{filter:none}
-.lcstar.half{filter:none}
+.lcstar{display:inline-block;width:1.9em;height:1.9em;background:#D5D7DE;-webkit-clip-path:polygon(50% 0,63% 35%,100% 36%,71% 59%,81% 95%,50% 74%,19% 95%,29% 59%,0 36%,37% 35%);clip-path:polygon(50% 0,63% 35%,100% 36%,71% 59%,81% 95%,50% 74%,19% 95%,29% 59%,0 36%,37% 35%)}
+.lcstar.full{background:#F5A300}
+.lcstar.half{background:linear-gradient(90deg,#F5A300 50%,#D5D7DE 50%)}
+.lcdot{display:inline-block;width:.85em;height:.85em;border-radius:50%;margin-right:.3em;vertical-align:-.06em}
+.lcdot.easy{background:#3FA34D}.lcdot.right{background:#F2B705}.lcdot.challenge{background:#D6322D}
+.lckeys{display:flex;gap:.35em;margin:.45em 0 .1em;flex-wrap:wrap}
+.lckey{width:1.35em;height:1.35em;border-radius:.35em;background:#fff;border:2px solid #C9B27A}
+.lckey.ok{background:#3FA34D;border-color:#2F7F3A}
 .lchow{display:flex;flex-direction:column;gap:.2em;font-weight:800;color:#3A3A3C;font-size:.95em;margin-top:.3em}
 .lcalmost{margin-top:.3em;padding:.4em .7em;border-radius:.6em;background:#FFF3C4;border:2px dashed #C4922F;color:#5E460F;font-weight:900}
 .lcgain{display:inline-block;margin-left:.6em;padding:.05em .55em;border-radius:1em;background:#FFD54A;color:#1C1C1E;font-weight:900}
@@ -2979,7 +2984,10 @@ const LC_DIFF = {easy: ['🟢','Easy',0.5], right: ['🟡','Just right',1], chal
 function lcGain(mode, diff, lv, level){ if (mode === 'rematch') return 0.5; if (diff && LC_DIFF[diff]) return LC_DIFF[diff][2]; return lv === level ? 1 : 0.5; }
 function lcAccOk(a){ return a.length >= 5 && a.filter(Boolean).length / a.length >= 0.6; }
 function lcHalf(x){ const w = Math.floor(x); return (x - w >= 0.5) ? (w ? w + '½' : '½') : String(w); }
-function lcStars(prog){ const box = el('div',{class:'lcstars'}); for (let i = 0; i < LC_GOAL; i++){ const f = Math.max(0, Math.min(1, prog - i)); box.appendChild(el('span',{class:'lcstar' + (f >= 1 ? ' full' : f > 0 ? ' half' : '')}, f >= 1 ? '⭐' : f > 0 ? '✨' : '☆')); } return box; }
+function lcStars(prog){ const box = el('div',{class:'lcstars'}); for (let i = 0; i < LC_GOAL; i++){ const f = Math.max(0, Math.min(1, prog - i)); box.appendChild(el('span',{class:'lcstar' + (f >= 1 ? ' full' : f > 0 ? ' half' : '')})); } return box; }
+/* 2026-12-25: stars and dots are drawn with CSS because the StanbyMe browser shows some emoji as black outlines */
+function lcDot(d){ return el('span',{class:'lcdot ' + d}); }
+function lcDoor(st){ const ok = st.acc.filter(Boolean).length; return el('div',{class:'lcalmost'}, el('div',null, 'You have all 8 stars! One more step opens the door:'), el('div',null, 'Solve 6 of your last 10 cases. Now: ' + ok + ' of ' + st.acc.length + '.'), el('div',{class:'lckeys'}, st.acc.map(x => el('span',{class:'lckey' + (x ? ' ok' : '')})))); }
 function lcState(){
   const recs = lcAll();
   const st = {placed: false, level: 1, start: null, win: [], best: 1, total: 0, solved: 0, rm: {}, talk: [], byType: {}, traps: {}, seen: {}, cups: [], recs};
@@ -3196,7 +3204,7 @@ function lcBtnHome(){
   const st = lcState();
   const lab = st.placed ? 'Solve cases like a detective' : 'Start with a placement test';
   const due = st.due.length;
-  const prog = st.placed ? (st.level >= 10 ? 'Hardest cases! Keep the streak going' : (st.full && !st.accOk ? '⭐ Stars full! Solve a few more to open the door' : '⭐ ' + lcHalf(st.prog) + ' / 8 stars · fill 8 to unlock harder cases')) : '8 cases to find the right cases for you';
+  const prog = st.placed ? (st.level >= 10 ? 'Hardest cases! Keep the streak going' : (st.full && !st.accOk ? 'All 8 stars! ' + st.acc.filter(Boolean).length + ' of last ' + st.acc.length + ' solved · 6 opens the door' : '⭐ ' + lcHalf(st.prog) + ' / 8 stars · fill 8 to unlock harder cases')) : '8 cases to find the right cases for you';
   return el('button',{class:'modebtn logic', onclick: () => openLogic()},
     el('div',{class:'mem'},'⚖️'),
     el('div',{class:'mtext'}, el('div',{class:'mbig'},'Logic Court'),
@@ -3226,15 +3234,15 @@ function lcHome(){
     m.appendChild(w); return;
   }
   w.appendChild(el('div',{class:'card lccard'},
-    el('div',{class:'lclv'}, st.level >= 10 ? '🏆 You are solving the hardest cases!' : '🔓 Fill 8 stars to unlock harder cases!'),
+    el('div',{class:'lclv'}, st.level >= 10 ? '🏆 You are solving the hardest cases!' : st.full && !st.accOk ? '🔓 All 8 stars! Now open the door!' : '🔓 Fill 8 stars to unlock harder cases!'),
     st.level >= 10 ? null : lcStars(st.prog),
     st.level >= 10 ? el('div',{class:'lcprog'}, 'Keep solving to stay sharp.') : el('div',{class:'lchow'},
-      el('div',null, '🟢 Easy case solved → +½ star'),
-      el('div',null, '🟡 Just right case solved → +1 star'),
-      el('div',null, '🔴 Challenge case solved → +1½ stars'),
+      el('div',null, lcDot('easy'), 'Easy case solved → +½ star'),
+      el('div',null, lcDot('right'), 'Just right case solved → +1 star'),
+      el('div',null, lcDot('challenge'), 'Challenge case solved → +1½ stars'),
       el('div',null, '🔁 Rematch case solved → +½ star'),
       el('div',null, '💪 Stars never go away. Every good case counts!'),
-      st.full && !st.accOk ? el('div',{class:'lcalmost'}, 'Almost! Your stars are full. Solve a few more cases correctly, and the door will open.') : el('div',{class:'lcprog'}, 'You have ' + lcHalf(st.prog) + ' of 8 stars.')),
+      st.full && !st.accOk ? lcDoor(st) : el('div',{class:'lcprog'}, 'You have ' + lcHalf(st.prog) + ' of 8 stars.')),
     st.cups.length ? el('div',{class:'lccups'}, st.cups.map(c => el('span',null, '🏆 Logic Cup'))) : null,
     el('div',{class:'lccount'}, el('span',null, '🎯 Tried ' + st.total), el('span',null, '✅ Solved ' + st.solved)),
     lcPicker(),
@@ -3273,7 +3281,7 @@ function lcPicker(){
   return el('div',{class:'lcpicker'},
     el('div',{class:'lcpickq'}, 'Pick your next case:'),
     el('div',{class:'lcpickrow'}, ['easy','right','challenge'].map(d => el('button',{class:'lcdiff ' + d, onclick: () => lcStart('one', d)},
-      el('div',{class:'lcdbig'}, LC_DIFF[d][0] + ' ' + LC_DIFF[d][1]), el('div',{class:'lcdsm'}, '+' + lcHalf(LC_DIFF[d][2]) + ' ⭐ if you solve it')))));
+      el('div',{class:'lcdbig'}, lcDot(d), LC_DIFF[d][1]), el('div',{class:'lcdsm'}, '+' + lcHalf(LC_DIFF[d][2]) + ' ⭐ if you solve it')))));
 }
 function lcStart(mode, diff){
   const st = lcState();
