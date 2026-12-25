@@ -1696,12 +1696,13 @@
      "Blowing bubbles in the bath for five minutes every day",
      "Skipping lessons until she felt brave",
      "Trying to float three times at every lesson",
-     "Making a plan with her dad"
+     "Checking off each day on a calendar"
     ],
     "answer": 1,
     "evidence": [
      15,
-     16
+     16,
+     17
     ],
     "explain": "Paragraph 3 describes the plan: bubbles every day and three floats each lesson. Skipping lessons was not part of it."
    },
@@ -1898,7 +1899,8 @@
     "answer": 3,
     "evidence": [
      3,
-     4
+     4,
+     7
     ],
     "explain": "The Princess was small, with only 30 rooms. The tallest building was the Dusit Thani hotel, opened later in 1970."
    },

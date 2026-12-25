@@ -937,6 +937,7 @@
     "answer": 3,
     "evidence": [
      12,
+     13,
      14
     ],
     "explain": "Korea hosted the 2002 World Cup and reached the semifinals, so millions of fans in red shirts came out to cheer."
@@ -1134,9 +1135,9 @@
     ],
     "answer": 0,
     "evidence": [
+     3,
      4,
-     5,
-     6
+     5
     ],
     "explain": "Paragraph 1 says hot lava cooled and piled up to make the island. That is why there are many black volcanic rocks."
    },
@@ -1347,6 +1348,7 @@
     ],
     "answer": 3,
     "evidence": [
+     13,
      14,
      19
     ],
@@ -1562,8 +1564,9 @@
     ],
     "answer": 2,
     "evidence": [
-     18,
-     14
+     14,
+     17,
+     18
     ],
     "explain": "Jun's words were honest, and Sora could tell. True, kind words make people feel important, so she was happy."
    },
@@ -1769,7 +1772,9 @@
     ],
     "answer": 3,
     "evidence": [
+     14,
      15,
+     19,
      20
     ],
     "explain": "Max asked about Theo and listened. When you listen well, people feel you care, so Theo felt comfortable."
@@ -3214,7 +3219,7 @@
     "qid": "q4",
     "type": "inference",
     "difficulty": 3,
-    "prompt": "A family has a two-week vacation. Which cruise fits their time best?",
+    "prompt": "A family wants a trip that lasts exactly two weeks. Which cruise should they choose?",
     "choices": [
      "The European Cruise",
      "The Asian Cruise",
@@ -3225,7 +3230,7 @@
     "evidence": [
      17
     ],
-    "explain": "The Caribbean Cruise lasts two weeks, so it fits a two-week vacation. The European Cruise is three weeks, which is too long."
+    "explain": "The Caribbean Cruise lasts exactly two weeks. The European Cruise is three weeks, and the Asian Cruise is only ten days."
    },
    {
     "qid": "q5",
@@ -3965,7 +3970,8 @@
     ],
     "answer": 0,
     "evidence": [
-     13
+     13,
+     14
     ],
     "explain": "The NBA three-point line is farther away, so a shot from the KBL line could be inside the NBA line and count for only two."
    },
@@ -4415,12 +4421,12 @@
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "Which food contains unsaturated fat?",
+    "prompt": "According to the passage, which food has the helpful, unsaturated kind of fat?",
     "choices": [
      "Salmon",
      "Butter",
-     "Margarine with trans fat",
-     "White meat fat"
+     "Fried snacks with trans fat",
+     "The white fat on meat"
     ],
     "answer": 0,
     "evidence": [
@@ -5105,11 +5111,13 @@
      "Stings other fish for it",
      "Chases away fish that try to eat it",
      "Helps keep it clean",
-     "Hides among its arms"
+     "Eats bits of leftover food around it"
     ],
     "answer": 0,
     "evidence": [
-     10
+     7,
+     10,
+     11
     ],
     "explain": "The clownfish chases away fish and helps keep the anemone clean. It is the anemone, not the clownfish, that stings."
    },
@@ -5548,7 +5556,9 @@
     ],
     "answer": 2,
     "evidence": [
+     10,
      11,
+     15,
      16
     ],
     "explain": "The Moon pulls with only one-sixth of Earth's pull, so astronauts could jump much higher."
