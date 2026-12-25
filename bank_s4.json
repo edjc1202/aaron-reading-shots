@@ -52,7 +52,7 @@
     "choices": [
      "Swimming is good for the whole body, and there are different strokes to learn.",
      "Only grandparents can swim in pools.",
-     "Butterfly is the only stroke you need.",
+     "Butterfly is the only stroke you need, so beginners should learn it before the others.",
      "Swimming makes your knees hurt."
     ],
     "answer": 0,
@@ -104,7 +104,7 @@
     "choices": [
      "Because pools are always warm",
      "Because swimming is very short",
-     "Because they only use their arms",
+     "Because they only use their arms in the water and never have to move their legs",
      "Because water holds them up, so their knees and ankles are not bumped"
     ],
     "answer": 3,
@@ -259,7 +259,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Sodium is a gas that is green.",
+     "Sodium is a green gas that people breathe in when they put table salt on their food.",
      "Sodium is a wild metal that becomes table salt when it joins with chlorine.",
      "Salt is made from oil.",
      "You should never eat salt."
@@ -310,7 +310,7 @@
     "choices": [
      "Because water and air can make it fizz or catch fire",
      "To make it taste better",
-     "Because oil makes it harder",
+     "Because oil makes it harder and much easier to cut with a knife",
      "To turn it into salt"
     ],
     "answer": 0,
@@ -464,7 +464,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Ulsan only has old rock pictures.",
+     "Ulsan has old rock pictures, but it has no factories or ships.",
      "Ulsan has no factories.",
      "Ulsan is a city of ships, cars, whales, and nature.",
      "Ulsan is in the north of Korea."
@@ -516,7 +516,7 @@
     "choices": [
      "Because cars are too heavy to drive",
      "Because Ulsan is on the coast and sends cars to other countries",
-     "Because ships are faster than cars",
+     "Because ships are faster than cars on the roads inside the city of Ulsan",
      "Because the factory is on a ship"
     ],
     "answer": 1,
@@ -674,7 +674,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Running needs a lot of special equipment.",
+     "Running needs a lot of special equipment, so it is a hard sport for most people to start.",
      "Only grown-ups can run marathons.",
      "Running makes your heart weaker.",
      "Running is simple, makes your body stronger, and gets easier with good habits."
@@ -881,7 +881,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "The World Cup is a huge soccer tournament with a long history and exciting moments.",
-     "The World Cup is held every year in Uruguay.",
+     "The World Cup is a small soccer tournament that is held every year in the country of Uruguay.",
      "Only Brazil plays in the World Cup.",
      "Soccer is not popular in Korea."
     ],
@@ -931,7 +931,7 @@
     "choices": [
      "They were going to school.",
      "It was raining red paint.",
-     "They were playing soccer in the streets.",
+     "They were playing soccer in the streets because the stadiums were all closed that summer.",
      "They were cheering for the Korean team, which did very well at home."
     ],
     "answer": 3,
@@ -1082,7 +1082,7 @@
      "Jeju is the coldest place in Korea.",
      "Jeju is a volcanic island with a tall mountain, brave divers, and stone grandfathers.",
      "Jeju has no mountains.",
-     "Jeju was built by people with bricks."
+     "Jeju is an island that people built with bricks, and it has no mountains or volcanoes at all."
     ],
     "answer": 1,
     "evidence": [],
@@ -1130,7 +1130,7 @@
     "choices": [
      "The rocks came from cooled lava from a volcano.",
      "People painted the rocks black.",
-     "The rocks were brought by ships.",
+     "The rocks were brought by big ships from another country.",
      "Black rocks grow in the sea."
     ],
     "answer": 0,
@@ -1291,7 +1291,7 @@
     "prompt": "What is the main purpose of Lily's letter?",
     "choices": [
      "To ask for a new jacket",
-     "To tell about a shopping trip",
+     "To tell Emma about a fun shopping trip she took with Mom and Dad",
      "To thank her sister and say sorry for the stained T-shirt",
      "To invite Emma to a party"
     ],
@@ -1306,7 +1306,7 @@
     "prompt": "How did Emma teach Lily to pick strawberries?",
     "choices": [
      "By pinching the stem and pulling the berry off",
-     "By cutting them with scissors",
+     "By cutting the stems with scissors and dropping the berries",
      "By shaking the plant",
      "By using a long stick"
     ],
@@ -1343,7 +1343,7 @@
     "choices": [
      "Because Lily wants more strawberries",
      "Because Emma lost her jacket",
-     "Because Lily forgot about the T-shirt",
+     "Because Lily forgot about the T-shirt and only wanted to write about going shopping that day",
      "To remind Emma that she forgives mistakes, so Lily hopes she will forgive her again"
     ],
     "answer": 3,
@@ -1363,7 +1363,7 @@
      "very strong",
      "careless and not good at handling things",
      "clean",
-     "quick and careful"
+     "quick, careful, and good at handling things"
     ],
     "answer": 1,
     "evidence": [
@@ -1505,7 +1505,7 @@
     "difficulty": 2,
     "prompt": "What lesson does Jun learn?",
     "choices": [
-     "Always win every argument.",
+     "If you win every argument, your friends will always want to play with you again.",
      "Purple tigers are wrong.",
      "Never draw in class.",
      "Honest, kind words make friends feel important, but complaints push them away."
@@ -1558,7 +1558,7 @@
     "prompt": "Why did Sora's face light up in the last paragraph?",
     "choices": [
      "Because Jun gave her a new crayon",
-     "Because she won the tower game",
+     "Because she won the tower game and Jun had to give her a prize",
      "Because Jun's praise was honest and made her feel important",
      "Because class was over"
     ],
@@ -1716,7 +1716,7 @@
     "choices": [
      "A smile, easy questions, and good listening helped Max make a friend.",
      "Basketball is hard to learn.",
-     "Max should only talk about himself.",
+     "Max made a friend because he talked about himself and never asked any questions.",
      "Theo's brother is a famous player."
     ],
     "answer": 0,
@@ -1767,7 +1767,7 @@
     "choices": [
      "Because Max was the tallest player",
      "Because Max never said anything",
-     "Because Max scored the most points",
+     "Because Max scored the most points and talked about them all day",
      "Because Max listened and asked about Theo's life"
     ],
     "answer": 3,
@@ -1921,7 +1921,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Papyrus is a kind of stone tablet.",
+     "Papyrus is a kind of heavy stone tablet that ancient Egyptians cut out of the mountains.",
      "Ancient Egyptians made a useful writing material from the papyrus plant.",
      "Egyptians never learned to write.",
      "The Nile River has no plants."
@@ -1977,7 +1977,7 @@
     "choices": [
      "Because clay and stone were heavy or hard, but papyrus sheets were light and smooth",
      "Because papyrus was heavier",
-     "Because papyrus came from far away",
+     "Because papyrus came from far away, so only the richest people in Egypt could ever see it",
      "Because stone was too soft"
     ],
     "answer": 0,
@@ -2175,7 +2175,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "The KBL has only college players.",
+     "The KBL is a basketball league for college players, and its season is played in the summer.",
      "Basketball is not played in Korea.",
      "The KBL is Korea's pro basketball league, with its own history, rules, and exciting games.",
      "The KBL season is in the summer."
@@ -2224,7 +2224,7 @@
     "difficulty": 3,
     "prompt": "Why does the KBL limit the number of foreign players?",
     "choices": [
-     "Because foreign players are too short",
+     "Because foreign players are too short to play in Korean gyms",
      "So Korean players get enough chances to play and grow",
      "Because fans dislike tall players",
      "So games end faster"
@@ -2423,7 +2423,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "Japan has no basketball teams.",
-     "The B.League only plays in Okinawa.",
+     "Japan's B.League plays only in Okinawa, and other cities in Japan have no basketball teams.",
      "Basketball courts in Japan are made of grass.",
      "Japan's B.League joined two leagues into one and helped basketball grow in Japan."
     ],
@@ -2677,7 +2677,7 @@
     "choices": [
      "The 2028 Olympics in Los Angeles will bring new sports and athletes from around the world.",
      "Los Angeles has never hosted the Olympics.",
-     "Flag football is a tackling game.",
+     "Flag football is a tackling game that has been played at the Olympics for more than one hundred years.",
      "The Olympics are only about winning medals."
     ],
     "answer": 0,
@@ -2726,7 +2726,7 @@
     "difficulty": 3,
     "prompt": "Why do the organizers want to use stadiums that are already built?",
     "choices": [
-     "Because new stadiums are too small",
+     "Because new stadiums are always too small for the Olympic athletes",
      "Because athletes like old seats",
      "To make the Games shorter",
      "To save money and avoid empty buildings after the Games"
@@ -2923,7 +2923,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Carbon is a rare metal found only in diamonds.",
+     "Carbon is a very rare metal that is found only in diamonds, so plants and animals do not have any of it.",
      "Carbon is a very common element that builds living things and can take different forms.",
      "Pencils are made of diamonds.",
      "Plants do not need carbon."
@@ -2978,7 +2978,7 @@
      "Because their carbon atoms are arranged in different ways",
      "Because diamond has gold inside",
      "Because graphite is wet",
-     "Because they come from different planets"
+     "Because they come from different planets and fell to Earth as rocks"
     ],
     "answer": 0,
     "evidence": [
@@ -3415,7 +3415,7 @@
     "choices": [
      "Warren Buffett only sold chewing gum.",
      "Berkshire Hathaway is a candy shop.",
-     "Buffett spent all his money on big houses.",
+     "Warren Buffett became famous because he spent all his money on big houses, and he taught others to do the same thing.",
      "Warren Buffett became a great investor through patience, and he taught that kindness is more valuable than money."
     ],
     "answer": 3,
@@ -3467,7 +3467,7 @@
      "Kindness costs a lot of money.",
      "Kindness should be sold in shops.",
      "Being kind costs nothing, but it is worth more than money.",
-     "Only rich people can be kind."
+     "Only rich people can be kind, because kindness costs so much money."
     ],
     "answer": 2,
     "evidence": [
@@ -3483,7 +3483,7 @@
     "prompt": "Which can replace the word \"patiently\" in paragraph 2?",
     "choices": [
      "angrily",
-     "very quickly",
+     "very quickly, in a big hurry",
      "loudly",
      "calmly, without hurrying"
     ],
@@ -3668,7 +3668,7 @@
      "Acids and bases are found in everyday things, and scientists measure them with the pH scale.",
      "All foods are bases.",
      "Soap is the most sour food.",
-     "Pure water is a strong acid."
+     "Acids are found only in science labs, and pure water is the strongest acid that scientists know."
     ],
     "answer": 0,
     "evidence": [],
@@ -3916,7 +3916,7 @@
     "choices": [
      "The NBA and KBL use different balls.",
      "The KBL and NBA play the same sport but differ in size, rules, and players.",
-     "The KBL is bigger than the NBA.",
+     "The KBL is bigger than the NBA, and its games are longer than NBA games.",
      "Basketball is only played in Korea."
     ],
     "answer": 1,
@@ -3965,7 +3965,7 @@
     "choices": [
      "Because the NBA three-point line is farther from the basket",
      "Because NBA balls are heavier",
-     "Because NBA hoops are higher",
+     "Because NBA hoops are much higher and smaller than hoops in Korea",
      "Because KBL players are taller"
     ],
     "answer": 0,
@@ -4160,7 +4160,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Paper is made from stone.",
+     "Paper was invented in Europe last year, and it is now made from stone because stone is easy to find there.",
      "Papyrus is the same as modern paper.",
      "Paper was invented in China and is now made from wood pulp, and recycling it helps the planet.",
      "Paper was invented in Europe last year."
@@ -4214,7 +4214,7 @@
      "Because recycled paper is heavier",
      "Because making new paper uses many trees, lots of water, and energy",
      "Because trees do not like paper",
-     "Because recycling makes paper wet"
+     "Because recycling makes paper wet, and wet paper is heavier and easier to write on"
     ],
     "answer": 1,
     "evidence": [
@@ -4409,7 +4409,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "All fats are bad for you.",
-     "You should only eat butter.",
+     "Butter is the best food for your body, so you should eat it at every single meal.",
      "Fiber is a kind of fat.",
      "Some fats are healthier than others, and fiber helps your body too."
     ],
@@ -4667,7 +4667,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "Helium is a very light gas that makes balloons float and has many uses.",
-     "Helium is a heavy metal.",
+     "Helium is a heavy metal that was first found in the ocean and has no uses.",
      "Helium was first found in the ocean.",
      "Helium makes balloons fall down."
     ],
@@ -4716,7 +4716,7 @@
     "prompt": "Why does a helium balloon rise when you let it go?",
     "choices": [
      "Because the string pulls it up",
-     "Because helium is heavier than air",
+     "Because helium is heavier than the air around it and pulls it up",
      "Because the balloon is hot",
      "Because the air around it is heavier and pushes it up"
     ],
@@ -4873,7 +4873,7 @@
     "choices": [
      "Rice is hard to carry.",
      "Caring for each other makes a family stronger.",
-     "Brothers should never share.",
+     "Brothers should never share their food with each other.",
      "You should sleep well at night."
     ],
     "answer": 1,
@@ -4923,7 +4923,7 @@
     "prompt": "Why did the piles of rice stay the same size?",
     "choices": [
      "Because both brothers gave the same amount to each other",
-     "Because birds ate the rice",
+     "Because birds ate the same amount of rice from both piles",
      "Because no one moved the rice",
      "Because the rice grew back"
     ],
@@ -5076,7 +5076,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "Clownfish are dangerous.",
+     "Animals of different kinds always fight and never live together.",
      "Bees do not like flowers.",
      "Some animals live together and help each other.",
      "Zebras eat birds."
@@ -5127,7 +5127,7 @@
     "difficulty": 3,
     "prompt": "Why can a clownfish hide in a sea anemone when other fish cannot?",
     "choices": [
-     "Because it is bigger than other fish",
+     "Because it is much bigger than other fish and breaks off all of the stingers",
      "Because it has a special slimy coat that protects it from stings",
      "Because anemones like clownfish food",
      "Because it can fly"
@@ -5285,7 +5285,7 @@
     "prompt": "What is the main idea of the passage?",
     "choices": [
      "Noses are only for smelling.",
-     "Mucus is dangerous and should be removed.",
+     "Mucus is dangerous for your body, so you should pick your nose every day to take all of it out.",
      "Your nose protects your body, and picking it can cause cuts, germs, and nosebleeds.",
      "Nosebleeds happen only in summer."
     ],
@@ -5353,7 +5353,7 @@
     "difficulty": 2,
     "prompt": "Which can replace the word \"sneak\" in paragraph 3?",
     "choices": [
-     "jump out loudly",
+     "jump out loudly so that everyone can see",
      "sleep",
      "go in quietly without being noticed",
      "dance"
@@ -5501,7 +5501,7 @@
     "choices": [
      "You lose bones on the Moon.",
      "Scales do not work on the Moon.",
-     "The Moon is bigger than Earth.",
+     "You lose bones on the Moon because its gravity is stronger, so both your weight and your mass go up.",
      "Your weight changes on the Moon because its gravity is weaker, but your mass stays the same."
     ],
     "answer": 3,
@@ -5549,7 +5549,7 @@
     "difficulty": 3,
     "prompt": "Why could astronauts jump so high on the Moon?",
     "choices": [
-     "Because their space suits had springs",
+     "Because their space suits had strong springs inside the boots",
      "Because they were kangaroos",
      "Because the Moon's weaker gravity pulled them down less",
      "Because the Moon is made of trampolines"
@@ -5750,7 +5750,7 @@
     "choices": [
      "Jupiter is a giant gas planet with a huge storm and many moons.",
      "Jupiter is the smallest planet.",
-     "Jupiter has solid ground like Earth.",
+     "Jupiter is a small planet with solid ground like Earth and no moons.",
      "Jupiter has no moons."
     ],
     "answer": 0,
@@ -5817,7 +5817,7 @@
     "prompt": "Which can replace the word \"enormous\" in paragraph 1?",
     "choices": [
      "very, very big",
-     "tiny",
+     "tiny and hard to see",
      "cold",
      "quiet"
     ],
@@ -5997,7 +5997,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the diary?",
     "choices": [
-     "The writer wants to buy a dog from a pet store.",
+     "A visit to a pet store made the writer want to buy a new puppy instead of adopting a shelter dog.",
      "A news story about a shelter puppy made the writer want to adopt a shelter dog.",
      "Andrés found a kitten at school.",
      "The shelter in Mexico closed."
@@ -6048,7 +6048,7 @@
     "difficulty": 3,
     "prompt": "Why did the shelter remind people about the other 120 dogs?",
     "choices": [
-     "Because the shelter wanted to sell them",
+     "Because the shelter wanted to sell them all to Andrés for a lot of money",
      "Because the dogs were too big",
      "Because those dogs also needed homes, not only Andrés's puppy",
      "Because Andrés asked them to"
@@ -6066,7 +6066,7 @@
     "difficulty": 2,
     "prompt": "Which can replace the word \"adopt\" in paragraph 4?",
     "choices": [
-     "sell",
+     "sell to another family",
      "draw",
      "forget",
      "take into your family"
@@ -6243,7 +6243,7 @@
     "choices": [
      "Atoms never join together.",
      "Atoms join by giving or sharing electrons, which makes things like salt and water.",
-     "Salt and water are the same thing.",
+     "Atoms never join together, so things like salt and water are each made of only one single atom.",
      "Electrons are bigger than atoms."
     ],
     "answer": 1,
@@ -6294,7 +6294,7 @@
      "Because both atoms hold the same electrons together, like both children hold the ball",
      "Because atoms like to play ball",
      "Because one child takes the ball away",
-     "Because electrons are round like balls only in water"
+     "Because one atom takes the electrons away and runs, just as one child takes the ball and runs home"
     ],
     "answer": 0,
     "evidence": [
@@ -6499,7 +6499,7 @@
      "Dinosaurs are still alive in every forest.",
      "Dinosaurs disappeared last year.",
      "Scientists use clues to test ideas about why the dinosaurs disappeared.",
-     "Volcanoes created the first dinosaurs."
+     "Scientists know that dinosaurs are still alive because they found them in a forest."
     ],
     "answer": 2,
     "evidence": [],
@@ -6547,7 +6547,7 @@
     "choices": [
      "Because animals need sunlight to drink",
      "Because plants could not grow well, so animals that ate them had no food",
-     "Because the dust was poisonous food",
+     "Because animals need sunlight to drink, so they could not find any water in the dark",
      "Because sunlight makes meat"
     ],
     "answer": 1,
@@ -6741,7 +6741,7 @@
     "difficulty": 2,
     "prompt": "What is the main idea of the passage?",
     "choices": [
-     "TSMC designs video games.",
+     "TSMC designs its own chips and phones, and it pays Apple to build them in its factories.",
      "TSMC was started by Apple.",
      "Chips are easy to build at home.",
      "TSMC builds chips designed by other companies, and this idea changed the chip industry."
@@ -6791,7 +6791,7 @@
     "difficulty": 3,
     "prompt": "Why did Morris Chang's plan help small design companies?",
     "choices": [
-     "They no longer needed to design chips.",
+     "They no longer needed to design chips, because TSMC designed all of them.",
      "They got free phones.",
      "They could make chips without building their own costly factories.",
      "They could move to Taiwan."
