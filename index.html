@@ -325,7 +325,7 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 
 
 /* ===== Crossover-Word (clay look, 2026-12-28) ===== */
-.modebtn.xwb{background:linear-gradient(160deg,#34609a,#1d3557);box-shadow:inset 0 .2em .2em #ffffff30,0 .4em 0 #122440}
+.modebtn.xwb{background:#2F5C99}
 .startwrap .modebtn.xwb .mstat{font-size:1.05em}
 .xwico{display:grid;grid-template-columns:repeat(3,.4em);gap:.05em;font-size:1em}
 .xwico i{width:.4em;height:.4em;border-radius:.08em;background:linear-gradient(150deg,#ffa544,#ee7f1c)}.xwico i.g{background:linear-gradient(150deg,#86d3b0,#58b48e)}.xwico i.n{background:none}
@@ -710,6 +710,78 @@ body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
 .lcdbig{font-weight:900;font-size:1.15em;color:#1C1C1E}
 .lcdsm{font-weight:700;font-size:.8em;color:#3A3A3C;margin-top:.15em}
 .lccount{display:flex;gap:1.2em;font-weight:900;font-size:1.1em;color:#1C1C1E;margin:.3em 0}
+
+/* ===== CLAY SKIN (2026-12-28, Ed): one soft 3D clay look for every screen =====
+   Colors stay where each rule set them. This layer adds the shading (light from the top left), the soft edges and the shadows. */
+:root{--cream:#F5EFE2;--paper:#FFFBF2;--line:#EADFC8;
+  --cl-shade:linear-gradient(165deg,rgba(255,255,255,.22),rgba(255,255,255,0) 42%,rgba(0,0,0,.10));
+  --cl-soft:linear-gradient(165deg,rgba(255,255,255,.55),rgba(255,255,255,0) 50%,rgba(120,90,40,.06));
+  --cl-btn:inset 0 .16em .18em rgba(255,255,255,.38),inset 0 -.26em .3em rgba(0,0,0,.17),0 .28em 0 rgba(0,0,0,.13),0 .6em .9em rgba(70,50,20,.24);
+  --cl-btn-s:inset 0 .1em .12em rgba(255,255,255,.42),inset 0 -.14em .18em rgba(0,0,0,.14),0 .16em 0 rgba(0,0,0,.11),0 .3em .5em rgba(70,50,20,.2);
+  --cl-card:inset 0 .14em .16em rgba(255,255,255,.9),inset 0 -.2em .26em rgba(150,120,70,.13),0 .22em 0 rgba(150,120,70,.16),0 .55em 1em rgba(90,70,30,.14);
+  --cl-in:inset 0 .14em .2em rgba(0,0,0,.22),inset 0 -.06em .08em rgba(255,255,255,.25)}
+body.pt.col{background:#E9E1D0}
+h1,h2,h3,.modebtn,.bigbtn,.iconbtn,.next-btn,.pbtn,.ptitle,.banner,.lgchip,.lghead b,.rlhead,.rlname,.rlg,.bhead,.bscore,.rhead,.ctitle,.cbig,.shotno,.sname,.tname,.tile,.btitle,.qprompt,.badge,.timer,.step,.rrtab,.rvtab,.stab,.chip,.lcdbig,.lclv,.lcqh,.pickh,.stat b,.savestamp,.toast,.lbig,.pbig,.rbline b,#syncbtn,#reloadbtn{font-family:'Baloo 2','Nunito','Noto Sans KR',sans-serif}
+#parent h1,#parent h2,#parent h3,#parent .pbtn,#parent .ptab{font-family:'Noto Sans KR','Nunito',sans-serif}
+.modebtn .mbig,.home-top h1{font-weight:800}
+/* top bars: one slab of navy clay */
+.home-top,.topbar,.ptop{background-image:var(--cl-shade);box-shadow:inset 0 .14em .16em rgba(255,255,255,.16),inset 0 -.22em .26em rgba(0,0,0,.28),0 .3em .7em rgba(20,30,60,.28);position:relative;z-index:2}
+.home-top h1,.topbar .ptitle,.ptop h1{text-shadow:0 .06em 0 rgba(0,0,0,.35)}
+.rainbow{box-shadow:inset 0 .08em .08em rgba(255,255,255,.45),inset 0 -.1em .1em rgba(0,0,0,.2);position:relative;z-index:2}
+/* big colored buttons */
+.modebtn,.bigbtn,.next-btn,.rbline,.shotcard,.lcdiff,.pbtn,.pauseov .bigbtn{background-image:var(--cl-shade)!important;box-shadow:var(--cl-btn)!important;border-color:transparent}
+.modebtn{border-radius:1.6em}.bigbtn{border-radius:1.15em}
+.modebtn .mbig,.modebtn .mstat,.modebtn .msmall,.bigbtn:not(.ghost):not(.waiting):not(:disabled),.next-btn .big{text-shadow:0 .05em 0 rgba(0,0,0,.22)}
+.modebtn .mem,.next-btn .ball,.sem,.tem,.cbig{filter:drop-shadow(0 .06em .05em rgba(0,0,0,.3))}
+.modebtn:active,.bigbtn:active:not(:disabled),.next-btn:active,.shotcard:active,.lcdiff:active,.pbtn:active,.rbline:active{transform:translateY(.16em);box-shadow:inset 0 .16em .18em rgba(255,255,255,.3),inset 0 -.14em .18em rgba(0,0,0,.17),0 .1em 0 rgba(0,0,0,.13),0 .2em .4em rgba(70,50,20,.22)!important}
+.bigbtn.ghost{box-shadow:var(--cl-card)!important;border-color:#E9CF8E}
+.bigbtn:disabled{box-shadow:var(--cl-btn-s)!important;opacity:.85}
+.shotcard,.lcdiff{border-width:3px}
+.shotcard.on{border-color:var(--c);box-shadow:var(--cl-btn),0 0 0 .22em color-mix(in srgb,var(--c) 30%,transparent)!important}
+.lcdiff.easy{border-color:#2FA36B}.lcdiff.right{border-color:#E0A800}.lcdiff.challenge{border-color:#C0392B}
+.rbline{border-color:#E0A800}
+/* small buttons, chips and tabs */
+.iconbtn,.ptab,.stab,.chip,.rrtab,.rvtab,.rmbtn,.nstoggle,.whybtn,.hintpop button,.lgchip,.tchip,.timeouts,.timer,.step,.qpill,.badge,.rl,.slex,.rankbadge,.rlme,.lcgain,#syncbtn,#reloadbtn,.parent-btn,.practice,.skipbtn{background-image:var(--cl-shade)!important;box-shadow:var(--cl-btn-s)!important}
+.iconbtn{border-radius:.8em;padding:.5em .9em}
+.iconbtn:active,.ptab:active,.rrtab:active,.rvtab:active,.rmbtn:active,#syncbtn:active,#reloadbtn:active{transform:translateY(.1em)}
+#syncbtn,#reloadbtn{background-color:var(--paper)!important;border:none!important;border-radius:.9em!important;color:#6E6E73;font-weight:700;box-shadow:var(--cl-card)!important}
+.parent-btn{background-color:rgba(245,239,226,.92);border-color:transparent;border-radius:1em}
+.rrtab,.rmbtn{border-color:transparent}
+.rmbtn.on{border-color:#2B5CE6}
+.lgstop.next .lgchip{box-shadow:none!important;background-image:none!important}
+.timer{box-shadow:var(--cl-in)!important;background-image:none!important}
+.banner{background-image:var(--cl-shade)}
+.rrow2{filter:drop-shadow(0 .22em .25em rgba(70,50,20,.3))}
+/* answer buttons */
+.choice,.reason,.slch,.lcch,.topiccard,.book,.wcard,.prow{background-image:var(--cl-soft)!important;box-shadow:var(--cl-btn-s)!important}
+.choice,.reason{border-radius:1.05em}
+.choice .L,.pnum,.dot.made,.dot.mid,.dot.miss{background-image:var(--cl-shade);box-shadow:var(--cl-btn-s)}
+.choice.sel{box-shadow:var(--cl-btn-s),0 0 0 .18em rgba(242,140,40,.28)!important}
+.choice:active:not(:disabled),.reason:active,.slch:active,.book:active,.topiccard:active{transform:translateY(.1em)}
+.prow{box-shadow:none!important;background-image:none!important}
+.book{border-top-color:transparent;border-right-color:transparent;border-bottom-color:transparent}
+.topiccard.on{border-color:var(--orange)}
+/* cards and panels: cream clay, no hard outline */
+.card,.rrcard,.leavebox,.cerbox,.hintpop,.nutshell,.slab,.slitem,.todaywords,.review,.rvrow,.kpi,.lcpic,.lcexp,.kwbox,.fb,.hint,.readbox li,.shotclock,.mywords,.upstat,.wwarn,.rbtip,.lcalmost,.rgrid .stat,.cstats div,.form,.savestamp,.msg .card{background-image:var(--cl-soft);box-shadow:var(--cl-card)}
+.card,.nutshell,.slab,.slitem,.kpi,.lcpic,.form{border-color:transparent}
+.card{border-radius:1.5em}
+.cerbox{box-shadow:var(--cl-card),0 0 0 .35em #DFAE4A}
+.hintpop{border-color:#9CCBEE;box-shadow:var(--cl-card),0 .8em 2em rgba(30,42,74,.3)}
+.passage.card,.bookpage.card{background-image:none;background-color:#FFFDF7}
+/* navy panels */
+.board,.rankladder,.pauseov{background-image:var(--cl-shade)!important}
+.board,.rankladder{box-shadow:inset 0 .16em .18em rgba(255,255,255,.16),inset 0 -.26em .3em rgba(0,0,0,.3),0 .28em 0 rgba(10,18,40,.35),0 .7em 1.1em rgba(20,30,60,.3)!important;border-radius:1.5em}
+.rlstep{background-image:var(--cl-shade);box-shadow:inset 0 .1em .12em rgba(255,255,255,.14),inset 0 -.14em .16em rgba(0,0,0,.25),0 .14em .25em rgba(0,0,0,.3);border-radius:.8em}
+.rlstep.now{box-shadow:inset 0 .1em .12em rgba(255,255,255,.14),inset 0 -.14em .16em rgba(0,0,0,.25),0 0 0 3px rgba(255,213,74,.35)}
+.tile{background-image:var(--cl-shade);box-shadow:inset 0 .1em .12em rgba(255,255,255,.2),inset 0 -.16em .2em rgba(0,0,0,.22),0 .16em 0 rgba(0,0,0,.25),0 .3em .5em rgba(0,0,0,.28);border-radius:1em;border-color:transparent}
+.tile.made{border-color:var(--orange);background-color:rgba(242,140,40,.45)}.tile.rebound{border-color:var(--green);background-color:rgba(47,163,107,.45)}.tile.chance{border-color:#E0A800}
+.tile:active:not(:disabled){transform:translateY(.1em)}
+/* tracks are pressed into the clay */
+.mbar,.bbar,.bar,.scbar,.hbar .trk{box-shadow:var(--cl-in)}
+.mbar i,.bbar i,.bar i,.scbar i,.rlfill{box-shadow:inset 0 .08em .08em rgba(255,255,255,.5),inset 0 -.08em .08em rgba(0,0,0,.15)}
+.lcstar.full,.lcstar.half{filter:drop-shadow(0 .08em .06em rgba(120,80,0,.5))}
+.lckey{box-shadow:var(--cl-btn-s)}
+.toast{background-image:var(--cl-shade);box-shadow:var(--cl-btn);border-radius:1em}
 </style>
 </head>
 <body>
