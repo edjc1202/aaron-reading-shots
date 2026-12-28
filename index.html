@@ -362,10 +362,12 @@ body.pt.col #xword{background:radial-gradient(120% 80% at 50% 0%,#274469 0%,#1d3
 .xwrow{display:flex;gap:.6em;flex-wrap:wrap;margin-top:.7em}
 .xwsm{background:linear-gradient(160deg,#4a96d8,#2f74b8);color:#fff;border-radius:.8em;padding:.5em .85em;font-weight:700;font-size:1em;box-shadow:inset 0 .15em .15em #ffffff50,0 .22em 0 #1f548a}
 .xwsm:active,.xwbk:active{transform:translateY(.15em)}
-.xwkeys{display:grid;grid-template-columns:repeat(9,1fr);gap:.5em}
-.xwk{aspect-ratio:1;border-radius:22%;background:linear-gradient(150deg,#ffa544,#ee7f1c);color:#4a2306;font-weight:800;font-size:1.9em;line-height:1;padding:0;font-family:inherit;box-shadow:inset 0 4px 3px #ffffff70,inset 0 -6px 6px #a8480a66,0 5px 0 #b85a10,0 9px 10px #0007;touch-action:manipulation}
+.xwcard{position:relative}.xwpc{position:absolute;right:.8em;top:.75em;font-style:normal;font-weight:800;font-size:1.15em}.xwcont{width:100%;margin-bottom:.4em}
+.xwkeys{display:grid;grid-template-columns:repeat(20,1fr);gap:.6em .22em}
+.xwk{grid-column:span 2;min-width:0;aspect-ratio:1/1.12;border-radius:22%;background:linear-gradient(150deg,#ffa544,#ee7f1c);color:#4a2306;font-weight:800;font-size:1.9em;line-height:1;padding:0;font-family:inherit;box-shadow:inset 0 4px 3px #ffffff70,inset 0 -6px 6px #a8480a66,0 5px 0 #b85a10,0 9px 10px #0007;touch-action:manipulation}
 .xwk:active{transform:translateY(4px);box-shadow:inset 0 4px 3px #ffffff70,0 1px 0 #b85a10}
-.xwk.bk{background:linear-gradient(150deg,#4a4f5c,#2e323c);color:#f6efdc;box-shadow:inset 0 4px 3px #ffffff30,0 5px 0 #1d2027}.xwk.bk span{display:block;width:.8em;height:.8em;margin:auto;border-left:.16em solid #f6efdc;border-bottom:.16em solid #f6efdc;transform:rotate(45deg) scale(.7)}
+.xwk.r2{grid-column:2/span 2}.xwk.r3{grid-column:4/span 2}.xwk.bk{grid-column:span 3;aspect-ratio:auto;background:linear-gradient(150deg,#4a4f5c,#2e323c);color:#f6efdc;box-shadow:inset 0 4px 3px #ffffff30,0 5px 0 #1d2027}.xwk.bk span{display:block;width:.8em;height:.8em;margin:auto;border-left:.16em solid #f6efdc;border-bottom:.16em solid #f6efdc;transform:rotate(45deg) scale(.7)}
+@media(max-width:500px){.xwk{aspect-ratio:1/1.02;font-size:1.6em}}
 .xwlist{max-width:46em;margin:0 auto;display:flex;flex-direction:column;gap:1.1em}
 .xwintro{font-size:1.1em;font-weight:600;line-height:1.4;color:#d9e4f5}
 .xwseas{font-size:1.25em;font-weight:800;color:#ffa23f;margin-bottom:.4em}
@@ -3505,13 +3507,26 @@ async function xwFlush(){
 setInterval(xwFlush, 30000);
 function xwSet(id, word, patch){ const L = xwLocal(), b = L[id] = L[id] || {}; b[word] = Object.assign({}, xwWords(id)[word], patch); xwLocalSet(L); xwFlush(); }
 
+/* 2026-12-28 (Ed): leave a board at any time and come back to the same word with the letters already typed. Kept on this device; solved words sync everywhere. */
+const XW_AT = 'rs-xword-at';
+let XW_ATM = {};
+function xwAt(){ try { return JSON.parse(localStorage.getItem(XW_AT) || '{}') || {}; } catch(e){ return XW_ATM; } }
+function xwAtSave(){ if (!XW) return; const o = xwAt(); o.last = XW.id; (o.b = o.b || {})[XW.id] = {w: XWB[XW.id].words[XW.sel].w, t: XW.typed.slice()}; XW_ATM = o; try { localStorage.setItem(XW_AT, JSON.stringify(o)); } catch(e){} }
+function xwPct(id){ return XWB[id] ? Math.round(xwCount(id) / XWB[id].words.length * 100) : 0; }
+function xwGo(id){
+  const b = XWB[id], a = (xwAt().b || {})[id], st = xwWords(id); XW = {id, sel: null, typed: []};
+  const w = a && b.words.find(z => z.w === a.w);
+  if (w && !(st[w.w] && st[w.w].s)){ XW.sel = w.i; if (Array.isArray(a.t) && a.t.length < xwSlots(b, xwMap(b), st, w).filter(z => !z.fix).length) XW.typed = a.t.slice(); }
+  xwRender();
+}
+
 function xwIco(){ return el('div',{class:'xwico'}, ['n','','n','g','g','g','n','','n'].map(c => el('i',{class:c}))); }
 function xwBtnHome(){
   const ids = Object.keys(XWB), op = ids.filter(xwOpen), tot = op.reduce((n, id) => n + XWB[id].words.length, 0), got = op.reduce((n, id) => n + xwCount(id), 0);
   return el('button',{class:'modebtn xwb', onclick: () => { XW = null; show('xword'); xwRender(); }},
     el('div',{class:'mem'}, xwIco()),
     el('div',{class:'mtext'}, el('div',{class:'mbig'},'Crossover-Word'),
-      el('div',{class:'mstat'}, op.length ? op.length + ' boards open · ' + got + ' / ' + tot + ' words' : 'Finish a season to open 2 boards'),
+      el('div',{class:'mstat'}, op.length ? op.length + ' boards open · ' + got + ' / ' + tot + ' words · ' + (tot ? Math.round(got / tot * 100) : 0) + '%' : 'Finish a season to open 2 boards'),
       op.length ? el('div',{class:'mbar'}, el('i',{style:'width:' + (tot ? Math.round(got / tot * 100) : 0) + '%'})) : null,
       el('div',{class:'msmall'}, 'Season words in a crossword · +1 a word, +5 a board')));
 }
@@ -3524,11 +3539,14 @@ function xwHome(){
   t.appendChild(el('div',{class:'xwpts'}, xwCareerPts() + ' pts', el('small',null,'career bonus')));
   const w = el('div',{class:'xwlist'});
   w.appendChild(el('div',{class:'xwintro'}, 'Read the clue, remember the word, and spell it. Every season you finish opens two boards!'));
+  const lt = xwAt().last;
+  if (lt && xwOpen(lt) && xwCount(lt) < XWB[lt].words.length){ const b = XWB[lt];
+    w.appendChild(el('button',{class:'xwcard xwcont', onclick: () => xwGo(lt)}, el('b',null,'▶ Continue'), el('span',null,'Season ' + b.season + ' · ' + (b.pool === 'game' ? 'Game Board' : 'Practice Board') + ' · ' + xwPct(lt) + '% done'))); }
   const ss = [...new Set(Object.values(XWB).map(b => b.season))].sort((a, b) => a - b);
   ss.forEach(s => { const ok = seasonStats(s).done, pair = el('div',{class:'xwpair'});
     [['G','Game Board'],['P','Practice Board']].forEach(([k, nm]) => { const id = 'S' + s + '-' + k, b = XWB[id]; if (!b) return; const n = xwCount(id), T = b.words.length;
-      pair.appendChild(el('button',{class:'xwcard' + (!ok ? ' lk' : n === T ? ' done' : ''), onclick: () => { if (!ok){ toast('🔒 Finish Season ' + s + ' to open this board!', 2600); return; } XW = {id, sel: null, typed: []}; xwRender(); }},
-        el('b',null, nm), el('span',null, !ok ? 'Opens after Season ' + s : n === T ? 'Complete! +' + xwPts(id) + ' pts' : n ? n + ' / ' + T + ' words' : T + ' words · NEW'), ok ? el('div',{class:'xwbar'}, el('i',{style:'width:' + Math.round(n / T * 100) + '%'})) : null)); });
+      pair.appendChild(el('button',{class:'xwcard' + (!ok ? ' lk' : n === T ? ' done' : ''), onclick: () => { if (!ok){ toast('🔒 Finish Season ' + s + ' to open this board!', 2600); return; } xwGo(id); }},
+        el('b',null, nm), el('span',null, !ok ? 'Opens after Season ' + s : n === T ? 'Complete! +' + xwPts(id) + ' pts' : n ? n + ' / ' + T + ' words' : T + ' words · NEW'), ok ? el('em',{class:'xwpc'}, xwPct(id) + '%') : null, ok ? el('div',{class:'xwbar'}, el('i',{style:'width:' + Math.round(n / T * 100) + '%'})) : null)); });
     w.appendChild(el('div',null, el('div',{class:'xwseas'}, 'Season ' + s + (ok ? '' : ' (locked)')), pair)); });
   m.appendChild(w);
 }
@@ -3544,11 +3562,11 @@ function xwPlay(keep){
   t.innerHTML = '';
   t.appendChild(el('button',{class:'xwbk', onclick: () => { XW = null; xwRender(); }}, '← Boards'));
   t.appendChild(el('h1',null,'CROSSOVER', el('b',null,'-WORD'), el('small',null,'Season ' + b.season + ' · ' + (b.pool === 'game' ? 'Game Board' : 'Practice Board'))));
-  t.appendChild(el('div',{class:'xwpts'}, xwPts(id) + ' pts', el('small',null, xwCount(id) + ' / ' + b.words.length + ' words')));
+  t.appendChild(el('div',{class:'xwpts'}, xwPts(id) + ' pts', el('small',null, xwCount(id) + ' / ' + b.words.length + ' · ' + xwPct(id) + '%')));
   const top = main.scrollTop; main.innerHTML = '';
   main.appendChild(el('div',{class:'xwdots',style:'padding:0 0 .5em'}, b.words.map(w => { const z = st[w.w]; return el('i',{class: z && z.s ? (z.h || z.p ? 'on' : 'sw') : ''}); })));
   const W = main.clientWidth - 40, Hh = main.clientHeight, wide = main.clientWidth > Hh * 1.15; $('xword').classList.toggle('wide', wide);
-  const s = Math.max(22, Math.min(72, Math.floor(Math.min(((wide ? W * 0.52 : W) - (b.cols - 1) * 4) / b.cols, (Hh * (wide ? 0.88 : 0.53) - (b.rows - 1) * 4) / b.rows))));
+  const s = Math.max(main.clientWidth < 500 ? 19 : 22, Math.min(72, Math.floor(Math.min(((wide ? W * 0.52 : W) - (b.cols - 1) * 4) / b.cols, (Hh * (wide ? 0.88 : main.clientWidth < 500 ? 0.47 : 0.5) - (b.rows - 1) * 4) / b.rows))));
   const g = el('div',{class:'xwgrid', id:'xwGrid', style:'--s:' + s + 'px;grid-template-columns:repeat(' + b.cols + ',' + s + 'px)'});
   const nk = free[XW.typed.length] ? free[XW.typed.length].k : -1;
   for (let y = 0; y < b.rows; y++) for (let x = 0; x < b.cols; x++){
@@ -3570,12 +3588,12 @@ function xwPlay(keep){
     const first = xwSlots(b, cm, st, cur)[0].fix, one = !q.h && !first;
     if (!(q.h >= 2)) row.appendChild(el('button',{class:'xwsm', onclick: () => { xwSet(id, cur.w, {h: one ? 1 : 2}); XW.typed = []; xwPlay(); }}, one ? '💡 Hint 1: first letter' : '💡 Hint 2: easier clue'));
     row.appendChild(el('button',{class:'xwsm', onclick: () => xwPeek(cur)}, '📖 Open passage'));
-    'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(ch => keys.appendChild(el('button',{class:'xwk', onclick: () => xwType(ch)}, ch)));
+    'QWERTYUIOPASDFGHJKLZXCVBNM'.split('').forEach(ch => keys.appendChild(el('button',{class:'xwk' + (ch === 'A' ? ' r2' : ch === 'Z' ? ' r3' : ''), onclick: () => xwType(ch)}, ch)));
     keys.appendChild(el('button',{class:'xwk bk', 'aria-label':'Delete', onclick: xwDel}, el('span')));
   } else { const nx = xwNext(b, cm, st, cur.i); if (nx) row.appendChild(el('button',{class:'xwsm', onclick: () => { XW.sel = nx.i; XW.typed = []; xwPlay(); }}, 'Next word →')); }
   c.appendChild(row);
   main.appendChild(el('div',{class:'xwplay'}, stage, el('div',{class:'xwside'}, c, keys)));
-  main.scrollTop = top;
+  main.scrollTop = top; xwAtSave();
 }
 function xwDel(){ if (!XW || XW.wait) return; XW.typed.pop(); xwPlay(); }
 function xwType(ch){
@@ -3596,7 +3614,7 @@ function xwType(ch){
 }
 /* look the word up in the passage: no word list and no highlights, so it still has to be found */
 function xwPeek(w){
-  xwSet(XW.id, w.w, {p: 1}); XW.typed = [];
+  xwSet(XW.id, w.w, {p: 1});
   openReader(w.pid); if (!$('reader').classList.contains('on')){ toast('This passage is not ready yet.'); return; }
   XW_BACK = true; $('rdBack').textContent = '← Back to the board'; $('rdWords').style.display = 'none'; $('rdMain').classList.add('nowords'); $('rdGloss').innerHTML = ''; $('rdGloss').style.display = 'none'; $('rdMain').style.gridTemplateColumns = 'minmax(0,1fr)';
   const t = $('rdText'); t.querySelectorAll('.nutshell').forEach(e => e.remove()); t.querySelectorAll('.gw').forEach(e => e.classList.remove('gw'));
