@@ -1305,6 +1305,8 @@ function tileState(pid){
   if (firstMade < 0) return {state:'chance', best, tries:at.length};
   return {state: firstMade === 0 ? 'made' : 'rebound', best, tries:at.length};
 }
+/* 2026-12-28: a season that was won once stays won. The champion record (milestones/season-N, also kept on the device) decides, so a missing Practice record can never send the home screen back to an old season. */
+function seasonWon(s){ try { return msSeen('season-' + s); } catch(e){ return false; } }
 function seasonStats(s){
   const all = gameAll().filter(p => seasonOf(p) === s);
   let pts = 0, made = 0, reb = 0;
@@ -1312,7 +1314,7 @@ function seasonStats(s){
   const pall = passages.concat(drafts).filter(p => !isGame(p) && seasonOf(p) === s);
   const pdone = pall.filter(p => pracN(p.id) > 0).length;
   const gameDone = all.length > 0 && made === all.length;
-  return {all, pts, made, reb, total: all.length, gameDone, ptotal: pall.length, pdone, done: gameDone && pdone === pall.length};
+  return {all, pts, made, reb, total: all.length, gameDone, ptotal: pall.length, pdone, done: (gameDone && pdone === pall.length) || seasonWon(s)};
 }
 /* player ranks (Ed 12/12, hurdles x1.5, Grand Master 10,000): one ★ per 4,000 PTS after Grand Master. A rank already celebrated is never taken away. */
 const RANKS = [['Rookie',0,'🌱'],['Starter',600,'⭐'],['Rising Star',1000,'🚀'],['Captain',1500,'🎖️'],['MVP',2100,'🏅'],['All-Star',2700,'🌟'],['Champion',3600,'🏆'],['National Team',4700,'🇰🇷','You made the NATIONAL TEAM!'],['Superstar',6000,'💫'],['Master',7800,'💎'],['Grand Master',10000,'🐐']];
