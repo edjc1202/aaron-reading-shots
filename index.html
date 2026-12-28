@@ -1199,6 +1199,7 @@ async function doSync(){
     const s = await db.collection('attempts').orderBy('startedAt','asc').get();
     dbAttempts = s.docs.map(d => Object.assign({id:d.id}, d.data()));
     if (!ready.a){ ready.a = true; }
+    if (!(await pullRecords(true))) throw new Error('some records did not load');
     recomputeAttempts(); lastSync = Date.now();
     const add = dbAttempts.length - before;
     toast(add > 0 ? '✅ ' + add + '판 추가 반영됨' : '✅ 최신 상태예요 (Game ' + dbAttempts.filter(a => (a.mode || 'game') === 'game').length + '판)', 3000);
@@ -1212,6 +1213,31 @@ async function doSync(){
 setInterval(() => { try { updSync(); } catch(e){} }, 15000);
 window.addEventListener('online', () => { try { updSync(); } catch(e){} });
 window.addEventListener('offline', () => { try { updSync(); } catch(e){} });
+/* 2026-12-28: on a new device the Practice marks can arrive late or their listener can stop. Then the home screen fell back to Season 1.
+   Every record group now has a retry, Sync reads all of them, and home waits until the Practice marks are here. */
+function applyPracticed(s){
+  const next = {}; s.docs.forEach(d => next[d.id] = d.data()); const cached = !!(s.metadata && s.metadata.fromCache);
+  if (cached && !s.docs.length && !ready.r) return;
+  practiced = next; const pend = pqGet();
+  if (s.docs.length || !cached) ready.r = true;
+  if (!cached){ ready.rs = true; const left = {}; Object.keys(pend).forEach(k => { if (!practiced[k] || (practiced[k].count || 0) < (pend[k].count || 0)) left[k] = pend[k]; }); pqSet(left); seedParentMarks(); }
+  overlayPending(); refresh();
+}
+function applyMilestones(s){
+  milestones = {}; s.docs.forEach(d => milestones[d.id] = d.data());
+  if (!s.metadata.fromCache){ ready.m = true; setTimeout(checkCeremonies, 800); setTimeout(xwFlush, 500); }
+  try { refresh(); if ($('xword').classList.contains('on')) xwRender(); } catch(e){}
+}
+function keepListening(name, apply){ const go = n => { try { db.collection(name).onSnapshot(s => { n = 0; apply(s); }, e => { try { logErr('listen-' + name, e); } catch(_){} setTimeout(() => go(n + 1), Math.min(30000, 2000 * (n + 1))); }); } catch(e){ try { logErr('listen-' + name, e); } catch(_){} } }; go(0); }
+async function pullRecords(all){
+  if (!db) return false; let ok = true;
+  const one = async (name, need, apply) => { if (!all && !need) return; try { apply(await Promise.race([db.collection(name).get(), new Promise((_, rj) => setTimeout(() => rj(new Error('timeout')), 15000))])); } catch(e){ ok = false; try { logErr('pull-' + name, e); } catch(_){} } };
+  await Promise.all([one('practiced', !ready.rs, applyPracticed), one('milestones', !ready.m, applyMilestones), one('logic', !lcReady, lcApply)]);
+  return ok;
+}
+const T_OPEN = Date.now(); setTimeout(() => { try { refresh(); } catch(e){} }, 25500);
+let pulling = false;
+setInterval(async () => { if (pulling || !db || (ready.rs && ready.m && lcReady)) return; pulling = true; try { await pullRecords(false); } finally { pulling = false; } }, 4000);
 (async function init(){
   try { db = (window.claude && window.claude.use) ? await window.claude.use('db') : null; } catch(e){ db = null; }
   if (!db){ clearTimeout(loadTimer); renderHomeMsg('Open this page with the family link (bit.ly) to load Aaron\'s shots.'); return; }
@@ -1233,18 +1259,10 @@ window.addEventListener('offline', () => { try { updSync(); } catch(e){} });
     recomputeAttempts();
     refresh();
   }, onErr);
-  db.collection('milestones').onSnapshot(s => {
-    milestones = {}; s.docs.forEach(d => milestones[d.id] = d.data()); if (!s.metadata.fromCache){ ready.m = true; setTimeout(checkCeremonies, 800); setTimeout(xwFlush, 500); }
-    try { refresh(); if ($('xword').classList.contains('on')) xwRender(); } catch(e){}
-  }, () => {});
+  keepListening('milestones', applyMilestones);
   try { lcListen(); } catch(e){}
   db.collection('sentlab').onSnapshot(s => { sentlab = {}; s.docs.forEach(d => sentlab[d.id] = d.data()); }, () => {});
-  db.collection('practiced').onSnapshot(s => {
-    practiced = {}; s.docs.forEach(d => practiced[d.id] = d.data());
-    const pend = pqGet();
-    if (!s.metadata.fromCache){ const left = {}; Object.keys(pend).forEach(k => { if (!practiced[k] || (practiced[k].count || 0) < (pend[k].count || 0)) left[k] = pend[k]; }); pqSet(left); seedParentMarks(); }
-    overlayPending(); refresh();
-  }, () => {});
+  keepListening('practiced', applyPracticed);
   db.collection('approvals').onSnapshot(s => {
     approvals = {}; s.docs.forEach(d => approvals[d.id] = d.data());
     mergePassages(); refresh();
@@ -1262,7 +1280,7 @@ window.addEventListener('offline', () => { try { updSync(); } catch(e){} });
 
 function refresh(){
   try { updSync(); } catch(e){}
-  if ($('home').classList.contains('on')) { if (db && !ready.a && !ready.c) renderHomeMsg('🏀 Loading Aaron\'s shots... (기록 불러오는 중)'); else renderHome(); }
+  if ($('home').classList.contains('on')) { if (db && ((!ready.a && !ready.c) || (!ready.r && Date.now() - T_OPEN < 25000))) renderHomeMsg('🏀 Loading Aaron\'s shots... (기록 불러오는 중)'); else renderHome(); }
   if ($('parent').classList.contains('on')) renderParent();
   if ($('words').classList.contains('on')) renderWords();
   if ($('pick').classList.contains('on')) renderPick();
@@ -1360,6 +1378,7 @@ function renderHome(){
   if (homeMode === 'start'){
     const cs = seasonStats(cur), wrap = el('div',{class:'startwrap'});
     if (canWrite === false) wrap.appendChild(el('div',{class:'wwarn'}, '⚠️ This sign-in can\'t save Game shots. Sign in to claude.ai with Dad\'s account.'));
+    if (db && !ready.r) wrap.appendChild(el('div',{class:'wwarn'}, '⚠️ Practice 기록을 아직 못 받았어요. 시즌이 실제와 다르게 보일 수 있어요. 위의 🔄 Sync를 눌러 주세요.'));
     const qn = obGet().length; if (qn) wrap.appendChild(el('div',{class:'wwarn'}, '📥 ' + qn + ' shot(s) waiting to upload. They will upload when the connection is back.'));
     const cr = career();
     const raf = el('div',{class:'rafters'});
@@ -3105,12 +3124,13 @@ async function lcFlush(){ const pend = lcObGet(); for (const k of Object.keys(pe
 setInterval(() => { if (Object.keys(lcObGet()).length) lcFlush(); }, 30000);
 function lcListen(){
   if (!db) return;
-  db.collection('logic').onSnapshot(s => {
+  keepListening('logic', lcApply);
+}
+function lcApply(s){
     lcRecs = {}; s.docs.forEach(d => lcRecs[d.id] = d.data());
     if (!s.metadata.fromCache){ lcReady = true; lcServer = new Set(s.docs.map(d => d.id)); const pend = lcObGet(), left = {}; Object.keys(pend).forEach(k => { if (!lcRecs[k]) left[k] = pend[k]; }); lcObSet(left); }
     try { if ($('logic').classList.contains('on') && LC && LC.view === 'home') lcHome(); } catch(e){}
     try { refresh(); } catch(e){}
-  }, () => {});
 }
 function lcDayAdd(d, n){ const t = new Date(d + 'T00:00:00Z'); t.setUTCDate(t.getUTCDate() + n); return t.toISOString().slice(0,10); }
 function lcWeek(d){ const t = new Date(d + 'T00:00:00Z'); const day = (t.getUTCDay() + 6) % 7; t.setUTCDate(t.getUTCDate() - day); return t.toISOString().slice(0,10); }
