@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aaron's Reading Shots</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:wght@600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
   --navy:#1E2A4A;--navy2:#2C3B63;--cream:#FFF8EC;--paper:#FFFFFF;
@@ -323,6 +323,59 @@ td.num,th.num{text-align:right;font-variant-numeric:tabular-nums}
 .mywords .mwc{background:#eef6ff;border:2px dotted var(--sky);border-radius:1em;padding:.2em .7em;font-size:.88em;line-height:1.35}
 .mywords .mwc b{color:var(--navy)}
 
+
+/* ===== Crossover-Word (clay look, 2026-12-28) ===== */
+.modebtn.xwb{background:linear-gradient(160deg,#34609a,#1d3557);box-shadow:inset 0 .2em .2em #ffffff30,0 .4em 0 #122440}
+.startwrap .modebtn.xwb .mstat{font-size:1.05em}
+.xwico{display:grid;grid-template-columns:repeat(3,.4em);gap:.05em;font-size:1em}
+.xwico i{width:.4em;height:.4em;border-radius:.08em;background:linear-gradient(150deg,#ffa544,#ee7f1c)}.xwico i.g{background:linear-gradient(150deg,#86d3b0,#58b48e)}.xwico i.n{background:none}
+#xword{background:radial-gradient(120% 80% at 50% 0%,#274469 0%,#1d3557 55%,#182d4b 100%);color:#f6efdc;font-family:"Baloo 2","Nunito","Arial Rounded MT Bold",Pretendard,system-ui,sans-serif}
+body.pt.col #xword{background:radial-gradient(120% 80% at 50% 0%,#274469 0%,#1d3557 55%,#182d4b 100%)}
+.xwtop{display:flex;align-items:center;gap:.8em;padding:.8em 1em .3em}
+.xwtop h1{font-size:1.7em;font-weight:800;line-height:1.05;flex:1;min-width:0;color:#f6efdc;text-shadow:0 .08em 0 #0f1e36}.xwtop h1 b{color:#f6922e}
+.xwtop small{display:block;font-size:.5em;font-weight:600;color:#b9c9e2;text-shadow:none;margin-top:.2em}
+.xwbk{background:linear-gradient(160deg,#4a96d8,#2f74b8);color:#fff;border-radius:.8em;padding:.5em .9em;font-weight:700;font-size:1.05em;box-shadow:inset 0 .15em .15em #ffffff50,0 .25em 0 #1f548a}
+.xwpts{background:linear-gradient(160deg,#2a9aa0,#1b7379);border-radius:.8em;padding:.3em .8em;text-align:center;font-weight:800;font-size:1.25em;color:#ffd24a;box-shadow:inset 0 .12em .12em #ffffff40,0 .22em 0 #124f54;white-space:nowrap}
+.xwpts small{display:block;font-size:.6em;font-weight:600;color:#e6f6f4}
+.xwdots{display:flex;gap:.25em;padding:.4em 1em .2em}.xwdots i{flex:1;height:.6em;border-radius:.4em;background:#2f4d78;box-shadow:inset 0 .1em .1em #ffffff25,0 .1em .15em #0005}.xwdots i.on{background:#f6922e}.xwdots i.sw{background:#5fc08f}
+#xwMain{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:.4em 1em 1.2em}
+.xwplay{display:flex;flex-direction:column;align-items:center;gap:.7em}
+.xwside{width:100%;max-width:46em;display:flex;flex-direction:column;gap:.9em}
+#xword.wide .xwplay{flex-direction:row;align-items:center;justify-content:center;gap:2em;min-height:100%}
+#xword.wide .xwside{flex:1;max-width:36em}
+.xwstage{position:relative;padding:.4em 0}
+.xwdeco{position:absolute;inset:-.4em -1.6em;pointer-events:none}.xwdeco svg{position:absolute;filter:drop-shadow(0 3px 2px #0007)}
+.xwgrid{display:grid;gap:4px;position:relative;touch-action:manipulation;user-select:none;-webkit-user-select:none}
+.xwc{width:var(--s);height:var(--s);border-radius:24%;position:relative;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:calc(var(--s)*.58);line-height:1;color:#5a2a08}
+.xwc.o{background:linear-gradient(150deg,#f5e8cd,#e2cfa6);box-shadow:inset 0 3px 3px #ffffffb0,inset 0 -5px 5px #a98b5a66,0 4px 0 #b79d6f,0 7px 8px #0007;cursor:pointer}
+.xwc.sel{background:linear-gradient(150deg,#ffb37e,#f58f52);box-shadow:inset 0 3px 3px #ffffff90,inset 0 -5px 5px #b04f1a66,0 4px 0 #c9662b,0 0 16px #ff9a4a88}
+.xwc.cur{background:linear-gradient(150deg,#ffe0a3,#ffc46b);box-shadow:0 0 0 4px #ff8c1a,0 0 22px #ffb04dcc,inset 0 3px 3px #fff9}
+.xwc.ok{background:linear-gradient(150deg,#86d3b0,#58b48e);color:#fbf3dc;text-shadow:0 2px 0 #2f7d5e;box-shadow:inset 0 3px 3px #ffffff80,inset 0 -5px 5px #1f6a4c66,0 4px 0 #3c8c6b,0 7px 8px #0007}
+.xwc.ok.sel{box-shadow:0 0 0 3px #ffb04d,inset 0 3px 3px #ffffff80,0 4px 0 #3c8c6b}
+.xwc sup{position:absolute;left:13%;top:9%;font-size:calc(var(--s)*.24);font-weight:700;color:#4b3a22;line-height:1;text-shadow:none}.xwc.ok sup{color:#174a36}
+.xwshake{animation:xwsh .35s}@keyframes xwsh{25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.xwpop{animation:xwpp .4s}@keyframes xwpp{50%{transform:scale(1.18)}}
+.xwclue{background:linear-gradient(170deg,#34609a,#27497a);border-radius:1.4em;padding:.8em 1.1em 1em;box-shadow:inset 0 .2em .2em #ffffff30,inset 0 -.4em .4em #0005,0 .35em 0 #1a3359,0 .7em .9em #0007}
+.xwclue .hd{display:flex;justify-content:space-between;gap:1em;color:#ffa23f;font-weight:700;font-size:1.05em}
+.xwclue .tx{font-size:1.5em;font-weight:700;line-height:1.28;margin:.2em 0 .15em}
+.xwclue .hn{font-size:1.15em;font-weight:600;line-height:1.32;margin-top:.3em}.xwclue .hn b{color:#ffd24a;font-weight:700}
+.xwrow{display:flex;gap:.6em;flex-wrap:wrap;margin-top:.7em}
+.xwsm{background:linear-gradient(160deg,#4a96d8,#2f74b8);color:#fff;border-radius:.8em;padding:.5em .85em;font-weight:700;font-size:1em;box-shadow:inset 0 .15em .15em #ffffff50,0 .22em 0 #1f548a}
+.xwsm:active,.xwbk:active{transform:translateY(.15em)}
+.xwkeys{display:grid;grid-template-columns:repeat(9,1fr);gap:.5em}
+.xwk{aspect-ratio:1;border-radius:22%;background:linear-gradient(150deg,#ffa544,#ee7f1c);color:#4a2306;font-weight:800;font-size:1.9em;line-height:1;padding:0;font-family:inherit;box-shadow:inset 0 4px 3px #ffffff70,inset 0 -6px 6px #a8480a66,0 5px 0 #b85a10,0 9px 10px #0007;touch-action:manipulation}
+.xwk:active{transform:translateY(4px);box-shadow:inset 0 4px 3px #ffffff70,0 1px 0 #b85a10}
+.xwk.bk{background:linear-gradient(150deg,#4a4f5c,#2e323c);color:#f6efdc;box-shadow:inset 0 4px 3px #ffffff30,0 5px 0 #1d2027}.xwk.bk span{display:block;width:.8em;height:.8em;margin:auto;border-left:.16em solid #f6efdc;border-bottom:.16em solid #f6efdc;transform:rotate(45deg) scale(.7)}
+.xwlist{max-width:46em;margin:0 auto;display:flex;flex-direction:column;gap:1.1em}
+.xwintro{font-size:1.1em;font-weight:600;line-height:1.4;color:#d9e4f5}
+.xwseas{font-size:1.25em;font-weight:800;color:#ffa23f;margin-bottom:.4em}
+.xwpair{display:grid;grid-template-columns:1fr 1fr;gap:.9em}
+.xwcard{text-align:left;font-family:inherit;border-radius:1.3em;padding:1em 1.1em;color:#4a2306;background:linear-gradient(150deg,#f5e8cd,#e2cfa6);box-shadow:inset 0 .2em .2em #ffffffb0,inset 0 -.35em .35em #a98b5a66,0 .35em 0 #b79d6f,0 .6em .7em #0007}
+.xwcard b{display:block;font-size:1.4em;font-weight:800;line-height:1.1}.xwcard span{display:block;font-size:1em;font-weight:700;margin-top:.25em}
+.xwcard .xwbar{height:.6em;border-radius:.4em;background:#00000022;margin-top:.5em;overflow:hidden}.xwcard .xwbar i{display:block;height:100%;background:#ee7f1c;border-radius:.4em}
+.xwcard.done{background:linear-gradient(150deg,#86d3b0,#58b48e);color:#0f3d2b;box-shadow:inset 0 .2em .2em #ffffff80,0 .35em 0 #3c8c6b,0 .6em .7em #0007}.xwcard.done .xwbar i{background:#fff}
+.xwcard.lk{background:linear-gradient(150deg,#34527c,#2a446b);color:#b9c9e2;box-shadow:inset 0 .2em .2em #ffffff20,0 .35em 0 #1a3050}
+.xwhunt{background:#1d3557;color:#f6efdc;border-radius:1em;padding:.8em 1.1em;font-size:1.05em;font-weight:700;line-height:1.35;margin-bottom:1em}.xwhunt b{color:#ffb04d}
 /* Logic Court */
 .modebtn.logic{background:#856318;box-shadow:0 .4em 0 #5E460F}
 #logic{background:var(--cream)}
@@ -733,6 +786,10 @@ body.pt .rankladder{position:static;width:min(34em,92%);box-sizing:border-box}
   <div class="rainbow"></div>
   <div id="lcMain"></div>
 </section>
+<section id="xword" class="view">
+  <div class="xwtop" id="xwTop"></div>
+  <div id="xwMain"></div>
+</section>
 <section id="library" class="view">
   <div class="home-top">
     <div><h1>📚 <span>Library</span></h1><div class="sub">Passages you have read. Pick one and read it like a book.</div></div>
@@ -1105,7 +1162,8 @@ window.addEventListener('offline', () => { try { updSync(); } catch(e){} });
     refresh();
   }, onErr);
   db.collection('milestones').onSnapshot(s => {
-    milestones = {}; s.docs.forEach(d => milestones[d.id] = d.data()); if (!s.metadata.fromCache){ ready.m = true; setTimeout(checkCeremonies, 800); }
+    milestones = {}; s.docs.forEach(d => milestones[d.id] = d.data()); if (!s.metadata.fromCache){ ready.m = true; setTimeout(checkCeremonies, 800); setTimeout(xwFlush, 500); }
+    try { refresh(); if ($('xword').classList.contains('on')) xwRender(); } catch(e){}
   }, () => {});
   try { lcListen(); } catch(e){}
   db.collection('sentlab').onSnapshot(s => { sentlab = {}; s.docs.forEach(d => sentlab[d.id] = d.data()); }, () => {});
@@ -1175,6 +1233,7 @@ function seasonLeague(s){ const p = gameAll().find(x => seasonOf(x) === s && x.l
 function career(){
   const ss = seasonList(); let pts = 0, titles = 0;
   ss.forEach(s => { const st = seasonStats(s); pts += st.pts; if (st.done) titles++; });
+  try { pts += xwCareerPts(); } catch(e){}
   let r = 0; RANKS.forEach((x, i) => { if (pts >= x[1]) r = i; });
   try { RANKS.forEach((x, i) => { if (i > r && i < RANKS.length - 1 && msSeen(i === 1 ? 'rank-1' : 'rank-' + x[0])) r = i; }); } catch(e){}
   let rank = RANKS[r], next = RANKS[r + 1], stars = 0;
@@ -1278,8 +1337,9 @@ function renderHome(){
     mrow.appendChild(el('button',{class:'modebtn lib', onclick: openLibrary},
       el('div',{class:'mem'},'📚'), el('div',null, el('div',{class:'mbig'},'Library'), el('div',{class:'msmall'},'Read your passages like a book · ' + libraryList().length + (libraryList().length === 1 ? ' book' : ' books')))));
     try { wrap.appendChild(lcBtnHome()); } catch(e){ try { logErr('lcbtn', e); } catch(_){} }
+    try { wrap.appendChild(xwBtnHome()); } catch(e){ try { logErr('xwbtn', e); } catch(_){} }
     const row = el('div',{class:'homerow'}); row.appendChild(wrap);
-    try { const lad = el('div',{class:'rankladder'}, el('div',{class:'rlhead'}, 'MY PLAYER RANK'), el('div',{class:'rlsub'}, 'Career points from Game')), steps = el('div',{class:'rlsteps'}); lad.appendChild(steps);
+    try { const lad = el('div',{class:'rankladder'}, el('div',{class:'rlhead'}, 'MY PLAYER RANK'), el('div',{class:'rlsub'}, 'Career points from Game + Crossover-Word')), steps = el('div',{class:'rlsteps'}); lad.appendChild(steps);
       const lo = Math.max(0, cr.rankIdx - 2), hi = Math.min(RANKS.length - 1, cr.rankIdx + 3), top = RANKS.length - 1;
       const show = RANKS.map((R, i) => i);
       show.slice().reverse().forEach((i, k, arr) => { const R0 = RANKS[i], R = i === cr.rankIdx ? cr.rank : R0, nx = i === cr.rankIdx ? cr.next : RANKS[i + 1];
@@ -2021,6 +2081,7 @@ function renderLibrary(){
   });
 }
 function openReader(pid){
+  XW_BACK = false; $('rdBack').textContent = '← Library'; $('rdWords').style.display = ''; $('rdMain').style.gridTemplateColumns = ''; $('rdGloss').style.display = '';
   const p = passages.concat(drafts).find(x => x.id === pid); if (!p) return;
   show('reader');
   $('rdTitle').textContent = '📖 ' + p.title;
@@ -2064,7 +2125,7 @@ function applyWordsToggle(){
   $('rdWords').textContent = showWords ? '📒 Hide words' : '📒 Show words';
 }
 $('rdWords').addEventListener('click', () => { showWords = !showWords; try { localStorage.setItem('rs-showwords', showWords ? '1' : '0'); } catch(e){} applyWordsToggle(); });
-$('rdBack').addEventListener('click', openLibrary);
+$('rdBack').addEventListener('click', () => { if (XW_BACK){ XW_BACK = false; show('xword'); xwRender(); } else openLibrary(); });
 $('libClose').addEventListener('click', () => { homeMode = 'start'; show('home'); renderHome(); });
 
 async function save(){
@@ -3320,6 +3381,140 @@ function lcBuildSet(st, mode){
   const nx = lcNextGet(st);
   nx.slice(0, 5 - items.length).forEach(it => items.push(it));
   return items;
+}
+
+/* ============ CROSSOVER-WORD (2026-12-28, Ed) ============
+   Two boards per finished season (Game words, Practice words). +1 per word, +5 per finished board, career points only.
+   Hint 1 = first letter, hint 2 = easier clue + similar word, "Open passage" also counts as help. A word solved with no help is a Swish.
+   Progress is one document per board: milestones/xword-S1-G {words: {WORD: {s: solvedAt, h: hints, p: passage opened, w: wrong tries}}} */
+let XWB = {}, XW = null, XW_BACK = false, xwBusy = false;
+const XW_LS = 'rs-xword', XW_WORD = 1, XW_BOARD = 5;
+fetch('xword.json', {cache:'no-store'}).then(r => r.ok ? r.json() : {}).then(j => { XWB = j || {}; Object.values(XWB).forEach(b => b.words.forEach((w, i) => { w.i = i; w.cells = [...w.w].map((_, k) => w.d === 'A' ? [w.x + k, w.y] : [w.x, w.y + k]); })); refresh(); }).catch(() => {});
+function xwLocal(){ try { return JSON.parse(localStorage.getItem(XW_LS) || '{}') || {}; } catch(e){ return XW_MEM; } }
+let XW_MEM = {};
+function xwLocalSet(o){ XW_MEM = o; try { localStorage.setItem(XW_LS, JSON.stringify(o)); } catch(e){} }
+function xwMerge(a, b){ const o = {}; [a || {}, b || {}].forEach(m => Object.keys(m).forEach(k => { const x = o[k] || {}, y = m[k] || {}; const s = x.s && y.s ? (x.s < y.s ? x.s : y.s) : x.s || y.s; const n = {h: Math.max(x.h || 0, y.h || 0), p: Math.max(x.p || 0, y.p || 0), w: Math.max(x.w || 0, y.w || 0)}; if (s) n.s = s; o[k] = n; })); return o; }
+function xwServer(id){ const d = milestones['xword-' + id]; return (d && d.words) || {}; }
+function xwWords(id){ return xwMerge(xwServer(id), xwLocal()[id]); }
+function xwCount(id){ const b = XWB[id], m = xwWords(id); return b ? b.words.filter(w => m[w.w] && m[w.w].s).length : 0; }
+function xwPts(id){ const n = xwCount(id); return n * XW_WORD + (XWB[id] && n === XWB[id].words.length ? XW_BOARD : 0); }
+function xwCareerPts(){ return Object.keys(XWB).reduce((s, id) => s + xwPts(id), 0); }
+function xwOpen(id){ const b = XWB[id]; return !!b && seasonStats(b.season).done; }
+function xwSame(a, b){ const f = o => JSON.stringify(Object.keys(o).sort().map(k => [k, o[k].s || '', o[k].h || 0, o[k].p || 0, o[k].w || 0])); return f(a) === f(b); }
+async function xwFlush(){
+  if (!db || !ready.m || xwBusy) return; xwBusy = true;
+  try { for (const id of Object.keys(xwLocal())){ const m = xwWords(id); if (xwSame(m, xwMerge(xwServer(id), {}))) continue;
+    const doc = {at: new Date().toISOString(), kind: 'xword', words: m};
+    await Promise.race([db.doc('milestones/xword-' + id).set(doc), new Promise((_, rj) => setTimeout(() => rj(new Error('unavailable')), 12000))]); milestones['xword-' + id] = doc; } }
+  catch(e){ try { logErr('xword', e); } catch(_){} } finally { xwBusy = false; }
+}
+setInterval(xwFlush, 30000);
+function xwSet(id, word, patch){ const L = xwLocal(), b = L[id] = L[id] || {}; b[word] = Object.assign({}, xwWords(id)[word], patch); xwLocalSet(L); xwFlush(); }
+
+function xwIco(){ return el('div',{class:'xwico'}, ['n','','n','g','g','g','n','','n'].map(c => el('i',{class:c}))); }
+function xwBtnHome(){
+  const ids = Object.keys(XWB), op = ids.filter(xwOpen), tot = op.reduce((n, id) => n + XWB[id].words.length, 0), got = op.reduce((n, id) => n + xwCount(id), 0);
+  return el('button',{class:'modebtn xwb', onclick: () => { XW = null; show('xword'); xwRender(); }},
+    el('div',{class:'mem'}, xwIco()),
+    el('div',{class:'mtext'}, el('div',{class:'mbig'},'Crossover-Word'),
+      el('div',{class:'mstat'}, op.length ? op.length + ' boards open · ' + got + ' / ' + tot + ' words' : 'Finish a season to open 2 boards'),
+      op.length ? el('div',{class:'mbar'}, el('i',{style:'width:' + (tot ? Math.round(got / tot * 100) : 0) + '%'})) : null,
+      el('div',{class:'msmall'}, 'Season words in a crossword · +1 a word, +5 a board')));
+}
+function xwRender(){ if (XW && XWB[XW.id] && xwOpen(XW.id)) xwPlay(); else xwHome(); }
+function xwHome(){
+  XW = null; $('xword').classList.remove('wide');
+  const t = $('xwTop'), m = $('xwMain'); t.innerHTML = ''; m.innerHTML = '';
+  t.appendChild(el('button',{class:'xwbk', onclick: () => { homeMode = 'start'; show('home'); renderHome(); setTimeout(checkCeremonies, 400); }}, '← Home'));
+  t.appendChild(el('h1',null,'CROSSOVER', el('b',null,'-WORD')));
+  t.appendChild(el('div',{class:'xwpts'}, xwCareerPts() + ' pts', el('small',null,'career bonus')));
+  const w = el('div',{class:'xwlist'});
+  w.appendChild(el('div',{class:'xwintro'}, 'Read the clue, remember the word, and spell it. Every season you finish opens two boards!'));
+  const ss = [...new Set(Object.values(XWB).map(b => b.season))].sort((a, b) => a - b);
+  ss.forEach(s => { const ok = seasonStats(s).done, pair = el('div',{class:'xwpair'});
+    [['G','Game Board'],['P','Practice Board']].forEach(([k, nm]) => { const id = 'S' + s + '-' + k, b = XWB[id]; if (!b) return; const n = xwCount(id), T = b.words.length;
+      pair.appendChild(el('button',{class:'xwcard' + (!ok ? ' lk' : n === T ? ' done' : ''), onclick: () => { if (!ok){ toast('🔒 Finish Season ' + s + ' to open this board!', 2600); return; } XW = {id, sel: null, typed: []}; xwRender(); }},
+        el('b',null, nm), el('span',null, !ok ? 'Opens after Season ' + s : n === T ? 'Complete! +' + xwPts(id) + ' pts' : n ? n + ' / ' + T + ' words' : T + ' words · NEW'), ok ? el('div',{class:'xwbar'}, el('i',{style:'width:' + Math.round(n / T * 100) + '%'})) : null)); });
+    w.appendChild(el('div',null, el('div',{class:'xwseas'}, 'Season ' + s + (ok ? '' : ' (locked)')), pair)); });
+  m.appendChild(w);
+}
+function xwMap(b){ const c = {}; b.words.forEach(w => w.cells.forEach(([x, y], k) => (c[x + ',' + y] = c[x + ',' + y] || []).push([w.i, k]))); return c; }
+/* letter that is already on the board: a solved word, or the first letter from hint 1 */
+function xwLetter(b, cm, st, x, y){ for (const [i, k] of cm[x + ',' + y] || []){ const w = b.words[i], q = st[w.w]; if (q && (q.s || (q.h >= 1 && k === 0))) return w.w[k]; } return ''; }
+function xwSlots(b, cm, st, w){ return w.cells.map(([x, y], k) => ({k, fix: xwLetter(b, cm, st, x, y)})); }
+function xwNext(b, cm, st, not){ const left = b.words.filter(w => !(st[w.w] && st[w.w].s) && w.i !== not); return left.find(w => xwSlots(b, cm, st, w).some(q => q.fix)) || left[0] || null; }
+function xwPlay(keep){
+  const id = XW.id, b = XWB[id], st = xwWords(id), cm = xwMap(b), main = $('xwMain'), t = $('xwTop');
+  if (XW.sel == null){ const n = xwNext(b, cm, st, -1); XW.sel = n ? n.i : 0; }
+  const cur = b.words[XW.sel], q = st[cur.w] || {}, free = q.s ? [] : xwSlots(b, cm, st, cur).filter(z => !z.fix); if (XW.typed.length > free.length) XW.typed = [];
+  t.innerHTML = '';
+  t.appendChild(el('button',{class:'xwbk', onclick: () => { XW = null; xwRender(); }}, '← Boards'));
+  t.appendChild(el('h1',null,'CROSSOVER', el('b',null,'-WORD'), el('small',null,'Season ' + b.season + ' · ' + (b.pool === 'game' ? 'Game Board' : 'Practice Board'))));
+  t.appendChild(el('div',{class:'xwpts'}, xwPts(id) + ' pts', el('small',null, xwCount(id) + ' / ' + b.words.length + ' words')));
+  const top = main.scrollTop; main.innerHTML = '';
+  main.appendChild(el('div',{class:'xwdots',style:'padding:0 0 .5em'}, b.words.map(w => { const z = st[w.w]; return el('i',{class: z && z.s ? (z.h || z.p ? 'on' : 'sw') : ''}); })));
+  const W = main.clientWidth - 40, Hh = main.clientHeight, wide = main.clientWidth > Hh * 1.15; $('xword').classList.toggle('wide', wide);
+  const s = Math.max(22, Math.min(72, Math.floor(Math.min(((wide ? W * 0.52 : W) - (b.cols - 1) * 4) / b.cols, (Hh * (wide ? 0.88 : 0.53) - (b.rows - 1) * 4) / b.rows))));
+  const g = el('div',{class:'xwgrid', id:'xwGrid', style:'--s:' + s + 'px;grid-template-columns:repeat(' + b.cols + ',' + s + 'px)'});
+  const nk = free[XW.typed.length] ? free[XW.typed.length].k : -1;
+  for (let y = 0; y < b.rows; y++) for (let x = 0; x < b.cols; x++){
+    const a = cm[x + ',' + y]; if (!a){ g.appendChild(el('div',{class:'xwc'})); continue; }
+    const fix = xwLetter(b, cm, st, x, y), me = a.find(z => z[0] === cur.i); let ch = fix, cls = 'xwc o' + (fix ? ' ok' : '') + (me ? ' sel' : '');
+    if (me && !fix){ const n = free.findIndex(z => z.k === me[1]); if (n > -1 && XW.typed[n]) ch = XW.typed[n]; if (me[1] === nk) cls += ' cur'; }
+    const num = b.words.find(w => w.x === x && w.y === y);
+    g.appendChild(el('div',{class: cls, 'data-k': x + ',' + y, onclick: () => { const o = a.map(z => z[0]); XW.sel = o.length > 1 ? (o.includes(XW.sel) ? o.find(z => z !== XW.sel) : (o.find(z => !(st[b.words[z].w] && st[b.words[z].w].s)) ?? o[0])) : o[0]; XW.typed = []; xwPlay(); }}, num ? el('sup',null, String(num.n)) : null, ch || null));
+  }
+  const stage = el('div',{class:'xwstage'}, xwDeco(b.cols * (s + 4)), g);
+  const c = el('div',{class:'xwclue'});
+  c.appendChild(el('div',{class:'hd'}, el('span',null, cur.n + ' ' + (cur.d === 'A' ? 'Across →' : 'Down ↓') + ' · ' + cur.w.length + ' letters'), el('span',null, cur.short)));
+  c.appendChild(el('div',{class:'tx'}, cur.clue));
+  const keys = el('div',{class:'xwkeys'});
+  if (q.s){ c.appendChild(el('div',{class:'hn'}, el('b',null, cur.w), ' · ' + cur.ko)); c.appendChild(el('div',{class:'hn'}, cur.sim)); }
+  else if (q.h >= 2){ c.appendChild(el('div',{class:'hn'}, el('b',null,'Easier: '), cur.easy)); c.appendChild(el('div',{class:'hn'}, el('b',null, cur.sim.split(':')[0] + ': '), cur.sim.slice(cur.sim.indexOf(':') + 1).trim())); }
+  const row = el('div',{class:'xwrow'}, el('button',{class:'xwsm', onclick: () => lcSpeak((q.s ? cur.w.toLowerCase() + '. ' : '') + (cur.clue + (q.h >= 2 && !q.s ? ' ' + cur.easy : '')).replace(/_+/g, q.s ? cur.w.toLowerCase() : 'blank'))}, '🔊 Read to me'));
+  if (!q.s){
+    const first = xwSlots(b, cm, st, cur)[0].fix, one = !q.h && !first;
+    if (!(q.h >= 2)) row.appendChild(el('button',{class:'xwsm', onclick: () => { xwSet(id, cur.w, {h: one ? 1 : 2}); XW.typed = []; xwPlay(); }}, one ? '💡 Hint 1: first letter' : '💡 Hint 2: easier clue'));
+    row.appendChild(el('button',{class:'xwsm', onclick: () => xwPeek(cur)}, '📖 Open passage'));
+    'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach(ch => keys.appendChild(el('button',{class:'xwk', onclick: () => xwType(ch)}, ch)));
+    keys.appendChild(el('button',{class:'xwk bk', 'aria-label':'Delete', onclick: xwDel}, el('span')));
+  } else { const nx = xwNext(b, cm, st, cur.i); if (nx) row.appendChild(el('button',{class:'xwsm', onclick: () => { XW.sel = nx.i; XW.typed = []; xwPlay(); }}, 'Next word →')); }
+  c.appendChild(row);
+  main.appendChild(el('div',{class:'xwplay'}, stage, el('div',{class:'xwside'}, c, keys)));
+  main.scrollTop = top;
+}
+function xwDel(){ if (!XW || XW.wait) return; XW.typed.pop(); xwPlay(); }
+function xwType(ch){
+  if (!XW || XW.wait) return; const id = XW.id, b = XWB[id], cur = b.words[XW.sel]; let st = xwWords(id); const cm = xwMap(b); if (st[cur.w] && st[cur.w].s) return;
+  const free = xwSlots(b, cm, st, cur).filter(z => !z.fix); if (XW.typed.length < free.length) XW.typed.push(ch); xwPlay();
+  if (XW.typed.length < free.length) return;
+  const me = XW;
+  if (free.every((z, n) => XW.typed[n] === cur.w[z.k])){
+    const z = st[cur.w] || {}, clean = !z.h && !z.p; xwSet(id, cur.w, {s: new Date().toISOString()}); XW.typed = []; xwPlay();
+    toast(clean ? 'SWISH! +' + XW_WORD : 'Good! +' + XW_WORD, 1300);
+    cur.cells.forEach(([x, y]) => { const e = document.querySelector('#xwGrid [data-k="' + x + ',' + y + '"]'); if (e) e.classList.add('xwpop'); });
+    if (xwCount(id) === b.words.length) setTimeout(() => ceremony([el('div',{class:'cbig'},'🏀'), el('div',{class:'ctitle'},'BOARD COMPLETE!'), el('div',{class:'csub'},'Season ' + b.season + ' ' + (b.pool === 'game' ? 'Game' : 'Practice') + ' Board · ' + b.words.length + ' words · +' + xwPts(id) + ' career PTS'), el('div',{class:'cnext'}, 'Swishes with no help: ' + b.words.filter(w => { const v = xwWords(id)[w.w]; return !v.h && !v.p; }).length + ' of ' + b.words.length)]), 900);
+    else setTimeout(() => { if (XW !== me || XW.sel !== cur.i || !$('xword').classList.contains('on')) return; const nx = xwNext(b, cm, xwWords(id), cur.i); if (nx){ XW.sel = nx.i; XW.typed = []; xwPlay(); } }, 1700);
+  } else {
+    const n = ((st[cur.w] || {}).w || 0) + 1; xwSet(id, cur.w, {w: n}); me.wait = true; const g = $('xwGrid'); if (g) g.classList.add('xwshake');
+    setTimeout(() => { me.wait = false; if (XW !== me) return; XW.typed = []; if ($('xword').classList.contains('on')) xwPlay(); if (n === 2) toast('Try a hint, or open the passage!', 2200); }, 420);
+  }
+}
+/* look the word up in the passage: no word list and no highlights, so it still has to be found */
+function xwPeek(w){
+  xwSet(XW.id, w.w, {p: 1}); XW.typed = [];
+  openReader(w.pid); if (!$('reader').classList.contains('on')){ toast('This passage is not ready yet.'); return; }
+  XW_BACK = true; $('rdBack').textContent = '← Back to the board'; $('rdWords').style.display = 'none'; $('rdMain').classList.add('nowords'); $('rdGloss').innerHTML = ''; $('rdGloss').style.display = 'none'; $('rdMain').style.gridTemplateColumns = 'minmax(0,1fr)';
+  const t = $('rdText'); t.querySelectorAll('.nutshell').forEach(e => e.remove()); t.querySelectorAll('.gw').forEach(e => e.classList.remove('gw'));
+  t.insertBefore(el('div',{class:'xwhunt'}, el('b',null,'Find this word (' + w.w.length + ' letters): '), w.clue), t.firstChild); t.scrollTop = 0;
+}
+document.addEventListener('keydown', e => { if (!XW || !$('xword').classList.contains('on') || ceremonyOpen || e.ctrlKey || e.metaKey || e.altKey) return; if (/^[a-zA-Z]$/.test(e.key)) xwType(e.key.toUpperCase()); else if (e.key === 'Backspace'){ e.preventDefault(); xwDel(); } });
+window.addEventListener('resize', () => { if (XW && $('xword').classList.contains('on')) xwPlay(); });
+function xwDeco(w){
+  const S4 = 'M20 3c2 9 5 13 15 15-10 3-13 7-15 19-2-12-5-16-15-19 10-2 13-6 15-15z', S5 = 'M20 4l4.6 10 10.9 1.2-8.1 7.4 2.3 10.8L20 28l-9.7 5.4 2.3-10.8-8.1-7.4L15.4 14z', D = 'M20 6a14 14 0 1 0 .1 0z', d = el('div',{class:'xwdeco'});
+  const it = [[S5,'#f2c94c',3,9,.055],[D,'#e96a7a',5,17,.026],[D,'#57b98a',99,24,.024],[S4,'#f6c445',99,6,.05],[D,'#f2c94c',1,38,.02],[S4,'#4aa3c9',1,57,.05],[S5,'#f2c94c',99,52,.045],[D,'#e96a7a',98,64,.022],[S4,'#4aa3c9',99,82,.035],[S4,'#e96a7a',98,95,.05],[S5,'#f2c94c',2,96,.05],[D,'#57b98a',6,103,.022]];
+  d.innerHTML = it.map(([p, c, x, y, k], i) => { const z = Math.max(10, Math.round(w * k)); return '<svg width="' + z + '" height="' + z + '" viewBox="0 0 40 40" style="left:' + x + '%;top:' + y * .95 + '%;transform:translate(-50%,-50%) rotate(' + (i * 37 % 40 - 20) + 'deg)"><path d="' + p + '" fill="' + c + '" stroke="' + c + '" stroke-width="3" stroke-linejoin="round"/></svg>'; }).join('');
+  return d;
 }
 
 /* ---- Logic Court UI ---- */
