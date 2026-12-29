@@ -842,5 +842,441 @@
    "다리 길이도 자료마다 약 90m·300m로 달라 long bridge로만 표현함",
    "아이디어를 낸 사람의 이름은 확인하지 못해 Someone으로 표기함"
   ]
+ },
+ {
+  "id": "S6-G1-05",
+  "title": "The Web of Life",
+  "short": "Web of Life",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-29",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-29)",
+  "paragraphs": [
+   [
+    "Under the cold sea, there is a forest made of giant seaweed called kelp.",
+    "Fish hide in it, sea urchins chew on it, and sea otters float above it.",
+    "All these living things, and the water and sunlight around them, make an ecosystem."
+   ],
+   [
+    "Everything in an ecosystem has a job.",
+    "Kelp uses sunlight to make its own food, so it is called a producer.",
+    "Animals cannot do that, so they must eat other living things.",
+    "They are called consumers.",
+    "Urchins eat kelp, and otters eat urchins.",
+    "When something dies, tiny decomposers break it down.",
+    "This puts nutrients back into the water, and the kelp uses them to grow."
+   ],
+   [
+    "If you draw lines to show who eats whom, the lines cross like a spider's web.",
+    "This is called a food web.",
+    "What happens when one line breaks?"
+   ],
+   [
+    "Long ago, people hunted sea otters for their thick fur, and the otters almost disappeared.",
+    "With few otters to eat them, the number of urchins grew and grew.",
+    "The hungry urchins ate the kelp until the forest was gone in many places.",
+    "Then the fish lost their home, too.",
+    "People had only hunted otters, but the whole ecosystem changed."
+   ],
+   [
+    "Later, people made rules to protect the otters.",
+    "In some places, the otters came back and ate the urchins, and the kelp grew again.",
+    "People are part of the web of life, too.",
+    "When we take care of one living thing, we may be helping many others."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Sea urchins are the most dangerous animals living in the cold sea.",
+     "Kelp forests grow best when no animals live in or near them.",
+     "Living things are connected, so a change to one can change many others.",
+     "People should keep sea otters at home."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage uses the kelp forest to show that living things are connected like a web."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Why is kelp called a producer?",
+    "choices": [
+     "It uses sunlight to make its own food.",
+     "It eats many small sea urchins.",
+     "It breaks down things that died long ago.",
+     "It gives thick fur to the otters."
+    ],
+    "answer": 0,
+    "evidence": [
+     5
+    ],
+    "explain": "Paragraph 2 says kelp makes its own food with sunlight, so it is a producer."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "What happened right after the number of otters went down?",
+    "choices": [
+     "The kelp forest grew bigger.",
+     "The number of urchins went up.",
+     "People made rules to protect fish.",
+     "The fish lost their home in the kelp."
+    ],
+    "answer": 1,
+    "evidence": [
+     15
+    ],
+    "explain": "With few otters to eat them, the urchins grew in number. After that, the kelp was eaten and the fish lost their home."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "What would most likely happen if all the decomposers were gone?",
+    "choices": [
+     "The otters would grow thicker fur.",
+     "The urchins would make their own food.",
+     "The sun would stop shining on the sea.",
+     "The kelp would get fewer nutrients."
+    ],
+    "answer": 3,
+    "evidence": [
+     9,
+     10
+    ],
+    "explain": "Decomposers put nutrients back into the water. Without them, the kelp would get fewer nutrients."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"protect\" in paragraph 5?",
+    "choices": [
+     "hunt for food",
+     "keep safe",
+     "count again",
+     "paint blue"
+    ],
+    "answer": 1,
+    "evidence": [
+     19
+    ],
+    "explain": "To protect something is to keep it safe.",
+    "target": [
+     "protect"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ecosystem",
+    "forms": [
+     "ecosystem"
+    ],
+    "pos": "noun",
+    "en": "All the living things in a place, and the things around them.",
+    "ko": "생태계"
+   },
+   {
+    "word": "producer",
+    "forms": [
+     "producer"
+    ],
+    "pos": "noun",
+    "en": "A living thing that makes its own food.",
+    "ko": "생산자"
+   },
+   {
+    "word": "consumer",
+    "forms": [
+     "consumers"
+    ],
+    "pos": "noun",
+    "en": "A living thing that eats other living things.",
+    "ko": "소비자"
+   },
+   {
+    "word": "decomposer",
+    "forms": [
+     "decomposers"
+    ],
+    "pos": "noun",
+    "en": "A tiny living thing that breaks down dead things.",
+    "ko": "분해자"
+   },
+   {
+    "word": "food web",
+    "forms": [
+     "food web"
+    ],
+    "pos": "phrase",
+    "en": "A picture of who eats whom.",
+    "ko": "먹이 그물"
+   },
+   {
+    "word": "sea urchin",
+    "forms": [
+     "sea urchins",
+     "Urchins",
+     "urchins"
+    ],
+    "pos": "phrase",
+    "en": "A small, round sea animal with spines.",
+    "ko": "성게"
+   },
+   {
+    "word": "nutrient",
+    "forms": [
+     "nutrients"
+    ],
+    "pos": "noun",
+    "en": "Something that living things need to grow.",
+    "ko": "영양분"
+   }
+  ],
+  "summary": "In a kelp forest, producers, consumers, and decomposers are connected in a food web. When people hunted sea otters, urchins grew in number and ate the kelp, so fish lost their home. When otters were protected, the kelp grew again in some places. A change to one living thing can change many others.",
+  "factNotes": [
+   "해달은 성게를 먹어 켈프 숲을 지킴 (미국 어류야생동물국, NSF)",
+   "모피 사냥으로 해달이 줄자 성게가 늘고 켈프 숲이 무너지며 물고기도 줄어듦 (PBS)",
+   "해달이 있어도 성게가 늘어난 곳이 있어(NSF, 몬터레이 2014년 이후) 회복은 in some places로 한정함",
+   "켈프는 식물이 아니라 갈조류이므로 plant로 쓰지 않고 giant seaweed로 표현함",
+   "시즌 1 G1-03 Sea Otters 지문과 이어짐"
+  ]
+ },
+ {
+  "id": "S6-G1-06",
+  "title": "The Oil That Turned Solid",
+  "short": "Trans Fat",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-29",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-29)",
+  "paragraphs": [
+   [
+    "Mina and her mom were choosing cookies at the store.",
+    "Mom turned one box around and read the tiny words on the back.",
+    "\"I am looking for trans fat,\" she said."
+   ],
+   [
+    "Your body needs some fat, but not all fats are the same.",
+    "Oil from plants is usually liquid, so you can pour it.",
+    "More than 100 years ago, people learned to add a gas called hydrogen to the oil.",
+    "The hydrogen changed the oil, and it became solid like butter.",
+    "This made a new kind of fat called trans fat.",
+    "Food companies liked the solid oil because it was cheap and stayed fresh for a long time.",
+    "They used it in cookies, pies, and fried foods."
+   ],
+   [
+    "Later, scientists found a problem.",
+    "Trans fat raises \"bad\" cholesterol, a soft, waxy material in your blood.",
+    "Too much of it can build up inside your blood vessels, so blood cannot flow well.",
+    "That is hard on your heart.",
+    "Now many countries limit trans fat, and foods have much less of it than before."
+   ],
+   [
+    "You can make smart choices, too.",
+    "First, read the label.",
+    "If you see \"partially hydrogenated oil,\" the food has some trans fat, even if the label says zero.",
+    "Second, eat fried snacks and packaged cookies only sometimes.",
+    "Third, pick foods like nuts, fish, and fruit more often."
+   ],
+   [
+    "\"Can I still have a cookie?\" asked Mina.",
+    "\"Of course,\" said Mom.",
+    "\"One cookie is not a problem, because what we eat most days matters more.\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Trans fat is not good for your heart, but you can make smart food choices.",
+     "All fats are bad, so people should never eat any kind of fat.",
+     "Cookies were first made more than 100 years ago by scientists in a store.",
+     "Butter and oil are the same thing."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains what trans fat is, why it is a problem, and how to choose food wisely."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did people add to oil to make it solid?",
+    "choices": [
+     "Sugar",
+     "Butter",
+     "Cold water",
+     "Hydrogen"
+    ],
+    "answer": 3,
+    "evidence": [
+     6,
+     7
+    ],
+    "explain": "Paragraph 2 says people added a gas called hydrogen."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "Which comes FIRST when a person eats too much trans fat?",
+    "choices": [
+     "Blood cannot flow well.",
+     "The heart has a hard time.",
+     "\"Bad\" cholesterol goes up.",
+     "Material builds up in the blood vessels."
+    ],
+    "answer": 2,
+    "evidence": [
+     12,
+     13
+    ],
+    "explain": "First, \"bad\" cholesterol goes up. Then it builds up in the blood vessels, blood cannot flow well, and the heart has a hard time."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "A label says \"trans fat: 0\" and also lists \"partially hydrogenated oil.\" What should you think?",
+    "choices": [
+     "The food has no fat at all.",
+     "The food may have a little trans fat.",
+     "The food is made only of fruit and nuts.",
+     "The food will taste like fish."
+    ],
+    "answer": 1,
+    "evidence": [
+     18
+    ],
+    "explain": "Those words mean there is some trans fat, even if the label says zero."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"limit\" in paragraph 3?",
+    "choices": [
+     "allow only a little of",
+     "add a lot more sugar to",
+     "learn to cook with",
+     "give away for free"
+    ],
+    "answer": 0,
+    "evidence": [
+     15
+    ],
+    "explain": "To limit something is to allow only a little of it.",
+    "target": [
+     "limit"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "solid",
+    "forms": [
+     "solid"
+    ],
+    "pos": "adjective",
+    "en": "Hard, not like water.",
+    "ko": "고체의"
+   },
+   {
+    "word": "liquid",
+    "forms": [
+     "liquid"
+    ],
+    "pos": "adjective",
+    "en": "Something you can pour, like water.",
+    "ko": "액체의"
+   },
+   {
+    "word": "hydrogen",
+    "forms": [
+     "hydrogen"
+    ],
+    "pos": "noun",
+    "en": "A very light gas.",
+    "ko": "수소"
+   },
+   {
+    "word": "trans fat",
+    "forms": [
+     "trans fat",
+     "Trans fat"
+    ],
+    "pos": "phrase",
+    "en": "A fat made when oil is changed into a solid.",
+    "ko": "트랜스지방"
+   },
+   {
+    "word": "cholesterol",
+    "forms": [
+     "cholesterol"
+    ],
+    "pos": "noun",
+    "en": "A soft, waxy material in your blood.",
+    "ko": "콜레스테롤"
+   },
+   {
+    "word": "blood vessel",
+    "forms": [
+     "blood vessels"
+    ],
+    "pos": "phrase",
+    "en": "A small tube that carries blood.",
+    "ko": "혈관"
+   },
+   {
+    "word": "label",
+    "forms": [
+     "label"
+    ],
+    "pos": "noun",
+    "en": "The part of a package that tells you what is inside.",
+    "ko": "식품 표시"
+   },
+   {
+    "word": "partially hydrogenated oil",
+    "forms": [
+     "partially hydrogenated oil"
+    ],
+    "pos": "phrase",
+    "en": "Oil that is partly changed by adding hydrogen.",
+    "ko": "부분경화유"
+   }
+  ],
+  "summary": "People added hydrogen to liquid oil to make it solid, and this made trans fat. Trans fat raises \"bad\" cholesterol, which can build up in blood vessels and make the heart work harder. You can read labels, eat fried and packaged snacks only sometimes, and pick foods like nuts, fish, and fruit more often.",
+  "factNotes": [
+   "식물성 기름에 수소를 더해 굳히면서 트랜스지방이 생김 (WHO, Mayo Clinic)",
+   "19세기 말 수소 첨가법 발견 (하버드 보건대학원)",
+   "나쁜 콜레스테롤을 높이고 심장에 해로움 (Mayo Clinic). 죽음·병명은 쓰지 않음",
+   "0으로 적혀 있어도 부분경화유가 있으면 소량 들어 있음 (Mayo Clinic). 한국은 1회 섭취량당 0.2g 미만이면 0으로 표시 가능 (식약처 기준, 코메디닷컴 보도)",
+   "고기와 유제품에도 천연 트랜스지방이 조금 있으나 지문에서는 생략함",
+   "시즌 4 G3-05와 겹치는 정의는 짧게, 굳는 원리와 고르는 방법을 중심으로 씀",
+   "체중·살 이야기는 넣지 않고 쿠키를 나쁜 음식으로 단정하지 않음"
+  ]
  }
 ]
