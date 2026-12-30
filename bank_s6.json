@@ -37,7 +37,8 @@
    ],
    [
     "Osmosis can work the other way, too.",
-    "If you put a soft carrot in plain water, water moves into its cells.",
+    "Plain water has almost no salt, so if you put a soft carrot in it, the cells are the saltier side.",
+    "Water moves into the cells.",
     "After some time, the carrot can become firm again.",
     "Plant roots also use osmosis to take in water from the soil."
    ],
@@ -129,7 +130,7 @@
     ],
     "answer": 0,
     "evidence": [
-     19
+     20
     ],
     "explain": "Firm means hard, not soft.",
     "target": [
@@ -636,215 +637,6 @@
  },
  {
   "id": "S6-G1-04",
-  "title": "Fish Eye: A Window Under the Sea",
-  "short": "Fish Eye",
-  "topic": "other",
-  "level": 1,
-  "season": 6,
-  "league": "Rookie League",
-  "pool": "game",
-  "dateAdded": "2026-12-28",
-  "status": "approved",
-  "lexileEst": "약 600~700L (추정)",
-  "source": "Claude 작성 (S6 초안 2026-12-28)",
-  "paragraphs": [
-   [
-    "In Guam, there is a bay with clear, shallow water and many fish.",
-    "People who could swim or dive had fun watching the fish there.",
-    "But what about people who could not swim, like small children and some grandparents?"
-   ],
-   [
-    "Someone had a clever idea: let people walk down into the sea and stay dry!",
-    "In 1996, an underwater observatory called Fish Eye was built in the bay.",
-    "An observatory is a place for watching something closely.",
-    "Visitors walk on a long bridge over the water and then go down a spiral staircase.",
-    "About nine meters under the water, they look out through big windows.",
-    "The fish swim freely, and the people are the ones inside!"
-   ],
-   [
-    "Fish Eye is also a business.",
-    "A business gives people something they want, and people pay for it.",
-    "The people who pay are called customers.",
-    "The builders did not make the fish or the sea.",
-    "They made a new way to enjoy them, and customers buy a ticket for it.",
-    "Ticket money can pay the workers and keep the windows clean."
-   ],
-   [
-    "A good business also takes care of what makes it special.",
-    "If the sea got dirty, the fish would leave, and the customers would leave, too.",
-    "Today the bay is a marine preserve, a place where sea animals are protected."
-   ],
-   [
-    "A good idea often starts with two questions.",
-    "What do people want to do but cannot do yet?",
-    "How can I help them do it?"
-   ]
-  ],
-  "questions": [
-   {
-    "qid": "q1",
-    "type": "main",
-    "difficulty": 2,
-    "prompt": "What is the main idea of the passage?",
-    "choices": [
-     "Everyone who visits Guam must learn how to swim and dive.",
-     "A clever idea helped people see the sea in a new way and became a business.",
-     "Fish Eye keeps its fish inside big glass boxes on the beach for customers.",
-     "Businesses should build bridges in every bay in the world."
-    ],
-    "answer": 1,
-    "evidence": [],
-    "explain": "The passage tells how the idea of an underwater place helped people and became a business."
-   },
-   {
-    "qid": "q2",
-    "type": "fact",
-    "difficulty": 1,
-    "prompt": "How do visitors get down to the big windows?",
-    "choices": [
-     "They ride a small boat.",
-     "They dive from the bridge into deep water.",
-     "They go down a spiral staircase.",
-     "They swim with a teacher."
-    ],
-    "answer": 2,
-    "evidence": [
-     7
-    ],
-    "explain": "Paragraph 2 says visitors walk on a bridge and then go down a spiral staircase."
-   },
-   {
-    "qid": "q3",
-    "type": "role",
-    "difficulty": 3,
-    "prompt": "Why does the writer ask about people who could not swim?",
-    "choices": [
-     "To show the problem that the new idea helped to solve",
-     "To tell readers that swimming is too hard for children",
-     "To explain why the fish liked the shallow water in the bay",
-     "To show that grandparents did not want to visit Guam"
-    ],
-    "answer": 0,
-    "evidence": [
-     3
-    ],
-    "explain": "These people wanted to see the fish but could not. The underwater place helped to solve this problem."
-   },
-   {
-    "qid": "q4",
-    "type": "inference",
-    "difficulty": 3,
-    "prompt": "Why is it important for Fish Eye to keep the sea clean?",
-    "choices": [
-     "Clean water makes the staircase shorter.",
-     "The workers made the fish by themselves.",
-     "Dirty water would make the tickets bigger and heavier.",
-     "Customers come because there are fish to see."
-    ],
-    "answer": 3,
-    "evidence": [
-     17
-    ],
-    "explain": "If the sea got dirty, the fish would leave. Then customers would have nothing to see, so they would leave, too."
-   },
-   {
-    "qid": "q5",
-    "type": "vocab",
-    "difficulty": 2,
-    "prompt": "Which can replace the word \"clever\" in paragraph 2?",
-    "choices": [
-     "smart",
-     "noisy",
-     "very old",
-     "salty"
-    ],
-    "answer": 0,
-    "evidence": [
-     4
-    ],
-    "explain": "A clever idea is a smart idea.",
-    "target": [
-     "clever"
-    ]
-   }
-  ],
-  "glossary": [
-   {
-    "word": "bay",
-    "forms": [
-     "bay"
-    ],
-    "pos": "noun",
-    "en": "A part of the sea with land around much of it.",
-    "ko": "만"
-   },
-   {
-    "word": "shallow",
-    "forms": [
-     "shallow"
-    ],
-    "pos": "adjective",
-    "en": "Not deep.",
-    "ko": "얕은"
-   },
-   {
-    "word": "observatory",
-    "forms": [
-     "observatory"
-    ],
-    "pos": "noun",
-    "en": "A place for watching something closely.",
-    "ko": "관측소, 전망대"
-   },
-   {
-    "word": "spiral",
-    "forms": [
-     "spiral"
-    ],
-    "pos": "adjective",
-    "en": "Going around and around like a spring.",
-    "ko": "나선형의"
-   },
-   {
-    "word": "business",
-    "forms": [
-     "business"
-    ],
-    "pos": "noun",
-    "en": "Work that gives people something they want for money.",
-    "ko": "사업"
-   },
-   {
-    "word": "customer",
-    "forms": [
-     "customers"
-    ],
-    "pos": "noun",
-    "en": "A person who pays for something.",
-    "ko": "고객"
-   },
-   {
-    "word": "marine preserve",
-    "forms": [
-     "marine preserve"
-    ],
-    "pos": "phrase",
-    "en": "A place where sea animals and plants are protected.",
-    "ko": "해양 보호 구역"
-   }
-  ],
-  "summary": "In Guam, people who could not swim wanted to see the fish, too. In 1996, an underwater observatory called Fish Eye was built, so visitors can walk down into the sea and stay dry. It is a business that gives customers a new way to enjoy the sea, and it needs clean water.",
-  "factNotes": [
-   "1996년 수중 전망대로 지어짐, 수심 약 9m 창 (DAN, Kiddle)",
-   "나선형 계단으로 내려감 (PATA Micronesia)",
-   "수영하지 못하는 사람도 볼 수 있음 (International Parks)",
-   "만은 1990년대 말 해양 보호 구역으로 지정됨. 자료마다 1997년·1999년으로 달라 연도는 쓰지 않음",
-   "다리 길이도 자료마다 약 90m·300m로 달라 long bridge로만 표현함",
-   "아이디어를 낸 사람의 이름은 확인하지 못해 Someone으로 표기함"
-  ]
- },
- {
-  "id": "S6-G1-05",
   "title": "The Web of Life",
   "short": "Web of Life",
   "topic": "science",
@@ -863,7 +655,7 @@
     "All these living things, and the water and sunlight around them, make an ecosystem."
    ],
    [
-    "Everything in an ecosystem has a job.",
+    "Every living thing in an ecosystem has a job.",
     "Kelp uses sunlight to make its own food, so it is called a producer.",
     "Animals cannot do that, so they must eat other living things.",
     "They are called consumers.",
@@ -1056,7 +848,7 @@
   ]
  },
  {
-  "id": "S6-G1-06",
+  "id": "S6-G1-05",
   "title": "The Oil That Turned Solid",
   "short": "Trans Fat",
   "topic": "science",
@@ -1079,7 +871,7 @@
     "Oil from plants is usually liquid, so you can pour it.",
     "More than 100 years ago, people learned to add a gas called hydrogen to the oil.",
     "The hydrogen changed the oil, and it became solid like butter.",
-    "This made a new kind of fat called trans fat.",
+    "This change also made a fat called trans fat.",
     "Food companies liked the solid oil because it was cheap and stayed fresh for a long time.",
     "They used it in cookies, pies, and fried foods."
    ],
@@ -1162,7 +954,7 @@
     "prompt": "A label says \"trans fat: 0\" and also lists \"partially hydrogenated oil.\" What should you think?",
     "choices": [
      "The food has no fat at all.",
-     "The food may have a little trans fat.",
+     "The food still has a little trans fat.",
      "The food is made only of fruit and nuts.",
      "The food will taste like fish."
     ],
@@ -1280,7 +1072,7 @@
   ]
  },
  {
-  "id": "S6-G1-07",
+  "id": "S6-G1-06",
   "title": "Why Is There No Winter in Guam?",
   "short": "No Winter in Guam",
   "topic": "science",
@@ -1300,7 +1092,7 @@
     "\"It is warm here all year,\" said his mom."
    ],
    [
-    "The reason starts with sunlight.",
+    "The reason is sunlight, not how close Guam is to the Sun.",
     "Shine a flashlight straight down on a table, and you see a small, bright circle.",
     "This is direct light.",
     "Now tilt the flashlight.",
@@ -1406,14 +1198,14 @@
     "choices": [
      "becomes loud",
      "falls asleep",
-     "opens out",
+     "stretches out",
      "turns green"
     ],
     "answer": 2,
     "evidence": [
      9
     ],
-    "explain": "To spread is to open out and cover a bigger area.",
+    "explain": "To spread is to stretch out and cover a bigger area.",
     "target": [
      "spreads"
     ]
