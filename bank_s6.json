@@ -1278,5 +1278,221 @@
    "시즌 4 G3-05와 겹치는 정의는 짧게, 굳는 원리와 고르는 방법을 중심으로 씀",
    "체중·살 이야기는 넣지 않고 쿠키를 나쁜 음식으로 단정하지 않음"
   ]
+ },
+ {
+  "id": "S6-G1-07",
+  "title": "Why Is There No Winter in Guam?",
+  "short": "No Winter in Guam",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "In December, Joon left snowy Seoul in a thick coat.",
+    "About four hours later, he landed in Guam and wanted to take it off!",
+    "\"Why is it summer here?\" he asked.",
+    "\"It is warm here all year,\" said his mom."
+   ],
+   [
+    "The reason starts with sunlight.",
+    "Shine a flashlight straight down on a table, and you see a small, bright circle.",
+    "This is direct light.",
+    "Now tilt the flashlight.",
+    "The same light spreads over a bigger area, so each spot gets less of it.",
+    "This is slanted light, and it warms the ground less."
+   ],
+   [
+    "Earth is tilted as it travels around the Sun.",
+    "In summer, Korea leans toward the Sun, so it gets more direct light and longer days.",
+    "In winter, Korea leans away, so it gets slanted light and shorter days.",
+    "Spring and fall come in between.",
+    "That is why Korea has four seasons."
+   ],
+   [
+    "Guam is different because it is close to the equator, the line around the middle of Earth.",
+    "There, the noon Sun is high in the sky all year.",
+    "The light is always strong, and the length of the day changes only a little.",
+    "So even January in Guam feels like summer."
+   ],
+   [
+    "But Guam does have seasons.",
+    "It has a dry season and a rainy season.",
+    "In Korea, people often tell the seasons by how hot or cold it is.",
+    "In Guam, people tell them by how much it rains.",
+    "Joon put his coat in his bag and ran to the beach."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Guam is warm because it is much closer to the Sun than Korea is.",
+     "Guam gets strong sunlight all year because it is near the equator.",
+     "Korea and Guam have the same four seasons.",
+     "A flashlight can show people how to travel from Seoul to Guam."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage explains that places near the equator get strong sunlight all year, so Guam has no winter."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What are the two seasons in Guam?",
+    "choices": [
+     "Spring and fall",
+     "Summer and winter",
+     "The dry season and the rainy season",
+     "The windy season and the snowy season"
+    ],
+    "answer": 2,
+    "evidence": [
+     21
+    ],
+    "explain": "The last paragraph says Guam has a dry season and a rainy season."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer tell us about a flashlight?",
+    "choices": [
+     "To show why slanted light warms the ground less",
+     "To explain how to find things in the dark",
+     "To show that the Sun is smaller than Earth",
+     "To teach readers how to fix a broken light"
+    ],
+    "answer": 0,
+    "evidence": [
+     8,
+     9,
+     10
+    ],
+    "explain": "The flashlight shows that slanted light spreads out, so each spot gets less light and less heat."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Another island is also very close to the equator. What is it most likely like?",
+    "choices": [
+     "It has snow every January.",
+     "It has very short days in winter.",
+     "It has four seasons, just like Korea.",
+     "It is warm in every month of the year."
+    ],
+    "answer": 3,
+    "evidence": [
+     16,
+     18
+    ],
+    "explain": "Near the equator, the noon Sun is high all year, so the island is most likely warm in every month."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"spreads\" in paragraph 2?",
+    "choices": [
+     "becomes loud",
+     "falls asleep",
+     "opens out",
+     "turns green"
+    ],
+    "answer": 2,
+    "evidence": [
+     9
+    ],
+    "explain": "To spread is to open out and cover a bigger area.",
+    "target": [
+     "spreads"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "direct light",
+    "forms": [
+     "direct light"
+    ],
+    "pos": "phrase",
+    "en": "Light that comes straight down.",
+    "ko": "곧게 내리쬐는 빛"
+   },
+   {
+    "word": "slanted",
+    "forms": [
+     "slanted"
+    ],
+    "pos": "adjective",
+    "en": "Leaning to one side, not straight.",
+    "ko": "비스듬한"
+   },
+   {
+    "word": "tilt",
+    "forms": [
+     "tilted",
+     "tilt"
+    ],
+    "pos": "verb",
+    "en": "To lean to one side.",
+    "ko": "기울이다"
+   },
+   {
+    "word": "equator",
+    "forms": [
+     "equator"
+    ],
+    "pos": "noun",
+    "en": "The line around the middle of Earth.",
+    "ko": "적도"
+   },
+   {
+    "word": "dry season",
+    "forms": [
+     "dry season"
+    ],
+    "pos": "phrase",
+    "en": "The time of year with less rain.",
+    "ko": "건기"
+   },
+   {
+    "word": "rainy season",
+    "forms": [
+     "rainy season"
+    ],
+    "pos": "phrase",
+    "en": "The time of year with a lot of rain.",
+    "ko": "우기"
+   },
+   {
+    "word": "noon",
+    "forms": [
+     "noon"
+    ],
+    "pos": "noun",
+    "en": "12 o'clock in the middle of the day.",
+    "ko": "정오"
+   }
+  ],
+  "summary": "Direct sunlight warms the ground more than slanted sunlight. Because Earth is tilted, Korea gets direct light in summer and slanted light in winter, so it has four seasons. Guam is near the equator, and the noon Sun is high all year, so it is always warm. Guam has a dry season and a rainy season instead.",
+  "factNotes": [
+   "계절의 원인은 태양과의 거리가 아니라 지구의 기울기 (NASA Space Place, NOAA). 1번 문제 오답으로 거리 오해를 넣음",
+   "적도에서 멀수록 계절 차이가 커짐 (OpenStax Astronomy)",
+   "손전등 비유는 천문학 교재에서 쓰는 설명 (OpenStax 계열)",
+   "괌은 북위 약 13도, 건기와 우기 두 계절 (괌 관광청, USGS)",
+   "괌의 낮 길이는 연중 약 11~13시간 (weather2travel)",
+   "시즌 3 S3-P1-02 호주의 거꾸로 계절 지문 다음 단계"
+  ]
  }
 ]
