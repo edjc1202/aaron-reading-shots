@@ -2817,5 +2817,754 @@
     "text": "The edges of the zones are not perfectly straight, because each country chooses its own time."
    }
   ]
+ },
+ {
+  "id": "S6-G2-02",
+  "title": "The Boy Who Added to One Hundred",
+  "short": "Young Gauss",
+  "topic": "people",
+  "level": 2,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "In the 1780s, a boy named Carl Friedrich Gauss went to school in Germany.",
+    "There is a famous story about one of his math lessons.",
+    "Nobody can be sure about every detail, because people have told it in many different ways.",
+    "In the best-known version, the teacher asked the class to add all the numbers from 1 to 100."
+   ],
+   [
+    "Most of the children began to add one number at a time.",
+    "One plus two is three, three plus three is six, and six plus four is ten.",
+    "It was slow work, and one small mistake would make the final answer wrong.",
+    "But Gauss soon put his answer on the teacher's desk.",
+    "It was 5,050, and it was correct."
+   ],
+   [
+    "In the story, Gauss did not guess, and he did not rush through the numbers.",
+    "Before he started, he looked at the numbers and searched for a pattern.",
+    "He put the first number and the last number together, and 1 plus 100 made 101.",
+    "The next pair, 2 and 99, also made 101, and so did 3 and 98.",
+    "One hundred numbers make 50 pairs, so he only had to find 50 times 101."
+   ],
+   [
+    "Gauss grew up to be one of the greatest mathematicians in history.",
+    "A quick answer can look like magic, but it helps only one time.",
+    "When you explain how you found it, other people can use your idea again and again.",
+    "Explaining also helps you, because you may notice a mistake on the way.",
+    "So the next time an answer pops into your head, try to say your first step out loud."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Gauss was the fastest boy in all of Germany at adding numbers one by one.",
+     "Finding a pattern and explaining it is more useful than just a quick answer.",
+     "Math teachers should give very long problems to their students every day.",
+     "Old stories about famous people are never true."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "Gauss found a pattern, and the passage says that explaining how you found an answer helps you and other people."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What did each of Gauss's pairs add up to?",
+    "choices": [
+     "50",
+     "100",
+     "101",
+     "5,050"
+    ],
+    "answer": 2,
+    "evidence": [
+     12,
+     13
+    ],
+    "explain": "1 plus 100 is 101, and 2 plus 99 is also 101."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "What did Gauss do before he started to add?",
+    "choices": [
+     "He looked for a pattern in the numbers.",
+     "He put his answer on the teacher's desk.",
+     "He asked his teacher for the answer.",
+     "He added one, two, and three together."
+    ],
+    "answer": 0,
+    "evidence": [
+     11
+    ],
+    "explain": "Paragraph 3 says he looked at the numbers and searched for a pattern before he started."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Use Gauss's idea to add all the numbers from 1 to 10. What is the answer?",
+    "choices": [
+     "11, because 1 plus 10 is 11",
+     "50, because there are 5 pairs of 10",
+     "110, because there are 10 pairs of 11",
+     "55, because there are 5 pairs of 11"
+    ],
+    "answer": 3,
+    "evidence": [
+     12,
+     14
+    ],
+    "explain": "1 plus 10 is 11, 2 plus 9 is 11, and so on. Ten numbers make 5 pairs, and 5 times 11 is 55."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"notice\" in paragraph 4?",
+    "choices": [
+     "see",
+     "hide",
+     "repeat",
+     "enjoy"
+    ],
+    "answer": 0,
+    "evidence": [
+     18
+    ],
+    "explain": "To notice something is to see it or find it.",
+    "target": [
+     "notice"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "detail",
+    "forms": [
+     "detail"
+    ],
+    "pos": "noun",
+    "en": "One small part of a story or a picture.",
+    "ko": "세부 내용"
+   },
+   {
+    "word": "version",
+    "forms": [
+     "version"
+    ],
+    "pos": "noun",
+    "en": "One way of telling the same story.",
+    "ko": "(이야기의) 버전, 판"
+   },
+   {
+    "word": "pattern",
+    "forms": [
+     "pattern"
+    ],
+    "pos": "noun",
+    "en": "Something that repeats in a way you can see.",
+    "ko": "규칙, 패턴"
+   },
+   {
+    "word": "pair",
+    "forms": [
+     "pair",
+     "pairs"
+    ],
+    "pos": "noun",
+    "en": "Two things that go together.",
+    "ko": "짝, 쌍"
+   },
+   {
+    "word": "mathematician",
+    "forms": [
+     "mathematicians"
+    ],
+    "pos": "noun",
+    "en": "A person who studies math as a job.",
+    "ko": "수학자"
+   },
+   {
+    "word": "notice",
+    "forms": [
+     "notice"
+    ],
+    "pos": "verb",
+    "en": "To see or find something.",
+    "ko": "알아차리다"
+   },
+   {
+    "word": "explain",
+    "forms": [
+     "explain",
+     "Explaining"
+    ],
+    "pos": "verb",
+    "en": "To make something easy to understand.",
+    "ko": "설명하다"
+   }
+  ],
+  "summary": "In a famous story, young Gauss added all the numbers from 1 to 100 very quickly. He saw that the numbers make 50 pairs of 101, so the answer is 5,050. A quick answer helps once, but explaining how you found it helps other people and helps you find mistakes.",
+  "factNotes": [
+   "가우스의 1~100 합 일화는 널리 알려졌으나 판본마다 세부가 다름. 최초 전기(Sartorius)에는 숫자 1~100이 나오지 않음 (American Scientist, Brian Hayes 2006). 그래서 famous story, best-known version, nobody can be sure로 표현함",
+   "짝을 지어 101이 50번 나오는 방법은 대부분의 판본에 공통으로 나옴 (American Scientist, Science News)",
+   "회초리, 무서운 선생님 묘사는 넣지 않음",
+   "직관을 나쁘게 말하지 않고 '첫 단계를 말로 해보기'를 권하는 흐름으로 씀 (특성 프로필 P13, P14)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "When you explain",
+     "how you found it,",
+     "other people can use your idea",
+     "again and again."
+    ],
+    "core": "People can use your idea.",
+    "easy": "You tell people how you found the answer. Then they can use your idea many times.",
+    "ko": "네가 어떻게 답을 찾았는지 설명하면, 다른 사람들이 네 아이디어를 몇 번이고 다시 쓸 수 있다.",
+    "tip": "how you found it은 '네가 그것을 찾은 방법'이라는 한 덩어리예요.",
+    "choices": [
+     "Other people will forget your idea.",
+     "Your idea can help others many times.",
+     "You must find the answer again and again."
+    ],
+    "answer": 1,
+    "sid": 17,
+    "text": "When you explain how you found it, other people can use your idea again and again."
+   },
+   {
+    "chunks": [
+     "One hundred numbers make 50 pairs,",
+     "so he only had to find",
+     "50 times 101."
+    ],
+    "core": "Numbers make pairs.",
+    "easy": "There are 100 numbers. That makes 50 pairs. So he only needed one more step: 50 times 101.",
+    "ko": "숫자 100개는 50쌍이 되므로, 그는 50 곱하기 101만 구하면 되었다.",
+    "tip": "only had to는 '~하기만 하면 됐다'는 뜻이에요.",
+    "choices": [
+     "He needed just one more step.",
+     "He had to add 100 numbers one by one.",
+     "He made 100 pairs of numbers."
+    ],
+    "answer": 0,
+    "sid": 14,
+    "text": "One hundred numbers make 50 pairs, so he only had to find 50 times 101."
+   }
+  ]
+ },
+ {
+  "id": "S6-G2-03",
+  "title": "How a Cut Heals",
+  "short": "How a Cut Heals",
+  "topic": "science",
+  "level": 2,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "Lena fell off her scooter and scraped her knee.",
+    "A little blood came out, and she looked worried.",
+    "\"Will this cut be here forever?\" she asked.",
+    "\"No,\" said her mom, who was a nurse. \"Your body has already started to fix it.\""
+   ],
+   [
+    "Your blood is full of very small parts, and some of them are called platelets.",
+    "When your skin breaks, platelets hurry to the cut and stick together like glue.",
+    "They make a soft plug called a clot, and the clot stops the bleeding.",
+    "After a while, the clot becomes dry and hard, and then we call it a scab.",
+    "A scab works like a bandage, because it keeps germs out while the skin is healing."
+   ],
+   [
+    "Under the scab, your body is very busy.",
+    "Some blood cells fight the germs that got in, and skin cells make more and more new skin.",
+    "After a week or two, the scab usually falls off by itself.",
+    "If you pick it off too early, the cut may open again and take longer to heal.",
+    "A small cut often disappears, but a deep one can leave a mark called a scar."
+   ],
+   [
+    "\"But what about the blood that I lost?\" asked Lena.",
+    "\"Your body makes new blood every day,\" said her mom.",
+    "Most blood cells are made in bone marrow, the soft part inside your bones.",
+    "So the body can easily replace a few drops of blood."
+   ],
+   [
+    "Mom washed the knee with clean water and put a bandage on it.",
+    "\"If a cut is deep, or if it does not stop bleeding, always tell a grown-up,\" she said.",
+    "Lena looked at her knee and smiled, because now she knew that a repair team was working inside."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Your body can stop bleeding, repair your skin, and make new blood.",
+     "A cut stays on your skin forever, so you should never ride a scooter.",
+     "Only a nurse or a doctor can make a small cut heal.",
+     "Your body has only a little blood, so it can run out after a small cut."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The passage explains how the body stops the bleeding, makes new skin, and makes new blood."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Where are most blood cells made?",
+    "choices": [
+     "Under a hard, dry scab on a cut",
+     "In the soft part inside bones",
+     "On top of the skin",
+     "In a clean bandage"
+    ],
+    "answer": 1,
+    "evidence": [
+     17
+    ],
+    "explain": "Paragraph 4 says most blood cells are made in bone marrow, the soft part inside your bones."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "Which shows the correct order?",
+    "choices": [
+     "A scab falls off, a clot forms, and new skin grows.",
+     "New skin grows, then platelets stick together, and a clot forms.",
+     "A clot forms, a scab falls off, and platelets stick together.",
+     "Platelets stick together, a clot forms, and it becomes a scab."
+    ],
+    "answer": 3,
+    "evidence": [
+     6,
+     7,
+     8
+    ],
+    "explain": "First platelets stick together, then they make a clot, and then the clot dries and becomes a scab."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why should Lena leave the scab alone?",
+    "choices": [
+     "It will turn into a bone.",
+     "It makes all of her new blood.",
+     "It protects the new skin under it.",
+     "It will stay on her knee forever."
+    ],
+    "answer": 2,
+    "evidence": [
+     9,
+     13
+    ],
+    "explain": "A scab works like a bandage. If she picks it off too early, the cut may open again."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"replace\" in paragraph 4?",
+    "choices": [
+     "wash away",
+     "look for",
+     "slow down a lot",
+     "make again"
+    ],
+    "answer": 3,
+    "evidence": [
+     18
+    ],
+    "explain": "To replace something you lost is to get or make it again.",
+    "target": [
+     "replace"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "platelet",
+    "forms": [
+     "platelets"
+    ],
+    "pos": "noun",
+    "en": "A tiny part of blood that helps stop bleeding.",
+    "ko": "혈소판"
+   },
+   {
+    "word": "clot",
+    "forms": [
+     "clot"
+    ],
+    "pos": "noun",
+    "en": "A soft plug that stops blood from coming out.",
+    "ko": "피떡, 응고된 피"
+   },
+   {
+    "word": "scab",
+    "forms": [
+     "scab"
+    ],
+    "pos": "noun",
+    "en": "The hard, dry cover on a cut.",
+    "ko": "딱지"
+   },
+   {
+    "word": "germ",
+    "forms": [
+     "germs"
+    ],
+    "pos": "noun",
+    "en": "A tiny living thing that can make you sick.",
+    "ko": "세균"
+   },
+   {
+    "word": "scar",
+    "forms": [
+     "scar"
+    ],
+    "pos": "noun",
+    "en": "A mark that stays after a deep cut heals.",
+    "ko": "흉터"
+   },
+   {
+    "word": "bone marrow",
+    "forms": [
+     "bone marrow"
+    ],
+    "pos": "phrase",
+    "en": "The soft part inside bones that makes blood cells.",
+    "ko": "골수"
+   },
+   {
+    "word": "heal",
+    "forms": [
+     "heal",
+     "healing"
+    ],
+    "pos": "verb",
+    "en": "To become healthy again.",
+    "ko": "낫다"
+   }
+  ],
+  "summary": "When you get a cut, platelets stick together and make a clot to stop the bleeding. The clot dries and becomes a scab, which protects the cut while new skin grows. Your body also makes new blood every day in bone marrow, so it can easily replace a few drops.",
+  "factNotes": [
+   "혈소판이 서로 붙어 응고 덩어리를 만들고, 마르면 딱지가 됨. 딱지는 1~2주 뒤 저절로 떨어지며 뜯으면 낫는 데 더 오래 걸리고 흉터가 남을 수 있음 (Nemours KidsHealth)",
+   "혈구 대부분은 골수에서 만들어짐",
+   "'작은 상처는 영원히 남지 않는다'와 '깊은 상처는 흉터가 남을 수 있다'를 함께 밝혀 과장하지 않음",
+   "의학 조언은 깨끗한 물로 씻기, 밴드, 깊거나 피가 멈추지 않으면 어른에게 말하기로 한정함",
+   "동빈이가 12/15에 한 질문 2개(상처는 죽을 때까지 있나, 피가 새로 생기나)에 답하는 구조 (특성 프로필 P2)"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "A scab works like a bandage,",
+     "because it keeps germs out",
+     "while the skin is healing."
+    ],
+    "core": "A scab works like a bandage.",
+    "easy": "A scab is like a bandage. Germs cannot get in, and the skin can heal.",
+    "ko": "딱지는 피부가 낫는 동안 세균이 못 들어오게 막아 주기 때문에 밴드 같은 역할을 한다.",
+    "tip": "while은 '~하는 동안'이라는 뜻으로, 두 일이 같은 때에 일어나요.",
+    "choices": [
+     "Germs go in through the scab.",
+     "The scab covers the cut like a bandage.",
+     "The bandage turns into a scab."
+    ],
+    "answer": 1,
+    "sid": 9,
+    "text": "A scab works like a bandage, because it keeps germs out while the skin is healing."
+   },
+   {
+    "chunks": [
+     "Lena looked at her knee and smiled,",
+     "because now she knew",
+     "that a repair team was working inside."
+    ],
+    "core": "Lena smiled.",
+    "easy": "Lena smiled. She knew that her body was fixing the cut.",
+    "ko": "레나는 이제 몸속에서 수리팀이 일하고 있다는 것을 알았기 때문에 무릎을 보고 미소 지었다.",
+    "tip": "a repair team은 진짜 사람들이 아니라 상처를 고치는 몸속 세포들을 빗댄 말이에요.",
+    "choices": [
+     "Workers came to her house.",
+     "Her knee did not have a cut.",
+     "She was not worried any more."
+    ],
+    "answer": 2,
+    "sid": 21,
+    "text": "Lena looked at her knee and smiled, because now she knew that a repair team was working inside."
+   }
+  ]
+ },
+ {
+  "id": "S6-G3-01",
+  "title": "Many Owners, One Company",
+  "short": "How Stocks Work",
+  "topic": "other",
+  "level": 3,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 800~900L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "When people hear the name of a famous company, they often imagine one rich owner.",
+    "In fact, many large companies belong to thousands or even millions of owners at the same time.",
+    "Each owner holds shares, or stock, which are equal pieces of the company.",
+    "If a company had only 100 shares and you owned three of them, you would own three percent of that company."
+   ],
+   [
+    "Why would a company sell pieces of itself?",
+    "In 1602, a Dutch company needed a great deal of money to send ships on long and risky trips to Asia.",
+    "Instead of asking one person to pay for everything, it sold shares to many people.",
+    "They shared the cost, and they could also share the profit if the trips went well.",
+    "Soon, people in Amsterdam were buying and selling these shares with one another.",
+    "This became one of the world's first stock markets."
+   ],
+   [
+    "The price of a share works a little like the price of a trading card at school.",
+    "If ten children want the same card and only one child will sell it, the price goes up.",
+    "If many children want to sell that card and nobody wants to buy it, the price goes down.",
+    "In the same way, when a company makes something that people love, more buyers may want its shares.",
+    "Then the price often rises.",
+    "When there is bad news, more owners may want to sell, and the price often falls."
+   ],
+   [
+    "Because people keep changing their minds about the future, share prices can change every day.",
+    "Nobody can be certain what a price will do tomorrow, not even an expert.",
+    "People sometimes lose money.",
+    "That is why careful owners learn what a company really does before they buy a piece of it.",
+    "A share is not a lucky ticket, because it is a small part of a real business where real people work."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "A famous company always belongs to one rich person who makes every choice.",
+     "Buying shares is an easy way for everyone to become rich very quickly.",
+     "A company can have many owners, and share prices move as people buy and sell.",
+     "The first stock market sold trading cards to children in Amsterdam in 1602."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains that many people can own one company and that buyers and sellers make share prices move."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Why did the Dutch company sell shares in 1602?",
+    "choices": [
+     "It wanted to close its business.",
+     "It needed money to send ships to Asia.",
+     "It had too many ships waiting in Amsterdam.",
+     "It wanted to give money to children."
+    ],
+    "answer": 1,
+    "evidence": [
+     6
+    ],
+    "explain": "Paragraph 2 says the company needed a great deal of money to send ships on long trips to Asia."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer talk about a trading card at school?",
+    "choices": [
+     "To help readers understand why a price goes up or down",
+     "To show that cards are much better to buy than shares",
+     "To tell children that they should sell their cards",
+     "To explain how the Dutch company paid for its ships"
+    ],
+    "answer": 0,
+    "evidence": [
+     11,
+     14
+    ],
+    "explain": "The card is an easy example. It shows that prices go up when many people want to buy and go down when many people want to sell."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "A company tells people that its new product has a serious problem. What will most likely happen?",
+    "choices": [
+     "Every owner will get a new share for free.",
+     "The price will stay exactly the same forever.",
+     "The company will have only one owner.",
+     "More people may sell, and the price may fall."
+    ],
+    "answer": 3,
+    "evidence": [
+     16
+    ],
+    "explain": "This is bad news, so more owners may want to sell, and the price often falls."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"certain\" in paragraph 4?",
+    "choices": [
+     "sure",
+     "angry",
+     "careful",
+     "late"
+    ],
+    "answer": 0,
+    "evidence": [
+     18
+    ],
+    "explain": "To be certain is to be sure.",
+    "target": [
+     "certain"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "owner",
+    "forms": [
+     "owner",
+     "owners"
+    ],
+    "pos": "noun",
+    "en": "A person who has something.",
+    "ko": "주인, 소유자"
+   },
+   {
+    "word": "share",
+    "forms": [
+     "shares",
+     "share"
+    ],
+    "pos": "noun",
+    "en": "One of the equal pieces of a company.",
+    "ko": "주식 (한 주)"
+   },
+   {
+    "word": "stock market",
+    "forms": [
+     "stock markets"
+    ],
+    "pos": "phrase",
+    "en": "A place where people buy and sell shares.",
+    "ko": "주식 시장"
+   },
+   {
+    "word": "profit",
+    "forms": [
+     "profit"
+    ],
+    "pos": "noun",
+    "en": "The money left after paying all the costs.",
+    "ko": "이익"
+   },
+   {
+    "word": "risky",
+    "forms": [
+     "risky"
+    ],
+    "pos": "adjective",
+    "en": "With a chance that something may go wrong.",
+    "ko": "위험이 있는"
+   },
+   {
+    "word": "percent",
+    "forms": [
+     "percent"
+    ],
+    "pos": "noun",
+    "en": "One part of one hundred.",
+    "ko": "퍼센트"
+   },
+   {
+    "word": "expert",
+    "forms": [
+     "expert"
+    ],
+    "pos": "noun",
+    "en": "A person who knows a lot about something.",
+    "ko": "전문가"
+   }
+  ],
+  "summary": "A large company can have many owners, and each owner holds shares, or equal pieces of the company. In 1602, a Dutch company sold shares to pay for its ships. Share prices go up when more people want to buy and go down when more people want to sell, and nobody can be certain what will happen tomorrow.",
+  "factNotes": [
+   "주식은 회사의 일부를 소유하는 것이며, 사려는 사람이 많으면 오르고 팔려는 사람이 많으면 내림 (Nasdaq)",
+   "네덜란드 동인도회사가 1602년 주식을 팔았고 암스테르담에서 거래됨 (Economics Online 외). '최초'는 자료마다 표현이 달라 one of the first로 씀",
+   "동인도회사의 식민 지배는 이 지문에서 다루지 않음. 아빠와 이야기할 거리로 남김",
+   "투자를 권하지 않도록 손실 가능성과 '아무도 내일을 확신할 수 없음'을 분명히 씀",
+   "시즌 4 워런 버핏 편에서 share의 뜻을 배움. 이 편은 여러 주인과 가격의 움직임이 새 개념. 시가총액은 다음 단계로 남김"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "Instead of asking one person",
+     "to pay for everything,",
+     "it sold shares to many people."
+    ],
+    "core": "It sold shares.",
+    "easy": "The company did not ask one person for all the money. It sold small pieces to many people.",
+    "ko": "그 회사는 한 사람에게 모든 비용을 내 달라고 하는 대신, 많은 사람에게 주식을 팔았다.",
+    "tip": "instead of는 '~하는 대신'이라는 뜻이에요. 뒤에 나오는 일은 하지 않은 일이에요.",
+    "choices": [
+     "One person paid for everything.",
+     "Many people bought small pieces.",
+     "The company gave its ships away."
+    ],
+    "answer": 1,
+    "sid": 7,
+    "text": "Instead of asking one person to pay for everything, it sold shares to many people."
+   },
+   {
+    "chunks": [
+     "In the same way,",
+     "when a company makes something that people love,",
+     "more buyers may want its shares."
+    ],
+    "core": "More buyers want its shares.",
+    "easy": "People love what the company makes. So more people may want its shares.",
+    "ko": "마찬가지로 회사가 사람들이 아주 좋아하는 것을 만들면, 그 주식을 사려는 사람이 늘 수 있다.",
+    "tip": "may는 '그럴 수도 있다'는 뜻이에요. 항상 그렇다는 말이 아니에요.",
+    "choices": [
+     "Every buyer must buy the shares.",
+     "Nobody wants to buy the shares.",
+     "Good products can bring more buyers."
+    ],
+    "answer": 2,
+    "sid": 14,
+    "text": "In the same way, when a company makes something that people love, more buyers may want its shares."
+   }
+  ]
  }
 ]
