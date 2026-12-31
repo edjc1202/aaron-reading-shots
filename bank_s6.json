@@ -2563,5 +2563,259 @@
    "무리 생활이 지능을 키웠다는 것은 가설이므로 Some scientists think로 씀",
    "무리 생활의 장점만 말해 '혼자는 나쁘다'로 읽히지 않는지 점검함. 시즌 5 친구 이야기 2편과 함께 읽기 좋음"
   ]
+ },
+ {
+  "id": "S6-G2-01",
+  "title": "One New Year, Many Midnights",
+  "short": "City Clocks",
+  "topic": "science",
+  "level": 2,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 700~800L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "When the clock struck midnight on New Year's Eve, fireworks lit up the sky over Seoul.",
+    "\"Happy New Year!\" shouted Minjun.",
+    "Then his father showed him the clocks of three other cities.",
+    "In Sydney, it was already two o'clock in the morning on January 1.",
+    "In London, it was only three o'clock in the afternoon on December 31.",
+    "In New York, it was ten o'clock in the morning on December 31."
+   ],
+   [
+    "The clocks are different because Earth rotates, or spins like a top.",
+    "From the ground, the Sun seems to travel across the sky, but it is really Earth that is turning.",
+    "Earth turns toward the east, so Seoul meets the morning Sun hours before London does.",
+    "One full turn is 360 degrees and takes about 24 hours.",
+    "If you divide 360 by 24, you get 15, so Earth turns about 15 degrees every hour."
+   ],
+   [
+    "People used this idea to divide the world into time zones that are about 15 degrees wide.",
+    "From one zone to the next, the clock usually changes by one hour.",
+    "For example, London and New York are about 75 degrees apart.",
+    "Because 75 divided by 15 is 5, and New York is to the west, it is five hours behind London.",
+    "The edges of the zones are not perfectly straight, because each country chooses its own time."
+   ],
+   [
+    "The New Year travels around the world in the same way.",
+    "Among these four cities, Sydney celebrates first, and Seoul follows two hours later.",
+    "London rings its bells nine hours after Seoul, and New York finally cheers five hours after London.",
+    "Some cities move their clocks by one hour in summer, so these numbers can change during the year.",
+    "\"We live on one planet,\" said Minjun, \"but it has many midnights!\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Cities have different times because the Sun travels around Earth once a day.",
+     "Every city in the world celebrates the New Year at the same moment.",
+     "Cities have different times because Earth turns about 15 degrees every hour.",
+     "Sydney has the best fireworks, so it always celebrates the New Year first."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains that Earth turns about 15 degrees every hour, so cities have different times. The Sun only seems to travel around us."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "How long does Earth take to make one full turn?",
+    "choices": [
+     "About 24 hours",
+     "About 15 hours",
+     "About 5 hours",
+     "About 360 hours"
+    ],
+    "answer": 0,
+    "evidence": [
+     10
+    ],
+    "explain": "Paragraph 2 says one full turn is 360 degrees and takes about 24 hours."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 2,
+    "prompt": "Among the four cities, which one celebrates the New Year right after Seoul?",
+    "choices": [
+     "Sydney",
+     "New York",
+     "They all celebrate together",
+     "London"
+    ],
+    "answer": 3,
+    "evidence": [
+     18,
+     19
+    ],
+    "explain": "The order is Sydney, Seoul, London, and then New York."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Two cities are about 45 degrees apart. How different are their clocks most likely to be?",
+    "choices": [
+     "About one hour",
+     "About three hours",
+     "About fifteen hours",
+     "About forty-five hours"
+    ],
+    "answer": 1,
+    "evidence": [
+     11,
+     13,
+     15
+    ],
+    "explain": "Earth turns about 15 degrees every hour, and 45 divided by 15 is 3. So the clocks are most likely about three hours apart."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"finally\" in paragraph 4?",
+    "choices": [
+     "after a long wait",
+     "for the first time",
+     "without a sound",
+     "a little too early"
+    ],
+    "answer": 0,
+    "evidence": [
+     19
+    ],
+    "explain": "Finally means after a long wait. New York is the last of the four cities to celebrate.",
+    "target": [
+     "finally"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "midnight",
+    "forms": [
+     "midnight",
+     "midnights"
+    ],
+    "pos": "noun",
+    "en": "Twelve o'clock at night, when a new day starts.",
+    "ko": "자정"
+   },
+   {
+    "word": "rotate",
+    "forms": [
+     "rotates"
+    ],
+    "pos": "verb",
+    "en": "To spin around like a top.",
+    "ko": "회전하다, 자전하다"
+   },
+   {
+    "word": "degree",
+    "forms": [
+     "degrees"
+    ],
+    "pos": "noun",
+    "en": "A small part of a circle. A full circle has 360.",
+    "ko": "도 (각도)"
+   },
+   {
+    "word": "divide",
+    "forms": [
+     "divide",
+     "divided"
+    ],
+    "pos": "verb",
+    "en": "To cut into parts, or to share a number into equal parts.",
+    "ko": "나누다"
+   },
+   {
+    "word": "time zone",
+    "forms": [
+     "time zones"
+    ],
+    "pos": "phrase",
+    "en": "A part of the world where the clocks show the same time.",
+    "ko": "시간대"
+   },
+   {
+    "word": "apart",
+    "forms": [
+     "apart"
+    ],
+    "pos": "adverb",
+    "en": "Away from each other.",
+    "ko": "떨어져"
+   },
+   {
+    "word": "celebrate",
+    "forms": [
+     "celebrates"
+    ],
+    "pos": "verb",
+    "en": "To do something fun on a special day.",
+    "ko": "축하하다"
+   }
+  ],
+  "summary": "Clocks in Seoul, Sydney, London, and New York show different times because Earth rotates. Earth turns about 15 degrees every hour, so each time zone is about 15 degrees wide. The New Year comes to Sydney first, then Seoul, London, and New York.",
+  "factNotes": [
+   "12월 31일 자정 기준 서울 UTC+9, 시드니 UTC+11(여름 시간), 런던 UTC+0, 뉴욕 UTC-5. 서울 1월 1일 0시 = 시드니 2시, 런던 12월 31일 15시, 뉴욕 10시 (24timezones, timeanddate, 직접 계산)",
+   "시간대는 약 15도 간격 (History.com)",
+   "런던과 뉴욕의 경도 차는 약 74도여서 about 75로 표현함",
+   "시드니는 네 도시 중 첫 번째일 뿐 세계에서 가장 먼저 새해를 맞는 곳은 아님. Among these four cities로 한정함",
+   "인도처럼 30분 단위 시간대가 있어 usually로 표현함",
+   "1점 S6-G1-08(서울과 뉴욕, 시간대의 뜻) 다음 단계. 새 개념은 15도와 시차 계산"
+  ],
+  "sentenceLab": [
+   {
+    "chunks": [
+     "From the ground,",
+     "the Sun seems to travel across the sky,",
+     "but it is really Earth",
+     "that is turning."
+    ],
+    "core": "Earth is turning.",
+    "easy": "The Sun looks like it moves. But the Sun is not moving across the sky. Earth is turning.",
+    "ko": "땅에서 보면 해가 하늘을 가로질러 움직이는 것 같지만, 실제로 돌고 있는 것은 지구이다.",
+    "tip": "it is ... that은 '바로 이것'이라고 힘주어 말할 때 써요.",
+    "choices": [
+     "The Sun goes around Earth every day.",
+     "Earth turns, so the Sun looks like it moves.",
+     "The ground moves faster than the sky."
+    ],
+    "answer": 1,
+    "sid": 8,
+    "text": "From the ground, the Sun seems to travel across the sky, but it is really Earth that is turning."
+   },
+   {
+    "chunks": [
+     "The edges of the zones",
+     "are not perfectly straight,",
+     "because each country chooses",
+     "its own time."
+    ],
+    "core": "The edges are not straight.",
+    "easy": "The edges of the zones bend in some places. Each country picks its own time.",
+    "ko": "시간대의 경계선은 완전히 곧지 않은데, 각 나라가 자기 시간을 직접 고르기 때문이다.",
+    "tip": "because 뒤에는 이유가 나와요. '왜 곧지 않을까?'의 답이에요.",
+    "choices": [
+     "Countries can choose their own time.",
+     "All the zones have straight edges.",
+     "People choose a new time every day."
+    ],
+    "answer": 0,
+    "sid": 16,
+    "text": "The edges of the zones are not perfectly straight, because each country chooses its own time."
+   }
+  ]
  }
 ]
