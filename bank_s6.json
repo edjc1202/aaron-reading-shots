@@ -1289,52 +1289,48 @@
  },
  {
   "id": "S6-G1-07",
-  "title": "Is a Whale a Fish?",
-  "short": "Think First",
-  "topic": "story",
+  "title": "Potassium: The K in Your Banana",
+  "short": "Potassium",
+  "topic": "science",
   "level": 1,
   "season": 6,
   "league": "Rookie League",
   "pool": "game",
-  "dateAdded": "2026-12-31",
+  "dateAdded": "2026-12-25",
   "status": "approved",
   "lexileEst": "약 600~700L (추정)",
-  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
   "paragraphs": [
    [
-    "At lunch, Leo pointed to a picture of a whale.",
-    "\"That is the biggest fish in the world!\" he said.",
-    "\"Yes, the biggest fish!\" said two other friends.",
-    "Ruby had read that whales are not fish, but she said, \"Yes, the biggest fish!\" too.",
-    "Then she felt strange inside."
+    "Peel a banana and take a big bite.",
+    "You are eating a little bit of an element called potassium.",
+    "Your body needs potassium every day.",
+    "It helps your muscles move and your heart beat in a steady way.",
+    "It also helps your nerves carry messages around your body.",
+    "Bananas are famous for it, but potatoes, beans, and spinach have it, too."
    ],
    [
-    "After lunch, she told her teacher, Ms. Park, what had happened.",
-    "\"That happens to many people,\" said Ms. Park.",
-    "\"Scientists once gave picture books to groups of four children.",
-    "Three books were the same, but one was secretly different.",
-    "The child with the different book often gave the same answer as the others.",
-    "When nobody else could hear, children gave their own answer more often.\""
+    "Look for potassium on the periodic table, and you may be surprised.",
+    "Its symbol is not P, but K!",
+    "The K comes from an old Latin word, kalium.",
+    "The letter P already belongs to a different element, phosphorus."
    ],
    [
-    "\"So they knew the answer!\" said Ruby.",
-    "\"Yes,\" said Ms. Park.",
-    "\"We all want to fit in with our friends, and that is normal.",
-    "But before you repeat something, you can stop and ask, 'Do I really think so?'\""
+    "Pure potassium is nothing like a banana.",
+    "It is a soft, silvery metal that you could cut with a knife.",
+    "If it touches water, it fizzes, gets very hot, and burns with a purple flame.",
+    "That is why scientists keep pure potassium in oil, away from water and air.",
+    "Never fear, because the potassium in food is safe.",
+    "It is joined with other things, so it does not burn or fizz."
    ],
    [
-    "The next day, Ruby sat down next to Leo.",
-    "\"I changed my mind,\" she said quietly, so only Leo could hear.",
-    "\"I think a whale is a mammal, because it breathes air and feeds milk to its babies.\"",
-    "\"Really? Then what is the biggest fish?\" asked Leo.",
-    "\"I think it is the whale shark, but let's check!\" said Ruby."
-   ],
-   [
-    "They found the answer in a book, and Ruby was right.",
-    "Leo was not angry at all.",
-    "Sometimes a friend will have a better reason than you, and then you can change your mind.",
-    "That is not copying.",
-    "That is thinking!"
+    "In 1807, a scientist named Humphry Davy found pure potassium for the first time.",
+    "He sent electricity through a material called potash.",
+    "Tiny, shiny drops of metal appeared.",
+    "Some of them burst into flames right away!",
+    "His cousin said that Davy danced around the room with joy.",
+    "So the next time you eat a banana, look for the K.",
+    "You cannot see it, but it is hard at work inside you."
    ]
   ],
   "questions": [
@@ -1342,377 +1338,375 @@
     "qid": "q1",
     "type": "main",
     "difficulty": 2,
-    "prompt": "What is the main lesson of the story?",
+    "prompt": "What is the main idea of the passage?",
     "choices": [
-     "You should never agree with anything that your friends say.",
-     "Whales and sharks are the most interesting animals in the sea.",
-     "You should stop and think before you repeat what others say.",
-     "You should tell your friends every time they make a mistake."
+     "Bananas are the only food that has potassium in it.",
+     "Potassium is a wild metal, but in food it safely helps your body.",
+     "Humphry Davy was the first person to grow and eat a banana.",
+     "Potassium is a purple gas that people should never eat or even touch."
     ],
-    "answer": 2,
+    "answer": 1,
     "evidence": [],
-    "explain": "Ruby learns to ask herself, \"Do I really think so?\" before she repeats what her friends say. The story does not say that we must point out every mistake."
+    "explain": "The passage tells about potassium in food, which helps the body, and pure potassium, which is a wild metal."
    },
    {
     "qid": "q2",
     "type": "fact",
     "difficulty": 1,
-    "prompt": "Why is a whale a mammal?",
+    "prompt": "Where does the symbol K come from?",
     "choices": [
-     "It breathes air and feeds milk to its babies.",
-     "It is the biggest animal in the picture book.",
-     "It swims with many small fish.",
-     "It has the same name as a whale shark."
-    ],
-    "answer": 0,
-    "evidence": [
-     18
-    ],
-    "explain": "Ruby says a whale breathes air and feeds milk to its babies."
-   },
-   {
-    "qid": "q3",
-    "type": "inference",
-    "difficulty": 3,
-    "prompt": "Why did Ruby say \"the biggest fish\" at lunch?",
-    "choices": [
-     "She had never read about whales.",
-     "She wanted to play a trick on Leo.",
-     "She thought the picture was a shark.",
-     "She wanted to fit in with her friends."
-    ],
-    "answer": 3,
-    "evidence": [
-     4,
-     14
-    ],
-    "explain": "Ruby knew that whales are not fish, but she said the same thing as her friends. Ms. Park explains that we all want to fit in."
-   },
-   {
-    "qid": "q4",
-    "type": "change",
-    "difficulty": 3,
-    "prompt": "How did Ruby change from the first day to the next day?",
-    "choices": [
-     "First she was angry, and then she said sorry.",
-     "First she repeated her friends, and then she said what she thought.",
-     "First she liked whales, and then she liked only sharks.",
-     "First she asked questions, and then she stopped talking to Leo."
-    ],
-    "answer": 1,
-    "evidence": [
-     5,
-     17
-    ],
-    "explain": "On the first day she repeated her friends' words. The next day she shared her own idea and gave a reason."
-   },
-   {
-    "qid": "q5",
-    "type": "vocab",
-    "difficulty": 2,
-    "prompt": "Which can replace the word \"repeat\" in paragraph 3?",
-    "choices": [
-     "say again",
-     "write down",
-     "laugh at",
-     "forget"
-    ],
-    "answer": 0,
-    "evidence": [
-     15
-    ],
-    "explain": "To repeat something is to say it again.",
-    "target": [
-     "repeat"
-    ]
-   }
-  ],
-  "glossary": [
-   {
-    "word": "fit in",
-    "forms": [
-     "fit in"
-    ],
-    "pos": "phrase",
-    "en": "To feel that you are part of a group.",
-    "ko": "어울리다"
-   },
-   {
-    "word": "repeat",
-    "forms": [
-     "repeat"
-    ],
-    "pos": "verb",
-    "en": "To say something again.",
-    "ko": "따라 말하다"
-   },
-   {
-    "word": "mammal",
-    "forms": [
-     "mammal"
-    ],
-    "pos": "noun",
-    "en": "An animal that breathes air and feeds milk to its babies.",
-    "ko": "포유류"
-   },
-   {
-    "word": "secretly",
-    "forms": [
-     "secretly"
-    ],
-    "pos": "adverb",
-    "en": "In a way that others do not know.",
-    "ko": "몰래"
-   },
-   {
-    "word": "change my mind",
-    "forms": [
-     "changed my mind",
-     "change your mind"
-    ],
-    "pos": "phrase",
-    "en": "To start to think in a new way.",
-    "ko": "생각을 바꾸다"
-   },
-   {
-    "word": "reason",
-    "forms": [
-     "reason"
-    ],
-    "pos": "noun",
-    "en": "Why you think or do something.",
-    "ko": "이유"
-   },
-   {
-    "word": "whale shark",
-    "forms": [
-     "whale shark"
-    ],
-    "pos": "phrase",
-    "en": "The biggest fish in the world.",
-    "ko": "고래상어"
-   }
-  ],
-  "summary": "Ruby says a whale is a fish because her friends say so, but she knows it is not true. Her teacher tells her that many children do this because they want to fit in. The next day, Ruby kindly shares her own idea and a reason. Before you repeat something, stop and ask, \"Do I really think so?\"",
-  "factNotes": [
-   "그림책 실험: 4세 아이 4명 중 3명은 같은 책, 1명은 다른 책. 다른 책을 받은 아이가 자주 다수의 답을 따라 함 (Haun & Tomasello 2011, Child Development)",
-   "남이 듣지 않을 때는 본 대로 답함 (막스플랑크연구소 보도자료)",
-   "지문의 나이는 쓰지 않음 (아이가 '나는 4살보다 큰데'로 받아들이지 않게 함)",
-   "고래는 포유류, 가장 큰 물고기는 고래상어",
-   "친구 말을 무조건 반대하라는 뜻이 되지 않게, 더 좋은 이유를 들으면 생각을 바꾸는 것도 생각이라고 맺음"
-  ]
- },
- {
-  "id": "S6-G1-08",
-  "title": "Noah Picks His Own Game",
-  "short": "My Own Game",
-  "topic": "story",
-  "level": 1,
-  "season": 6,
-  "league": "Rookie League",
-  "pool": "game",
-  "dateAdded": "2026-12-31",
-  "status": "approved",
-  "lexileEst": "약 600~700L (추정)",
-  "source": "Claude 작성 (S6 초안 2026-12-31)",
-  "paragraphs": [
-   [
-    "At recess, everyone ran to play tag.",
-    "\"Come on, Noah!\" they called.",
-    "But Noah wanted to finish the long marble track he had started that morning.",
-    "His feet did not know which way to go."
-   ],
-   [
-    "\"If I don't play tag, will they still like me?\" he thought.",
-    "His tummy felt tight.",
-    "People like to belong to a group, so it is normal to worry when we are not in it.",
-    "But a worry is a feeling, not a fact."
-   ],
-   [
-    "Noah took a slow breath and asked himself, \"What do I want to do now?\"",
-    "The answer was easy.",
-    "\"I want to build now, but I will play with you tomorrow!\" he called.",
-    "\"Okay!\" his friends called back, and they kept running."
-   ],
-   [
-    "At first, Noah looked at them again and again.",
-    "Then he added a turn, a bridge, and a tall drop.",
-    "Soon he was thinking only about marbles, and the worry got smaller.",
-    "When the marble rolled all the way to the end, he jumped up and cheered.",
-    "Nobody else was watching, but he still felt proud."
-   ],
-   [
-    "After recess, Mia sat next to him, just like always.",
-    "\"What did you make?\" she asked.",
-    "His friends had not gone away.",
-    "The next day, Noah played tag because he wanted to, not because he was worried.",
-    "Sometimes a friend may feel sad when you say no, but kind words help.",
-    "Good friends can play together, and they can also play different games.",
-    "Both are okay!"
-   ]
-  ],
-  "questions": [
-   {
-    "qid": "q1",
-    "type": "main",
-    "difficulty": 2,
-    "prompt": "What is the main lesson of the story?",
-    "choices": [
-     "Building things is always better than playing tag with your friends.",
-     "You should do what the group does so that everyone will like you.",
-     "You should not tell your friends what you want.",
-     "You can choose your own game and still have good friends."
-    ],
-    "answer": 3,
-    "evidence": [],
-    "explain": "Noah chose his own game, and his friends still liked him."
-   },
-   {
-    "qid": "q2",
-    "type": "fact",
-    "difficulty": 1,
-    "prompt": "What did Noah do at recess on the first day?",
-    "choices": [
-     "He played tag with Mia.",
-     "He built a marble track.",
-     "He read a book in the classroom.",
-     "He went home early."
-    ],
-    "answer": 1,
-    "evidence": [
-     11,
-     14
-    ],
-    "explain": "Noah kept building his marble track while his friends played tag."
-   },
-   {
-    "qid": "q3",
-    "type": "sequence",
-    "difficulty": 2,
-    "prompt": "What did Noah do right after he took a slow breath?",
-    "choices": [
-     "He asked himself what he wanted to do.",
-     "He ran to play tag with everyone.",
-     "He sat next to Mia in the classroom.",
-     "He jumped up and cheered for his marble."
+     "An old Latin word",
+     "The name of a scientist",
+     "The first letter of a fruit",
+     "The name of a king"
     ],
     "answer": 0,
     "evidence": [
      9
     ],
-    "explain": "He took a slow breath and asked himself, \"What do I want to do now?\""
+    "explain": "Paragraph 2 says the K comes from an old Latin word, kalium."
+   },
+   {
+    "qid": "q3",
+    "type": "change",
+    "difficulty": 2,
+    "prompt": "How is potassium in food different from pure potassium?",
+    "choices": [
+     "Potassium in food is purple, but pure potassium is yellow.",
+     "Potassium in food is a metal, but pure potassium is a kind of fruit.",
+     "Potassium in food needs oil, but pure potassium needs water.",
+     "Potassium in food is safe, but pure potassium burns in water."
+    ],
+    "answer": 3,
+    "evidence": [
+     15,
+     13,
+     16
+    ],
+    "explain": "Pure potassium burns when it touches water. The potassium in food is joined with other things, so it is safe."
    },
    {
     "qid": "q4",
     "type": "inference",
-    "difficulty": 3,
-    "prompt": "What did Noah learn when Mia sat next to him after recess?",
+    "difficulty": 2,
+    "prompt": "What would most likely happen if a scientist dropped pure potassium into a cup of water?",
     "choices": [
-     "Mia did not like to play tag.",
-     "He had to give Mia his marbles.",
-     "His worry was a feeling, but it was not true.",
-     "He should always play alone from now on."
+     "It would turn into a piece of soft fruit.",
+     "It would sit quietly at the bottom of the cup.",
+     "It would fizz, get hot, and burn.",
+     "It would turn into oil after a few hours."
     ],
     "answer": 2,
     "evidence": [
-     8,
-     18,
-     20
+     13,
+     14
     ],
-    "explain": "Noah had worried that his friends would not like him. Mia sat next to him just like always, so the worry was not true."
+    "explain": "The passage says it fizzes, gets very hot, and burns if it touches water."
    },
    {
     "qid": "q5",
     "type": "vocab",
     "difficulty": 2,
-    "prompt": "Which can replace the words \"belong to\" in paragraph 2?",
+    "prompt": "Which can replace the word \"steady\" in paragraph 1?",
     "choices": [
-     "run away from",
-     "be a part of",
-     "be angry at",
-     "look for"
+     "loud and scary",
+     "even and regular",
+     "fast, then slow",
+     "weak and tired"
     ],
     "answer": 1,
     "evidence": [
-     7
+     4
     ],
-    "explain": "To belong to a group is to be a part of it.",
+    "explain": "A steady heartbeat goes on in an even way: beat, beat, beat.",
     "target": [
-     "belong to"
+     "steady"
     ]
    }
   ],
   "glossary": [
    {
-    "word": "recess",
+    "word": "element",
     "forms": [
-     "recess"
+     "element"
     ],
     "pos": "noun",
-    "en": "Play time at school.",
-    "ko": "쉬는 시간"
+    "en": "One of the basic things that everything is made of.",
+    "ko": "원소"
    },
    {
-    "word": "tag",
+    "word": "potassium",
     "forms": [
-     "tag"
+     "potassium"
     ],
     "pos": "noun",
-    "en": "A game where one person runs and touches others.",
-    "ko": "술래잡기"
+    "en": "An element with the symbol K.",
+    "ko": "칼륨"
    },
    {
-    "word": "marble",
+    "word": "nerve",
     "forms": [
-     "marble",
-     "marbles"
+     "nerves"
     ],
     "pos": "noun",
-    "en": "A small glass ball.",
-    "ko": "구슬"
+    "en": "A tiny path that carries messages in your body.",
+    "ko": "신경"
    },
    {
-    "word": "belong to",
+    "word": "steady",
     "forms": [
-     "belong to"
-    ],
-    "pos": "phrase",
-    "en": "To be a part of something.",
-    "ko": "~에 속하다"
-   },
-   {
-    "word": "worry",
-    "forms": [
-     "worry"
-    ],
-    "pos": "noun",
-    "en": "A feeling that something bad may happen.",
-    "ko": "걱정"
-   },
-   {
-    "word": "fact",
-    "forms": [
-     "fact"
-    ],
-    "pos": "noun",
-    "en": "Something that is true.",
-    "ko": "사실"
-   },
-   {
-    "word": "proud",
-    "forms": [
-     "proud"
+     "steady"
     ],
     "pos": "adjective",
-    "en": "Happy about what you did.",
-    "ko": "뿌듯한"
+    "en": "Even and regular.",
+    "ko": "고른, 일정한"
+   },
+   {
+    "word": "symbol",
+    "forms": [
+     "symbol"
+    ],
+    "pos": "noun",
+    "en": "A letter or picture that stands for something.",
+    "ko": "기호"
+   },
+   {
+    "word": "flame",
+    "forms": [
+     "flame",
+     "flames"
+    ],
+    "pos": "noun",
+    "en": "The hot, bright part of a fire.",
+    "ko": "불꽃"
+   },
+   {
+    "word": "fizz",
+    "forms": [
+     "fizzes",
+     "fizz"
+    ],
+    "pos": "verb",
+    "en": "To make many tiny bubbles.",
+    "ko": "쉬익 거품이 나다"
    }
   ],
-  "summary": "Noah wants to build a marble track, but everyone else plays tag. He worries that his friends will not like him. He takes a breath, asks himself what he wants, and tells his friends kindly. The worry gets smaller, and his friends are still his friends. Good friends can sometimes play different games.",
+  "summary": "Potassium is an element that helps your muscles, heart, and nerves. Its symbol is K, from the Latin word kalium. Pure potassium is a soft metal that burns in water, but the potassium in food is safe. Humphry Davy first found the pure metal in 1807.",
   "factNotes": [
-   "무리에 속하고 싶은 마음은 자연스러운 것이라고 먼저 인정하고, 걱정과 사실을 구분하게 함",
-   "혼자 노는 것이 더 낫다거나 친구가 와야 해결된다는 결론을 피함 (다음 날은 원해서 술래잡기를 함)",
-   "창작 이야기"
+   "기호 K = kalium, 1807년 Humphry Davy가 전기로 분리, 물과 반응해 보라색 불꽃 (RSC, LiveScience)",
+   "사촌 Edmund Davy의 증언: 기뻐서 방을 돌며 춤췄다고 전해짐. 지문은 His cousin said로 표기",
+   "섭취량이나 건강 효능 수치는 쓰지 않음"
+  ]
+ },
+ {
+  "id": "S6-G1-08",
+  "title": "Why Is It Night in New York?",
+  "short": "Time Zones",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-25",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S5 구성안 2026-12-25)",
+  "paragraphs": [
+   [
+    "Ben lives in Seoul, and his cousin Ella lives in New York.",
+    "One Saturday morning in winter, Ben called her at nine o'clock.",
+    "Ella was wearing pajamas, and the sky behind her was dark.",
+    "\"Good morning!\" said Ben.",
+    "\"It is not morning here,\" said Ella, laughing.",
+    "\"It is seven o'clock on Friday evening!\""
+   ],
+   [
+    "Why was the time so different?",
+    "Earth is a giant ball that spins all day long.",
+    "The side that faces the sun has day, and the other side has night.",
+    "When Seoul turns toward the sun, New York turns away from it."
+   ],
+   [
+    "Earth needs 24 hours to spin around once.",
+    "So people cut the world into parts called time zones, a bit like slices of an orange.",
+    "As you move from one zone to the next, the clock usually changes by one hour.",
+    "Places to the east see the sun first, so their clocks are ahead."
+   ],
+   [
+    "Guam is east of Korea, so its clocks are one hour ahead of Seoul.",
+    "When it is noon in Seoul, it is already one o'clock in Guam.",
+    "Japan has the same time as Korea.",
+    "China is very wide, but the whole country uses just one time.",
+    "In winter, New York is 14 hours behind Seoul."
+   ],
+   [
+    "Ben looked at his clock again and smiled.",
+    "\"You are still in yesterday!\" he said.",
+    "\"And you are already in tomorrow,\" said Ella.",
+    "\"So tell me, is Saturday fun?\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Earth spins, so different places have different times.",
+     "People in New York always sleep later than people in Seoul.",
+     "The sun moves around Earth one time every single day.",
+     "Every country in the world uses the same clock."
+    ],
+    "answer": 0,
+    "evidence": [],
+    "explain": "The story and the facts both show that Earth's spin gives different places different times."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "How is the time in Guam different from the time in Seoul?",
+    "choices": [
+     "Guam is 14 hours behind.",
+     "Guam is one whole day behind.",
+     "The time is the same.",
+     "Guam is one hour ahead."
+    ],
+    "answer": 3,
+    "evidence": [
+     15,
+     16
+    ],
+    "explain": "Paragraph 4 says clocks in Guam are one hour ahead of Seoul."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does the writer talk about slices of an orange?",
+    "choices": [
+     "To tell readers what Ella ate for dinner on Friday",
+     "To explain that Earth is orange when the sun shines on it",
+     "To help readers picture how the world is cut into time zones",
+     "To show that oranges grow in many different time zones all over the world"
+    ],
+    "answer": 2,
+    "evidence": [
+     12
+    ],
+    "explain": "Slices of an orange are easy to picture. They help us see how the world is cut into parts."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 2,
+    "prompt": "It is three o'clock in the afternoon in Seoul. What time is it in Guam?",
+    "choices": [
+     "Two o'clock in the afternoon",
+     "Four o'clock in the afternoon",
+     "Three o'clock in the afternoon",
+     "Three o'clock in the morning"
+    ],
+    "answer": 1,
+    "evidence": [
+     15,
+     16
+    ],
+    "explain": "Guam is one hour ahead. One hour after three o'clock is four o'clock."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"spins\" in paragraph 2?",
+    "choices": [
+     "turns around",
+     "jumps up high",
+     "grows bigger",
+     "stands still"
+    ],
+    "answer": 0,
+    "evidence": [
+     8
+    ],
+    "explain": "To spin is to turn around and around, like a basketball on a finger.",
+    "target": [
+     "spins"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "time zone",
+    "forms": [
+     "time zones"
+    ],
+    "pos": "phrase",
+    "en": "A part of the world where clocks show the same time.",
+    "ko": "시간대"
+   },
+   {
+    "word": "spin",
+    "forms": [
+     "spins",
+     "spin"
+    ],
+    "pos": "verb",
+    "en": "To turn around and around.",
+    "ko": "돌다"
+   },
+   {
+    "word": "ahead",
+    "forms": [
+     "ahead"
+    ],
+    "pos": "adverb",
+    "en": "In front, or later on the clock.",
+    "ko": "앞선, 빠른"
+   },
+   {
+    "word": "behind",
+    "forms": [
+     "behind"
+    ],
+    "pos": "adverb",
+    "en": "After, or earlier on the clock.",
+    "ko": "뒤처진, 늦은"
+   },
+   {
+    "word": "east",
+    "forms": [
+     "east"
+    ],
+    "pos": "noun",
+    "en": "The side where the sun comes up.",
+    "ko": "동쪽"
+   },
+   {
+    "word": "slice",
+    "forms": [
+     "slices"
+    ],
+    "pos": "noun",
+    "en": "A thin piece cut from something.",
+    "ko": "조각"
+   },
+   {
+    "word": "noon",
+    "forms": [
+     "noon"
+    ],
+    "pos": "noun",
+    "en": "Twelve o'clock in the day.",
+    "ko": "정오"
+   }
+  ],
+  "summary": "Ben in Seoul calls Ella in New York, where it is still the evening before. Earth spins, so some places have day while others have night. People cut the world into time zones. Guam is one hour ahead of Seoul, and Japan has the same time as Korea.",
+  "factNotes": [
+   "서울 UTC+9, 괌 UTC+10, 뉴욕 겨울 UTC-5 (시차 14시간), 일본은 한국과 같음, 중국은 단일 시간대 (timeanddate 계열)",
+   "토요일 오전 9시 서울 = 금요일 저녁 7시 뉴욕 (겨울)",
+   "30분 단위 시간대는 난도를 고려해 usually로만 표현함"
   ]
  }
 ]
