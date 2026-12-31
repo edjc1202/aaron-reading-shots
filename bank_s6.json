@@ -1708,5 +1708,860 @@
    "토요일 오전 9시 서울 = 금요일 저녁 7시 뉴욕 (겨울)",
    "30분 단위 시간대는 난도를 고려해 usually로만 표현함"
   ]
+ },
+ {
+  "id": "S6-G1-09",
+  "title": "How Does a Plane Stay Up?",
+  "short": "How Planes Fly",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "Evan looked out of the plane window at the long wing.",
+    "\"This plane is heavier than ten elephants,\" he said.",
+    "\"How can it stay up in the air?\"",
+    "His aunt Rosa was a pilot, and she loved that question."
+   ],
+   [
+    "At home, she turned on a fan and gave Evan a stiff card.",
+    "\"Hold it flat in the wind, and then tilt the front edge up a little,\" she said.",
+    "Evan felt the card push up against his hand.",
+    "\"The card is pushing the air down,\" said Aunt Rosa.",
+    "\"When you push the air down, the air pushes you up.\""
+   ],
+   [
+    "A plane's wings do the same thing.",
+    "First, the engines push the plane forward very fast.",
+    "Next, the wings turn the air that flows around them downward.",
+    "Then the air pushes the wings up.",
+    "This upward push is called lift.",
+    "When the lift is stronger than the plane's weight, the plane leaves the ground."
+   ],
+   [
+    "Many people think that the engines hold the plane up.",
+    "But engines mostly push it forward, and the wings do the lifting.",
+    "That is why a plane runs down a long runway before it takes off.",
+    "The faster the wings move through the air, the more lift they make."
+   ],
+   [
+    "Evan tried the card again with the fan on low.",
+    "This time, the push was weaker.",
+    "\"Less wind, less lift!\" he said.",
+    "Air feels like nothing, but moving air can hold up a giant plane."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Planes can fly because they are lighter than the air.",
+     "Wings push air down, and the air pushes the plane up.",
+     "Strong engines hold a plane up like a rope from the sky.",
+     "Fans are the best way to learn how to be a pilot."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage explains lift: the wings turn air downward, and the air pushes the wings up."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What do the engines mostly do?",
+    "choices": [
+     "They make the plane lighter.",
+     "They cool the air near the wings.",
+     "They push the plane forward.",
+     "They hold the plane up in the air."
+    ],
+    "answer": 2,
+    "evidence": [
+     11,
+     17
+    ],
+    "explain": "Engines mostly push the plane forward. The wings do the lifting."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "What happens right after the wings turn the air downward?",
+    "choices": [
+     "The air pushes the wings up.",
+     "The engines start for the first time.",
+     "The plane stops on the runway.",
+     "The plane becomes much heavier."
+    ],
+    "answer": 0,
+    "evidence": [
+     12,
+     13
+    ],
+    "explain": "First the engines push the plane forward, next the wings turn the air downward, and then the air pushes the wings up."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "What would most likely happen if a plane moved too slowly on the runway?",
+    "choices": [
+     "Its wings would push all the air up.",
+     "It would fly higher than other planes.",
+     "Its engines would lift it straight up into the sky.",
+     "It would not have enough lift to take off."
+    ],
+    "answer": 3,
+    "evidence": [
+     15,
+     19
+    ],
+    "explain": "Faster wings make more lift. A slow plane would not make enough lift to leave the ground."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"giant\" in paragraph 5?",
+    "choices": [
+     "very old",
+     "very big",
+     "very quiet",
+     "very fast"
+    ],
+    "answer": 1,
+    "evidence": [
+     23
+    ],
+    "explain": "Giant means very big.",
+    "target": [
+     "giant"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "wing",
+    "forms": [
+     "wing",
+     "wings"
+    ],
+    "pos": "noun",
+    "en": "The long, flat part of a plane or bird that helps it fly.",
+    "ko": "날개"
+   },
+   {
+    "word": "engine",
+    "forms": [
+     "engines"
+    ],
+    "pos": "noun",
+    "en": "A machine that makes something move.",
+    "ko": "엔진"
+   },
+   {
+    "word": "lift",
+    "forms": [
+     "lift"
+    ],
+    "pos": "noun",
+    "en": "The push from the air that holds a plane up.",
+    "ko": "양력"
+   },
+   {
+    "word": "tilt",
+    "forms": [
+     "tilt"
+    ],
+    "pos": "verb",
+    "en": "To lean one side up or down.",
+    "ko": "기울이다"
+   },
+   {
+    "word": "weight",
+    "forms": [
+     "weight"
+    ],
+    "pos": "noun",
+    "en": "How heavy something is.",
+    "ko": "무게"
+   },
+   {
+    "word": "runway",
+    "forms": [
+     "runway"
+    ],
+    "pos": "noun",
+    "en": "The long road where planes take off and land.",
+    "ko": "활주로"
+   },
+   {
+    "word": "pilot",
+    "forms": [
+     "pilot"
+    ],
+    "pos": "noun",
+    "en": "A person who flies a plane.",
+    "ko": "조종사"
+   }
+  ],
+  "summary": "A plane's engines push it forward very fast. The wings turn the air downward, and the air pushes the wings up. This push is called lift. When lift is stronger than the plane's weight, the plane leaves the ground. Faster wings make more lift, so planes need long runways.",
+  "factNotes": [
+   "양력은 날개가 공기의 흐름을 아래로 꺾고 그 반작용으로 생김 (NASA Glenn, NASA Wright Flyer 자료)",
+   "'날개 윗면 길이가 길어 공기가 빨리 가서 동시에 만난다'는 설명은 NASA가 틀린 이론으로 분류하므로 쓰지 않음",
+   "소형 제트 여객기도 약 60~70톤이고 코끼리는 약 5톤이므로 어떤 여객기에도 맞는 10마리로 표현 (당사 판단)",
+   "차창 밖으로 손을 내미는 실험은 위험하므로 선풍기와 카드로 바꿈",
+   "시즌 1 라이트 형제 지문(시험과 개선)과 이어짐"
+  ]
+ },
+ {
+  "id": "S6-G1-10",
+  "title": "Why Is It Sunny Above the Clouds?",
+  "short": "Above the Clouds",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "It was raining hard when Yuna's plane took off.",
+    "The plane went up into thick, gray clouds and shook a little.",
+    "Then, suddenly, the sky was bright blue!",
+    "\"Where did the rain go?\" asked Yuna."
+   ],
+   [
+    "The air around Earth is like a cake with layers.",
+    "We live in the lowest layer, called the troposphere.",
+    "Almost all of the water vapor in the air is in this layer.",
+    "Water vapor is water that has become a gas you cannot see.",
+    "When the Sun warms the ground, warm air rises and carries water vapor up.",
+    "High in the sky, the air gets cold, and the vapor turns into tiny drops.",
+    "Many drops together make a cloud, and rain falls from clouds."
+   ],
+   [
+    "Big jets fly about ten kilometers high.",
+    "That is near the top of the weather layer, or just above it in the stratosphere.",
+    "Very little water vapor gets up there, so there are few clouds.",
+    "The air is usually calmer, too, so the plane shakes less."
+   ],
+   [
+    "Flying high also saves fuel.",
+    "The air is thin there, which means there is less of it, so a plane can move through it more easily.",
+    "But the sky up there is not always perfect.",
+    "Some storm clouds grow very tall, so pilots watch the weather and fly around them.",
+    "A plane can still shake sometimes, and that is why we wear seat belts."
+   ],
+   [
+    "Yuna looked down at the white clouds.",
+    "It was still raining on the people below.",
+    "But the Sun had been shining above the clouds all the time."
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Rain stops falling everywhere on Earth as soon as a plane takes off.",
+     "Planes fly high because they need to be closer to the hot Sun.",
+     "Pilots can make clouds go away.",
+     "Most weather is in the lowest layer, so it is often clear high above."
+    ],
+    "answer": 3,
+    "evidence": [],
+    "explain": "Most water vapor and clouds are in the lowest layer, so the sky is often clear where big jets fly."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "What is water vapor?",
+    "choices": [
+     "Water that has become a gas",
+     "Rain that has turned into ice",
+     "A layer of cake in the sky",
+     "Smoke from a big jet"
+    ],
+    "answer": 0,
+    "evidence": [
+     8
+    ],
+    "explain": "Paragraph 2 says water vapor is water that has become a gas you cannot see."
+   },
+   {
+    "qid": "q3",
+    "type": "sequence",
+    "difficulty": 3,
+    "prompt": "What happens right after warm air carries water vapor up high?",
+    "choices": [
+     "Rain falls from the clouds.",
+     "The Sun warms the ground for the first time.",
+     "The vapor gets cold and turns into tiny drops.",
+     "The plane flies around a tall storm cloud."
+    ],
+    "answer": 2,
+    "evidence": [
+     9,
+     10
+    ],
+    "explain": "High in the sky the air is cold, so the vapor turns into tiny drops. After that, the drops make a cloud, and rain can fall."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why does the writer say the sky up high is \"not always perfect\"?",
+    "choices": [
+     "The Sun sometimes stops shining there.",
+     "Tall storm clouds and bumps can still happen.",
+     "Big jets are not able to fly that high.",
+     "It rains up there much more than it does below."
+    ],
+    "answer": 1,
+    "evidence": [
+     18,
+     19,
+     20
+    ],
+    "explain": "Some storm clouds grow very tall, and a plane can still shake sometimes."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"calmer\" in paragraph 3?",
+    "choices": [
+     "more quiet and still",
+     "much hotter than before",
+     "full of water",
+     "harder to see"
+    ],
+    "answer": 0,
+    "evidence": [
+     15
+    ],
+    "explain": "Calmer air is more quiet and still, so the plane shakes less.",
+    "target": [
+     "calmer"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "layer",
+    "forms": [
+     "layer",
+     "layers"
+    ],
+    "pos": "noun",
+    "en": "One flat part on top of another.",
+    "ko": "층"
+   },
+   {
+    "word": "troposphere",
+    "forms": [
+     "troposphere"
+    ],
+    "pos": "noun",
+    "en": "The lowest layer of air, where most weather happens.",
+    "ko": "대류권"
+   },
+   {
+    "word": "stratosphere",
+    "forms": [
+     "stratosphere"
+    ],
+    "pos": "noun",
+    "en": "The layer of air above the weather layer.",
+    "ko": "성층권"
+   },
+   {
+    "word": "water vapor",
+    "forms": [
+     "water vapor"
+    ],
+    "pos": "phrase",
+    "en": "Water that is a gas in the air.",
+    "ko": "수증기"
+   },
+   {
+    "word": "fuel",
+    "forms": [
+     "fuel"
+    ],
+    "pos": "noun",
+    "en": "Something that burns to make a machine go.",
+    "ko": "연료"
+   },
+   {
+    "word": "thin",
+    "forms": [
+     "thin"
+    ],
+    "pos": "adjective",
+    "en": "Not having much air in it.",
+    "ko": "(공기가) 희박한"
+   },
+   {
+    "word": "calm",
+    "forms": [
+     "calmer"
+    ],
+    "pos": "adjective",
+    "en": "Quiet and still.",
+    "ko": "잔잔한"
+   }
+  ],
+  "summary": "The lowest layer of air has almost all of the water vapor, so most clouds and rain are there. Big jets fly near the top of this layer or just above it. Very little water vapor gets up there, so it is usually clear and calm. Pilots still watch for tall storm clouds.",
+  "factNotes": [
+   "대류권에 수증기의 약 99%가 있고 대부분의 날씨가 일어남 (UNEP Ozone Secretariat)",
+   "성층권 바닥은 중위도에서 약 10km, 적도 근처에서는 더 높음 (UCAR). 그래서 여객기 위치를 near the top or just above로 씀",
+   "여객기 순항 고도는 약 10~13km (Travel+Leisure)",
+   "높은 폭풍 구름과 맑은 하늘의 흔들림도 있어 usually로 한정함",
+   "비행 중 불안을 키우지 않게 안전벨트와 조종사의 역할을 함께 설명함"
+  ]
+ },
+ {
+  "id": "S6-G1-11",
+  "title": "Ready for the Sea",
+  "short": "Life Jackets",
+  "topic": "science",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "Sofia and her grandpa were getting on a big ferry.",
+    "She saw a sign for life jackets and orange lifeboats on the side.",
+    "\"Is something bad going to happen?\" she asked.",
+    "\"No,\" said Grandpa. \"They are like seat belts in a car.",
+    "We almost never need them, but we are always ready.\""
+   ],
+   [
+    "A life jacket is filled with foam or air.",
+    "These are very light for their size, so water pushes them up.",
+    "The jacket holds your head above the water so that you can breathe.",
+    "Even good swimmers need one, because anyone can get tired or cold."
+   ],
+   [
+    "A lifeboat has a different job.",
+    "Water takes heat from your body much faster than air does.",
+    "If people must leave a ship, a lifeboat keeps them out of the cold water until help comes."
+   ],
+   [
+    "More than 100 years ago, some big ships did not have enough lifeboats for everyone.",
+    "After a famous ship had an accident in 1912, many countries held a meeting in London.",
+    "They agreed that a ship should have a place in a lifeboat for every person.",
+    "They learned from a mistake and made the sea safer."
+   ],
+   [
+    "\"So what should I do?\" asked Sofia.",
+    "\"Three things,\" said Grandpa.",
+    "\"Find the life jackets, choose one that fits you, and listen to the crew.\"",
+    "Sofia found the jackets under the seats, and Grandpa showed her how the buckle works.",
+    "Then they went outside together to watch the waves.",
+    "\"I am not scared,\" she said. \"I am ready!\""
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Ferries are dangerous, so people should not ride on them.",
+     "Only people who cannot swim need to know about life jackets.",
+     "Life jackets and lifeboats help people stay safe and ready at sea.",
+     "Orange is the best color for a boat."
+    ],
+    "answer": 2,
+    "evidence": [],
+    "explain": "The passage explains how life jackets and lifeboats work and how to be ready."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Why does water push a life jacket up?",
+    "choices": [
+     "It is bright orange.",
+     "It is very light for its size.",
+     "It is tied to a big lifeboat.",
+     "It is full of warm water."
+    ],
+    "answer": 1,
+    "evidence": [
+     7
+    ],
+    "explain": "Foam and air are very light for their size, so water pushes them up."
+   },
+   {
+    "qid": "q3",
+    "type": "role",
+    "difficulty": 3,
+    "prompt": "Why does Grandpa talk about seat belts?",
+    "choices": [
+     "To show that we get ready even when nothing is wrong",
+     "To explain that ferries have the same seats as cars do",
+     "To tell Sofia to stay in her seat until the ferry stops",
+     "To show that cars are safer than ships and planes"
+    ],
+    "answer": 0,
+    "evidence": [
+     4,
+     5
+    ],
+    "explain": "We wear seat belts to be ready, not because we think something bad will happen. Life jackets are the same."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "A strong swimmer says, \"I don't need a life jacket.\" What would Grandpa most likely say?",
+    "choices": [
+     "\"You only need one at night.\"",
+     "\"You are right, because good swimmers never get tired.\"",
+     "\"You only need to look at the lifeboat.\"",
+     "\"You do, because anyone can get tired or cold.\""
+    ],
+    "answer": 3,
+    "evidence": [
+     9
+    ],
+    "explain": "Paragraph 2 says even good swimmers need one, because anyone can get tired or cold."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"crew\" in paragraph 5?",
+    "choices": [
+     "people who work on the ship",
+     "people who like to swim in the sea",
+     "children on a trip",
+     "birds near the water"
+    ],
+    "answer": 0,
+    "evidence": [
+     19
+    ],
+    "explain": "The crew are the people who work on the ship.",
+    "target": [
+     "crew"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "ferry",
+    "forms": [
+     "ferry"
+    ],
+    "pos": "noun",
+    "en": "A ship that takes people across the water.",
+    "ko": "여객선"
+   },
+   {
+    "word": "life jacket",
+    "forms": [
+     "life jacket",
+     "life jackets"
+    ],
+    "pos": "phrase",
+    "en": "A jacket that helps you float.",
+    "ko": "구명조끼"
+   },
+   {
+    "word": "lifeboat",
+    "forms": [
+     "lifeboat",
+     "lifeboats"
+    ],
+    "pos": "noun",
+    "en": "A small boat that keeps people safe if they leave a ship.",
+    "ko": "구명보트"
+   },
+   {
+    "word": "foam",
+    "forms": [
+     "foam"
+    ],
+    "pos": "noun",
+    "en": "A soft material with many tiny air bubbles.",
+    "ko": "폼, 스펀지 소재"
+   },
+   {
+    "word": "crew",
+    "forms": [
+     "crew"
+    ],
+    "pos": "noun",
+    "en": "The people who work on a ship or plane.",
+    "ko": "승무원"
+   },
+   {
+    "word": "buckle",
+    "forms": [
+     "buckle"
+    ],
+    "pos": "noun",
+    "en": "The part that closes a belt or jacket.",
+    "ko": "버클"
+   },
+   {
+    "word": "heat",
+    "forms": [
+     "heat"
+    ],
+    "pos": "noun",
+    "en": "The feeling of being warm.",
+    "ko": "열"
+   }
+  ],
+  "summary": "A life jacket is light for its size, so water pushes it up and keeps your head above the water. A lifeboat keeps people out of cold water. In 1914, countries agreed that ships should have a lifeboat place for everyone. Find the jackets, choose one that fits, and listen to the crew.",
+  "factNotes": [
+   "구명조끼는 물보다 밀도가 낮은 재료로 상체와 머리를 띄움 (American Nautical Services)",
+   "미국 해안경비대 통계에서 익사자의 80% 이상이 구명조끼 미착용 (국립아카데미, 메인주). 겁을 줄 수 있어 지문에는 넣지 않음",
+   "1914년 런던 협약(SOLAS)이 탑승자 전원의 구명정 자리를 원칙으로 정함 (IMO, 영국 국립문서보관소). 1차 세계대전으로 바로 시행되지 못해 agreed로 표현함",
+   "타이타닉 이름과 사망자 수는 쓰지 않음",
+   "동빈이가 배 침몰을 여러 번 걱정한 기록이 있어 '걱정'을 '준비'로 바꾸는 흐름으로 씀"
+  ]
+ },
+ {
+  "id": "S6-G1-12",
+  "title": "Why Do Dolphins Live Together?",
+  "short": "Dolphin Pods",
+  "topic": "nature",
+  "level": 1,
+  "season": 6,
+  "league": "Rookie League",
+  "pool": "game",
+  "dateAdded": "2026-12-31",
+  "status": "approved",
+  "lexileEst": "약 600~700L (추정)",
+  "source": "Claude 작성 (S6 초안 2026-12-31)",
+  "paragraphs": [
+   [
+    "Dolphins look like fish, but they are mammals like us.",
+    "They swim up to the surface to breathe air.",
+    "Most dolphins live in groups called pods.",
+    "Why is it good to live together?"
+   ],
+   [
+    "First, a pod is safer.",
+    "Many dolphins can watch for sharks better than one can.",
+    "Second, they can hunt as a team.",
+    "Some dolphins swim around a group of fish and push them into a tight ball.",
+    "Then they take turns eating.",
+    "Third, baby dolphins can stay close to their mothers and learn from them."
+   ],
+   [
+    "To live in a group, you need to know who is who.",
+    "Each bottlenose dolphin makes its own special whistle, almost like a name.",
+    "Other dolphins know that whistle, and some can remember it for many years.",
+    "When dolphins lose each other, they whistle more to get back together."
+   ],
+   [
+    "Dolphins can also use tools.",
+    "In Shark Bay, Australia, some dolphins put a sea sponge on their nose.",
+    "The sponge protects the nose while they look for fish on the rough sea floor.",
+    "Young dolphins learn this trick from their mothers."
+   ],
+   [
+    "So how smart are dolphins?",
+    "They can learn, remember, and work together very well.",
+    "But it is hard to say which animal is the smartest, because each animal is good at different things.",
+    "Some scientists think that living in groups helped dolphins become so smart.",
+    "After all, you have to think a lot to be a good teammate!"
+   ]
+  ],
+  "questions": [
+   {
+    "qid": "q1",
+    "type": "main",
+    "difficulty": 2,
+    "prompt": "What is the main idea of the passage?",
+    "choices": [
+     "Dolphins are fish that like to swim near sharks in Australia.",
+     "Dolphins live and learn together, and they are very smart.",
+     "Dolphins are the smartest animals in the whole world.",
+     "Dolphins should live alone so that they can find more food."
+    ],
+    "answer": 1,
+    "evidence": [],
+    "explain": "The passage tells why dolphins live in pods and gives examples of how smart they are."
+   },
+   {
+    "qid": "q2",
+    "type": "fact",
+    "difficulty": 1,
+    "prompt": "Why do some dolphins put a sponge on their nose?",
+    "choices": [
+     "To protect it while they look for fish",
+     "To clean the sand off the rough sea floor",
+     "To make a louder whistle",
+     "To hide from their mothers"
+    ],
+    "answer": 0,
+    "evidence": [
+     17
+    ],
+    "explain": "Paragraph 4 says the sponge protects the nose on the rough sea floor."
+   },
+   {
+    "qid": "q3",
+    "type": "not",
+    "difficulty": 2,
+    "prompt": "Which is NOT given as a reason why dolphins live in pods?",
+    "choices": [
+     "They can watch for sharks.",
+     "They can hunt as a team.",
+     "Babies can learn from their mothers.",
+     "They can keep the water warm."
+    ],
+    "answer": 3,
+    "evidence": [
+     6,
+     7,
+     10
+    ],
+    "explain": "The passage tells about safety, hunting, and learning. It does not say anything about warm water."
+   },
+   {
+    "qid": "q4",
+    "type": "inference",
+    "difficulty": 3,
+    "prompt": "Why is a special whistle useful in a big pod?",
+    "choices": [
+     "It scares the fish away.",
+     "It helps a dolphin breathe under water for hours.",
+     "It helps dolphins know who is who.",
+     "It makes the sharks fall asleep."
+    ],
+    "answer": 2,
+    "evidence": [
+     11,
+     12
+    ],
+    "explain": "The whistle is almost like a name, so dolphins can know who is who in the group."
+   },
+   {
+    "qid": "q5",
+    "type": "vocab",
+    "difficulty": 2,
+    "prompt": "Which can replace the word \"trick\" in paragraph 4?",
+    "choices": [
+     "mean joke on a friend",
+     "loud sound",
+     "clever way to do something",
+     "kind of food"
+    ],
+    "answer": 2,
+    "evidence": [
+     18
+    ],
+    "explain": "Here, a trick is a clever way to do something.",
+    "target": [
+     "trick"
+    ]
+   }
+  ],
+  "glossary": [
+   {
+    "word": "mammal",
+    "forms": [
+     "mammals"
+    ],
+    "pos": "noun",
+    "en": "An animal that breathes air and feeds milk to its babies.",
+    "ko": "포유류"
+   },
+   {
+    "word": "pod",
+    "forms": [
+     "pods",
+     "pod"
+    ],
+    "pos": "noun",
+    "en": "A group of dolphins.",
+    "ko": "(돌고래) 무리"
+   },
+   {
+    "word": "surface",
+    "forms": [
+     "surface"
+    ],
+    "pos": "noun",
+    "en": "The top of the water.",
+    "ko": "수면"
+   },
+   {
+    "word": "whistle",
+    "forms": [
+     "whistle"
+    ],
+    "pos": "noun",
+    "en": "A high sound.",
+    "ko": "휘파람 소리"
+   },
+   {
+    "word": "sea sponge",
+    "forms": [
+     "sea sponge"
+    ],
+    "pos": "phrase",
+    "en": "A soft sea animal with many holes.",
+    "ko": "해면"
+   },
+   {
+    "word": "tool",
+    "forms": [
+     "tools"
+    ],
+    "pos": "noun",
+    "en": "Something you use to do a job.",
+    "ko": "도구"
+   },
+   {
+    "word": "sea floor",
+    "forms": [
+     "sea floor"
+    ],
+    "pos": "phrase",
+    "en": "The bottom of the sea.",
+    "ko": "바다 밑바닥"
+   }
+  ],
+  "summary": "Dolphins are mammals that live in groups called pods. In a pod they can watch for sharks, hunt as a team, and learn from their mothers. Each bottlenose dolphin has its own whistle, almost like a name. Some use sponges as tools. Living in groups may have helped dolphins become smart.",
+  "factNotes": [
+   "병코돌고래는 무리(pod)로 이동하고 사냥함 (스미스소니언)",
+   "고유 휘파람은 이름처럼 쓰임 (Smithsonian Magazine, National Geographic). 20년가량 기억한 연구가 있어 for many years로 표현함",
+   "샤크만 돌고래 일부(약 5%)가 해면을 도구로 쓰며 어미에게 배움 (CBC, UNSW). 그래서 some으로 한정함",
+   "거울 실험은 해석에 이견이 있어 넣지 않음",
+   "무리 생활이 지능을 키웠다는 것은 가설이므로 Some scientists think로 씀",
+   "무리 생활의 장점만 말해 '혼자는 나쁘다'로 읽히지 않는지 점검함. 시즌 5 친구 이야기 2편과 함께 읽기 좋음"
+  ]
  }
 ]
