@@ -763,7 +763,8 @@
    {
     "word": "trust",
     "forms": [
-     "trust"
+     "trust",
+     "Trust"
     ],
     "pos": "noun",
     "en": "Believing that someone is honest and good.",
@@ -2977,7 +2978,8 @@
    {
     "word": "housing",
     "forms": [
-     "housing"
+     "housing",
+     "Housing"
     ],
     "pos": "noun",
     "en": "Homes for people to live in.",
@@ -5724,8 +5726,10 @@
     "After that, more and more AI researchers began using GPUs."
    ],
    [
-    "Today, large AI systems that answer questions, translate languages, and help doctors are often trained on thousands of Nvidia chips working together.",
-    "Nvidia designs these chips, but factories run by other companies, such as TSMC in Taiwan, usually build them.",
+    "Today, large AI systems can answer questions, translate languages, and help doctors.",
+    "They are often trained on thousands of Nvidia chips working together.",
+    "Nvidia designs these chips.",
+    "Factories run by other companies, such as TSMC in Taiwan, usually build them.",
     "Because so many companies want them, Nvidia became one of the most valuable companies in the world.",
     "Its story shows how a tool made for fun can end up changing science and technology."
    ]
@@ -5776,7 +5780,8 @@
     ],
     "answer": 0,
     "evidence": [
-     15
+     16,
+     17
     ],
     "explain": "Paragraph 4 says factories run by other companies, such as TSMC, usually build Nvidia's chips."
    },

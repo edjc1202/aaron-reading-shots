@@ -1309,7 +1309,7 @@
     "Then she felt strange inside."
    ],
    [
-    "After lunch, she told her teacher, Ms. Park.",
+    "After lunch, she told her teacher, Ms. Park, what had happened.",
     "\"That happens to many people,\" said Ms. Park.",
     "\"Scientists once gave picture books to groups of four children.",
     "Three books were the same, but one was secretly different.",
@@ -1324,7 +1324,7 @@
    ],
    [
     "The next day, Ruby sat down next to Leo.",
-    "\"I changed my mind,\" she said kindly.",
+    "\"I changed my mind,\" she said quietly, so only Leo could hear.",
     "\"I think a whale is a mammal, because it breathes air and feeds milk to its babies.\"",
     "\"Really? Then what is the biggest fish?\" asked Leo.",
     "\"I think it is the whale shark, but let's check!\" said Ruby."
@@ -1347,11 +1347,11 @@
      "You should never agree with anything that your friends say.",
      "Whales and sharks are the most interesting animals in the sea.",
      "You should stop and think before you repeat what others say.",
-     "It is best to eat lunch alone."
+     "You should tell your friends every time they make a mistake."
     ],
     "answer": 2,
     "evidence": [],
-    "explain": "Ruby learns to ask herself, \"Do I really think so?\" before she repeats what her friends say."
+    "explain": "Ruby learns to ask herself, \"Do I really think so?\" before she repeats what her friends say. The story does not say that we must point out every mistake."
    },
    {
     "qid": "q2",
@@ -1546,8 +1546,9 @@
     "\"What did you make?\" she asked.",
     "His friends had not gone away.",
     "The next day, Noah played tag because he wanted to, not because he was worried.",
+    "Sometimes a friend may feel sad when you say no, but kind words help.",
     "Good friends can play together, and they can also play different games.",
-    "Both are okay."
+    "Both are okay!"
    ]
   ],
   "questions": [
@@ -1575,11 +1576,11 @@
      "He played tag with Mia.",
      "He built a marble track.",
      "He read a book in the classroom.",
-     "He watched his friends all day."
+     "He went home early."
     ],
     "answer": 1,
     "evidence": [
-     3,
+     11,
      14
     ],
     "explain": "Noah kept building his marble track while his friends played tag."
