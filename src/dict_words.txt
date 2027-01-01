@@ -1,0 +1,470 @@
+# Extra dictionary words (2027-01-01). One per line: word|pos|English meaning|Korean|extra forms (comma separated, optional)
+# pos: n v adj adv other. Forms (plural, past, -ing) are added by src/dict_build.py.
+according|other|"According to" a story or a person means that is what the story or person says.|~에 따르면
+address|n|Your address is the name of the street and town where you live.|주소
+advanced|adj|Advanced means very new and better than older ones.|발전된, 첨단의
+agreement|n|An agreement is a promise that two or more people or countries make together.|합의, 협정
+alarm|n|An alarm is a loud sound that warns you or wakes you up.|경보, 알람
+although|other|Although means "but" or "even if". It joins two ideas that are different.|비록 ~이지만
+altogether|adv|Altogether means when you count everything.|모두 합쳐
+aren't|other|Aren't is a short way to say "are not".|~이 아니다
+artist|n|An artist is a person who makes art, like paintings or music.|예술가, 화가
+aunt|n|Your aunt is the sister of your mom or dad.|이모, 고모
+avoid|v|To avoid something means to stay away from it or try not to do it.|피하다
+banana|n|A banana is a long, curved fruit with a yellow skin.|바나나
+band|n|A band is a group of people who play music together.|밴드, 악단
+bandage|n|A bandage is a strip of cloth that you put over a cut to protect it.|붕대, 밴드
+bare|adj|Bare means not covered. Bare feet have no shoes or socks on.|맨, 벌거벗은
+bat|n|A bat is a long stick used to hit a ball in some sports.|방망이, 배트
+battery|n|A battery holds electricity and gives power to things like phones and toys.|배터리, 건전지
+bee|n|A bee is a small flying insect that makes honey.|벌
+behavior|n|Your behavior is the way you act.|행동
+bell|n|A bell is a metal thing that makes a ringing sound.|종, 방울
+berry|n|A berry is a small, soft, juicy fruit.|베리, 작은 열매
+blast|v|To blast means to burst out with great force.|세차게 터져 나오다
+bleed|v|To bleed means that blood comes out of your body.|피가 나다|bled
+bomb|n|A bomb is a weapon that explodes and breaks things.|폭탄
+boot|n|A boot is a strong shoe that covers your foot and ankle.|부츠, 장화
+bottlenose|adj|A bottlenose dolphin is a common kind of dolphin with a short, round nose.|병코(돌고래)
+bowl|n|A bowl is a deep, round dish.|그릇
+breaststroke|n|Breaststroke is a way of swimming. You push both arms forward and kick like a frog.|평영
+bump|v|To bump means to hit or knock against something.|부딪히다
+buyer|n|A buyer is a person who buys something.|사는 사람, 구매자
+cabbage|n|A cabbage is a round vegetable with many leaves.|양배추, 배추
+camera|n|A camera is a tool for taking photos or videos.|카메라
+can't|other|Can't is a short way to say "cannot".|~할 수 없다
+cap|n|A cap is a small lid on a bottle. A cap can also be a soft hat.|뚜껑, 모자
+cartoon|n|A cartoon is a funny drawing or a film made with drawings.|만화
+carving|n|A carving is a picture or shape cut into stone or wood.|조각, 새긴 그림
+casino|n|A casino is a place where grown-ups play games to try to win money.|카지노
+chamber|n|A chamber is a closed space or room.|방, 공간
+chase|v|To chase means to run after someone or something to catch it.|쫓다
+cheap|adj|Cheap means it does not cost much money.|값싼
+cheerleader|n|A cheerleader is a person who dances and shouts to cheer for a team.|치어리더
+chew|v|To chew means to bite food again and again in your mouth.|씹다
+chop|v|To chop means to cut something into pieces.|썰다, 자르다
+clap|v|To clap means to hit your hands together to make a sound.|박수 치다
+click|v|To click means to press a button on a mouse or a screen.|클릭하다
+cloth|n|Cloth is soft material used to make clothes.|천, 옷감
+clothes|n|Clothes are the things you wear, like shirts and pants.|옷|clothing
+clump|n|A clump is a group of plants or things that grow or stick close together.|덩어리, 무더기
+coal|n|Coal is a hard black rock that people burn to make heat and electricity.|석탄
+comfort|n|Comfort is the feeling of being relaxed and not in pain.|편안함
+comfy|adj|Comfy is a short word for comfortable. It means soft and pleasant.|편안한
+comic|n|A comic book tells a story with many pictures.|만화(책)
+conduct|v|To conduct electricity or heat means to let it pass through.|(전기·열을) 전달하다
+cookie|n|A cookie is a small, sweet, flat cake.|쿠키
+correct|adj|Correct means right, with no mistakes.|올바른, 맞는
+cost|v|To cost means to have a price. The cost is how much money you must pay.|값이 ~이다, 비용
+costly|adj|Costly means it costs a lot of money.|값비싼
+county|n|A county is one part of a country, with its own towns and villages.|군(행정 구역)
+covalent|adj|A covalent bond is made when atoms share electrons.|공유(결합)의
+cricket|n|Cricket is a team sport played with a bat and a ball.|크리켓
+cruel|adj|Cruel means very unkind and hurting others.|잔인한, 못된
+cry|v|To cry means that tears come from your eyes because you are sad or hurt.|울다
+curtain|n|A curtain is a piece of cloth that hangs over a window.|커튼
+dear|adj|Dear is a kind word that you write before a name at the start of a letter.|~에게(편지 첫머리)
+decade|n|A decade is ten years.|10년
+destroy|v|To destroy means to break something so badly that it cannot be used.|파괴하다
+dip|v|To dip means to put something into a liquid for a short time.|살짝 담그다
+direct|adj|Direct means going straight, without turning or stopping.|곧은, 직접적인
+dirt|n|Dirt is dust, soil, or mud that makes things unclean.|흙, 먼지, 때
+dirty|adj|Dirty means not clean.|더러운
+don't|other|Don't is a short way to say "do not".|~하지 않다
+double|v|To double means to become two times as big or as many.|두 배가 되다
+downward|adv|Downward means toward a lower place.|아래쪽으로
+drip|v|To drip means to fall in small drops.|똑똑 떨어지다
+drum|n|A drum is a round instrument that you hit to make a sound.|북, 드럼
+eighty|n|Eighty is the number 80.|80, 여든
+elementary|adj|Elementary school is the first school for children, before middle school.|초등(학교)의
+elephant|n|An elephant is a very big gray animal with a long nose called a trunk.|코끼리
+emergency|n|An emergency is a sudden, dangerous time when people need help fast.|비상 상황
+equal|adj|Equal means the same in size, number, or amount.|같은, 똑같은
+especially|adv|Especially means more than others, or most of all.|특히
+eventually|adv|Eventually means in the end, after a long time.|결국, 마침내
+experience|n|An experience is something that happens to you or something you do.|경험
+fail|v|To fail means to not do what you tried to do.|실패하다
+fear|n|Fear is the feeling of being afraid.|두려움|feared
+feature|n|A feature is a special part of something that people notice.|특징
+fifties|n|A person in their fifties is between 50 and 59 years old.|50대
+fifty|n|Fifty is the number 50.|50, 쉰
+firework|n|A firework makes bright colors and loud bangs in the night sky.|불꽃놀이, 폭죽
+flower|n|A flower is the pretty, colorful part of a plant.|꽃
+fool|v|To fool someone means to trick them.|속이다
+forever|adv|Forever means for all time, without an end.|영원히
+forty|n|Forty is the number 40.|40, 마흔
+frog|n|A frog is a small animal that jumps and lives near water.|개구리
+fried|adj|Fried food is cooked in hot oil.|튀긴|fry,fries,frying
+fully|adv|Fully means completely, all the way.|완전히
+global|adj|Global means about the whole world.|지구 전체의, 세계적인
+golf|n|Golf is a sport. You hit a small ball into holes with a long stick called a club.|골프
+golfer|n|A golfer is a person who plays golf.|골프 선수
+gram|n|A gram is a very small unit of weight. A paper clip weighs about one gram.|그램
+grandpa|n|Grandpa is a friendly name for your grandfather.|할아버지
+grandparent|n|Your grandparents are the parents of your mom or dad.|조부모
+graph|n|A graph is a picture that shows numbers with lines or bars.|그래프
+gum|n|Gum is a soft, sweet thing that you chew but do not swallow.|껌
+gut|n|Your gut is the long tube inside your body where food goes after your stomach.|장, 창자
+halfway|adv|Halfway means in the middle between two places or times.|중간에
+hall|n|A hall is a big room or building. A Hall of Fame honors the best people in a sport.|홀, 전당
+handle|n|A handle is the part of a thing that you hold with your hand.|손잡이
+happily|adv|Happily means in a happy way.|기쁘게, 행복하게
+healthy|adj|Healthy means good for your body, or strong and not sick.|건강한, 건강에 좋은
+heater|n|A heater is a machine that makes air or water warm.|난방기, 히터
+helios|n|Helios is the Greek word for the Sun.|헬리오스(그리스어로 태양)
+helper|n|A helper is a person who helps someone.|도와주는 사람
+honey|n|Honey is the sweet, sticky food that bees make.|꿀
+honk|v|To honk means to make a loud sound with a car horn.|경적을 울리다
+hotel|n|A hotel is a building where people pay to sleep when they travel.|호텔
+hug|v|To hug means to put your arms around someone and hold them.|껴안다
+hunter|n|A hunter is a person or an animal that catches other animals for food.|사냥꾼
+hydrogenated|adj|Hydrogenated oil is oil that was changed by adding hydrogen.|수소를 첨가한
+image|n|An image is a picture.|이미지, 그림
+improve|v|To improve means to get better or to make something better.|나아지다, 개선하다
+incredibly|adv|Incredibly means very, very much.|믿을 수 없을 만큼, 매우
+indicate|v|To indicate means to show something.|나타내다, 가리키다
+intellectual|adj|Intellectual means about thinking and ideas. Intellectual property is ideas that belong to someone.|지적인
+intelligence|n|Intelligence is the ability to learn, think, and understand.|지능
+interested|adj|If you are interested in something, you want to know more about it.|관심 있는
+interesting|adj|Interesting means it makes you want to know more.|흥미로운|interestingly
+internet|n|The internet connects computers all over the world so people can share things.|인터넷
+ionic|adj|An ionic bond is made when one atom gives electrons to another atom.|이온(결합)의
+itchy|adj|Itchy means your skin feels like you want to scratch it.|가려운
+jacket|n|A jacket is a short coat.|재킷, 윗옷
+jingle|v|To jingle means to make a light ringing sound, like small bells.|딸랑거리다
+jog|v|To jog means to run slowly for exercise.|천천히 달리다
+joy|n|Joy is a feeling of great happiness.|기쁨
+kalium|n|Kalium is an old Latin name for potassium. That is why its symbol is K.|칼륨의 라틴어 이름
+ketchup|n|Ketchup is a thick red sauce made from tomatoes.|케첩
+kimchi|n|Kimchi is a spicy Korean food made from cabbage and other vegetables.|김치
+kindness|n|Kindness is being nice, friendly, and caring to others.|친절
+kitten|n|A kitten is a baby cat.|새끼 고양이
+knife|n|A knife is a tool with a sharp edge for cutting.|칼|knives
+knowledge|n|Knowledge is what you know and understand.|지식
+lab|n|A lab is a room where scientists do tests and experiments.|실험실
+ladder|n|A ladder has steps that you climb to reach high places.|사다리
+lantern|n|A lantern is a light inside a case that you can carry.|등, 랜턴
+laptop|n|A laptop is a small computer that you can carry.|노트북 컴퓨터
+law|n|A law is a rule made by a country that everyone must follow.|법
+leftover|adj|Leftover food is food that was not eaten.|남은
+lifetime|n|A lifetime is all the time that a person is alive.|일생, 평생
+lime|n|Lime is a white powder that farmers add to soil. A lime is also a small green fruit.|석회, 라임
+lonely|adj|Lonely means sad because you are alone.|외로운
+log|n|A log is a thick piece of wood cut from a tree.|통나무
+map|n|A map is a drawing that shows where places are.|지도
+marine|adj|Marine means about the sea.|바다의, 해양의
+mark|n|A mark is a spot or a line on something. Mark is also a man's name.|자국, 표시
+marrow|n|Marrow is the soft part inside your bones. It makes new blood cells.|골수
+mat|n|A mat is a flat piece of material that covers part of a floor.|깔개, 매트
+meat|n|Meat is food that comes from animals, like beef or chicken.|고기
+medium|adj|Medium means in the middle, not big and not small.|중간의
+membrane|n|A membrane is a very thin, soft layer that covers a part of the body.|막
+midway|adv|Midway means in the middle of something.|중간에
+mood|n|Your mood is how you feel at a time, like happy or grumpy.|기분
+mouthful|n|A mouthful is the amount of food or drink that fills your mouth.|한 입
+mucous|adj|A mucous membrane is a soft, wet layer that makes mucus.|점액의
+mush|n|Mush is something soft and wet, like food that was cooked too long.|곤죽, 걸쭉한 것
+neither|other|Neither means not one and not the other.|둘 다 아닌
+newspaper|n|A newspaper is sheets of paper with news printed on them.|신문
+nineteen|n|Nineteen is the number 19.|19, 열아홉
+nor|other|Nor means "and not". It is used with neither.|~도 아니다
+nurse|n|A nurse is a person whose job is to take care of sick or hurt people.|간호사
+o'clock|adv|O'clock is used to tell the hour, like ten o'clock.|~시
+oil|n|Oil is a thick, smooth liquid. Some oil is for cooking and some is for machines.|기름
+online|adv|Online means on the internet.|인터넷에, 온라인으로
+oops|other|Oops is what you say when you make a small mistake.|아이쿠
+outdoor|adj|Outdoor means outside, not inside a building.|야외의
+painful|adj|Painful means it hurts.|아픈
+pajamas|n|Pajamas are the soft clothes that you wear to bed.|잠옷
+panda|n|A panda is a big black-and-white bear from China.|판다
+papermaking|n|Papermaking is the work of making paper.|종이 만들기
+partially|adv|Partially means partly, not completely.|부분적으로
+peaceful|adj|Peaceful means quiet and calm, with no fighting.|평화로운
+pee|n|Pee is the liquid waste that comes out of your body. Another word is urine.|소변, 오줌
+pen|n|A pen is a tool for writing with ink.|펜
+pencil|n|A pencil is a thin wooden tool for writing or drawing.|연필
+perfect|adj|Perfect means having no mistakes or problems at all.|완벽한|perfectly
+performance|n|Performance is how well someone does something.|성적, 수행
+perhaps|adv|Perhaps means maybe.|아마도
+permission|n|Permission means someone says that you are allowed to do something.|허락
+pet|n|A pet is an animal that lives with you at home, like a dog or a cat.|반려동물
+ph|n|pH is a number that tells how strong an acid or a base is.|pH(산성도)
+phosphorus|n|Phosphorus is a chemical element. Its symbol is P.|인(원소)
+pie|n|A pie is a baked food with a crust and a sweet or salty filling.|파이
+plain|adj|Plain means simple, with nothing added.|아무것도 넣지 않은, 평범한
+playground|n|A playground is an outdoor place where children play.|놀이터
+plug|n|A plug is something that fills a hole to stop liquid from coming out.|마개
+plum|n|A plum is a small, round, juicy fruit with a stone inside.|자두, 매실
+potash|n|Potash is a white material that has potassium in it.|칼리(칼륨이 든 물질)
+pre|other|Pre means before. A pre-shot routine is what a player does before a shot.|~전의
+preserve|n|A preserve is a place where animals and plants are protected.|보호 구역
+president|n|A president is the leader of a country or a group.|대통령, 회장
+prince|n|A prince is the son of a king or a queen.|왕자
+process|n|A process is a set of steps that makes something happen.|과정
+product|n|A product is something that is made to be sold.|제품
+profile|n|A profile is the shape of a face seen from the side.|옆모습
+puppy|n|A puppy is a baby dog.|강아지
+purpose|n|A purpose is the reason for doing something. On purpose means you meant to do it.|목적, 일부러
+rag|n|A rag is a small piece of old cloth.|헝겊, 넝마
+rainy|adj|Rainy means having a lot of rain.|비가 많이 오는
+rather|adv|"Or rather" is used to say something again in a more correct way.|더 정확히 말하면
+raw|adj|Raw means not cooked.|날것의
+rely|v|To rely on something means to need it and trust it.|의지하다
+recent|adj|Recent means happening a short time ago.|최근의
+reef|n|A reef is a line of rock or coral near the top of the sea.|암초, 산호초
+related|adj|Related means in the same family, or connected in some way.|친척인, 관련된
+remain|v|To remain means to stay. Remains are the parts that are left after a long time.|남다, 남은 것(유적)|remains
+rent|v|To rent out a home means to let someone live in it for money.|세를 주다, 빌리다
+report|v|To report means to tell people about something that happened.|알리다, 보고하다
+require|v|To require means to need something.|필요로 하다
+restaurant|n|A restaurant is a place where you buy and eat a meal.|식당
+rich|adj|Rich means having a lot of money.|부유한|richer,richest
+rid|v|To get rid of something means to make it go away.|없애다
+sail|v|To sail means to travel across water on a ship or a boat.|항해하다
+sandy|adj|Sandy means covered with sand.|모래로 된
+saturated|adj|Saturated fat is a kind of fat that is usually solid, like butter.|포화(지방)의
+scooter|n|A scooter is a board with wheels and a handle. You push it with one foot.|킥보드, 스쿠터
+scrape|v|To scrape your skin means to rub it on something rough and hurt it.|긁히다, 까지다
+scratch|v|To scratch means to rub or cut something with your nails or a sharp thing.|긁다
+seat|n|A seat is something you sit on. A seat belt keeps you safe in your seat.|좌석
+seed|n|A seed is the small, hard part of a plant that can grow into a new plant.|씨앗
+self|n|Your best self is you at your kindest and best. Selves means more than one self.|자신|selves
+sentence|n|A sentence is a group of words that tells a whole idea. It ends with a period.|문장
+serve|v|To serve others means to help them or work for them.|섬기다, 돕다
+shut|adj|Shut means closed.|닫힌, 감은
+silvery|adj|Silvery means shiny and gray-white like silver.|은빛의
+singer|n|A singer is a person who sings.|가수
+site|n|A site is a place where something is or was.|장소, 유적지
+sixth|n|One-sixth is one of six equal parts. Sixth also means number six in a line.|6분의 1, 여섯 번째
+skate|v|To skate means to slide on ice wearing special boots.|스케이트를 타다
+soap|n|Soap is what you use with water to wash.|비누
+sogno|n|Sogno is the Italian word for dream.|소뇨(이탈리아어로 꿈)
+someday|adv|Someday means at a time in the future.|언젠가
+soot|n|Soot is the black powder that comes from smoke.|그을음
+source|n|A source is where something comes from.|원천, 출처
+spare|v|Room to spare means there is extra room left.|여유가 있다
+sparkling|adj|Sparkling means shining with many small flashes of light.|반짝이는|sparkle,sparkles,sparkled
+speech|n|A speech is a talk that someone gives to a group of people.|연설
+spider|n|A spider is a small animal with eight legs that makes a web.|거미
+spinach|n|Spinach is a vegetable with dark green leaves.|시금치
+sponge|n|A sponge is a soft thing full of holes that soaks up water. A sea sponge is a simple sea animal.|스펀지, 해면
+squash|n|Squash is a fast sport. Two players hit a small ball against a wall.|스쿼시
+stage|n|A stage is one part or step of something that takes time.|단계
+staircase|n|A staircase is a set of stairs.|계단
+state|n|A state is one part of a big country, like California in the United States.|주(행정 구역)
+statement|n|A statement is something that a person says or writes to tell what they think.|선언문, 진술
+sticky|adj|Sticky means it sticks to things, like glue or honey.|끈적끈적한
+stock|n|Stock means shares, the small pieces of a company that people can own.|주식
+strawberry|n|A strawberry is a small, red, sweet fruit.|딸기
+strict|adj|Strict means making people follow the rules exactly.|엄격한|strictly
+structure|n|A structure is something that is built, or the way parts are put together.|구조(물)
+stuff|n|Stuff means things or material.|물질, 것
+style|n|A style is a special way of doing or making something.|양식, 스타일
+success|n|Success means doing well or getting what you worked for.|성공
+sum|v|To sum up means to say the main idea in a few words. A sum is the answer when you add.|요약하다, 합
+superhero|n|A superhero is a story hero with special powers who helps people.|슈퍼히어로
+supposed|adj|Supposed to means what was planned or expected to happen.|~하기로 되어 있는
+sweater|n|A sweater is a warm top made of wool.|스웨터
+sweep|v|To sweep means to push dirt away with a brush.|쓸다|swept
+target|n|A target is the thing that you are trying to hit or reach.|목표, 과녁
+task|n|A task is a piece of work that you need to do.|과제, 일
+tasty|adj|Tasty means it tastes good.|맛있는
+taxi|n|A taxi is a car with a driver. You pay the driver to take you somewhere.|택시
+television|n|A television is a machine with a screen that shows programs.|텔레비전
+tennis|n|Tennis is a sport. Players hit a ball over a net with rackets.|테니스
+terribly|adv|Terribly means very badly.|끔찍하게
+thankful|adj|Thankful means glad and wanting to say thank you.|고마워하는
+theater|n|A theater is a place where people watch movies or plays.|극장
+theme|n|A theme is the main idea. A theme park is a big park with rides about one idea.|주제, 테마
+thinker|n|A thinker is a person who thinks deeply about big questions.|사상가
+thread|n|A thread is a very thin string.|실, 가는 줄
+throat|n|Your throat is the tube inside your neck. Food and air go down it.|목구멍
+thumb|n|Your thumb is the short, thick finger on the side of your hand.|엄지손가락
+ticket|n|A ticket is a piece of paper that shows you paid to go in or to ride.|표, 입장권
+tin|n|A tin can is a metal can for food or drinks.|깡통, 주석
+tire|n|A tire is the thick rubber ring around a wheel.|타이어
+ton|n|A ton is a very heavy weight. It is 1,000 kilograms.|톤
+tour|n|A tour is a visit to a place where someone shows you around.|견학, 관광
+traffic|n|Traffic is all the cars and buses that move on the roads.|교통
+trans|adj|Trans fat is a kind of fat made when liquid oil is changed into a solid.|트랜스(지방)
+trouble|n|Trouble means problems or difficulty.|문제, 어려움
+tummy|n|Tummy is a friendly word for your stomach.|배
+um|other|Um is a sound people make when they are thinking about what to say.|음…
+unable|adj|Unable means not able to do something.|~할 수 없는
+unfair|adj|Unfair means not fair or not right.|불공평한
+unfamiliar|adj|Unfamiliar means not known to you.|낯선
+unfortunately|adv|Unfortunately means sadly, or it is bad luck that.|안타깝게도
+unit|n|A unit is one single part of something bigger.|단위, 장치
+unpack|v|To unpack means to take your things out of a bag or a box.|짐을 풀다
+unroll|v|To unroll means to open something that was rolled up.|펼치다
+unsaturated|adj|Unsaturated fat is a kind of fat that is usually liquid, like olive oil.|불포화(지방)의
+upper|adj|Upper means higher. To have the upper hand means to be winning.|위쪽의
+upset|adj|Upset means unhappy or worried. An upset stomach feels sick.|속상한, (배가) 탈 난
+useful|adj|Useful means it helps you do something.|쓸모 있는
+value|n|The value of something is how much it is worth or how important it is.|가치
+vapor|n|Vapor is a gas, like water that has gone into the air.|증기
+vessel|n|A blood vessel is a small tube that carries blood in your body.|혈관, 관
+view|n|A view is what you can see from one place, or one way of seeing something.|모습, 시점
+wash|v|To wash means to clean something with water.|씻다
+waxy|adj|Waxy means smooth and soft like a candle.|밀랍 같은
+we've|other|We've is a short way to say "we have".|우리는 ~했다
+web|n|A web is the thin net that a spider makes.|거미줄
+welcome|adj|To feel welcome means to feel that people are happy you came.|환영받는
+western|adj|Western means in or from the west.|서쪽의
+whom|other|Whom is a form of "who". It means which person.|누구를
+whose|other|Whose means belonging to which person or thing.|누구의
+winner|n|A winner is a person or a team that wins.|우승자
+wise|adj|Wise means knowing what is right and good to do.|지혜로운|wiser,wisest
+wolf|n|A wolf is a wild animal that looks like a big dog.|늑대|wolves
+wonderful|adj|Wonderful means very, very good.|멋진, 훌륭한
+writer|n|A writer is a person who writes books or stories.|작가
+zip|v|To zip means to move very fast.|쌩 하고 움직이다
+zone|n|A zone is an area that is different from other areas in some way.|구역
+zoo|n|A zoo is a place where people can see many kinds of animals.|동물원
+able|adj|Able means you can do something.|~할 수 있는
+chance|n|A chance is a time when you can do something, or how likely something is.|기회, 가능성
+course|n|"Of course" means yes, for sure.|물론(of course)
+enjoy|v|To enjoy something means to like doing it.|즐기다
+fine|adj|Fine means good or okay.|좋은, 괜찮은
+poor|adj|Poor means having very little money.|가난한
+pain|n|Pain is the feeling when part of your body hurts.|아픔, 통증
+future|n|The future is the time that has not come yet.|미래
+quite|adv|Quite means very or really.|꽤, 아주
+true|adj|True means real and correct, not a lie.|사실인, 진짜의
+afraid|adj|Afraid means scared.|무서워하는
+anyway|adv|Anyway means even so, or no matter what.|어쨌든, 그래도
+somebody|n|Somebody means a person, but we do not say who.|누군가
+question|n|A question is something you ask when you want to know an answer.|질문
+visit|v|To visit means to go to see a person or a place.|방문하다
+cent|n|A cent is a small coin. One hundred cents make one dollar.|센트
+temple|n|A temple is a building where people go to pray.|절, 사원
+province|n|A province is a large part of a country, like a state.|도, 지방
+union|n|A union is a group of people or countries that join together.|연합, 연맹
+princess|n|A princess is the daughter of a king or a queen.|공주
+monster|n|A monster is a scary creature in stories.|괴물
+patrol|n|A patrol is a group that goes around an area to check it or to help.|순찰대
+ribbon|n|A ribbon is a long, thin piece of cloth used to tie or decorate things.|리본
+liberty|n|Liberty means freedom.|자유
+fame|n|Fame means being known by many people.|명성
+lady|n|A lady is a polite word for a woman.|숙녀, 여성
+lord|n|Lord is a title for an important man in some countries.|경, 귀족
+saint|n|A saint is a very good and holy person.|성인(성스러운 사람)
+mount|n|Mount is a short word for mountain. It is used in names, like Mount Everest.|산(이름 앞에 씀)
+premier|adj|Premier means the best or the most important.|최고의
+booster|n|A booster is someone or something that gives support or more power.|후원자, 힘을 보태는 것
+warrior|n|A warrior is a brave fighter.|전사
+hawk|n|A hawk is a large bird that hunts small animals.|매
+biscuit|n|A biscuit is a small, flat, baked food like a cookie or a soft bread.|비스킷
+dunk|v|To dunk means to jump and push the ball down through the basketball hoop.|덩크슛을 하다
+airport|n|An airport is a place where planes take off and land.|공항
+airways|n|Airways is a word used in the names of some airplane companies.|항공사 이름에 쓰는 말|airway
+apprentice|n|An apprentice is a person who learns a job by working with an expert.|견습생
+persistence|n|Persistence means to keep going and not give up.|끈기
+analytical|adj|Analytical means using careful thinking to study something.|분석적인
+astronomical|adj|Astronomical means about the stars, planets, and space.|천문학의
+associated|adj|Associated means joined together with others.|연합한, 관련된
+manufacturing|n|Manufacturing means making things in a factory.|제조(공장에서 만들기)|manufacture
+i'm|other|I'm is a short way to say "I am".|나는 ~이다
+you're|other|You're is a short way to say "you are".|너는 ~이다
+mr|other|Mr. is a polite word before a man's name.|~씨, ~선생님(남성)
+ms|other|Ms. is a polite word before a woman's name.|~씨, ~선생님(여성)
+st|other|St. is a short way to write Saint. It is used in some names.|Saint의 줄임말
+ad|other|AD is used with years after the year 1. AD 935 was more than 1,000 years ago.|서기
+bc|other|BC means "before the year 1". 57 BC was more than 2,000 years ago.|기원전
+ai|n|AI means artificial intelligence. It is a computer program that can learn and answer.|인공지능
+cpu|n|A CPU is the main chip in a computer. It works like the computer's brain.|중앙처리장치
+gpu|n|A GPU is a computer chip that draws pictures fast and does many jobs at once.|그래픽 처리 장치|gpus
+dram|n|DRAM is a kind of memory chip that lets a computer remember what it is doing.|디램(메모리 반도체)
+gps|n|GPS uses satellites to tell you where you are on Earth.|위성 위치 확인 시스템
+ip|n|IP means intellectual property. These are ideas and stories that belong to someone.|지식재산
+tv|n|TV is a short word for television.|텔레비전|tvs
+fc|n|FC means football club. It is used in the names of soccer teams.|축구 클럽
+ii|other|II is the number two, written the old Roman way.|2(로마 숫자)
+iii|other|III is the number three, written the old Roman way.|3(로마 숫자)
+vi|other|VI is the number six, written the old Roman way.|6(로마 숫자)
+christmas|n|Christmas is a holiday on December 25.|크리스마스
+eve|n|Eve means the day or night before a special day, like Christmas Eve.|전날 밤
+olympics|n|The Olympics are a big sports event for the whole world. They happen every four years.|올림픽|olympic
+paralympics|n|The Paralympics are world sports games for athletes with disabilities.|패럴림픽|paralympic
+hangul|n|Hangul is the Korean alphabet.|한글
+hunminjeongeum|n|Hunminjeongeum is the first name of Hangul, and the book that explained it.|훈민정음
+shinkansen|n|Shinkansen are the very fast trains of Japan.|신칸센
+tyrannosaurus|n|Tyrannosaurus was a huge meat-eating dinosaur.|티라노사우루스
+pokemon|n|Pokémon is a famous Japanese game and cartoon about catching little monsters.|포켓몬
+pokepark|n|PokéPark is the name of a Pokémon theme park.|포켓파크
+pikachu|n|Pikachu is a small yellow Pokémon.|피카츄
+surrealism|n|Surrealism is a kind of art that shows strange pictures like dreams.|초현실주의|surrealist,surrealists
+cubist|n|A Cubist is an artist who paints things as many small shapes from different sides.|입체파 화가|cubists
+socratic|adj|The Socratic method means learning by asking many questions, as Socrates did.|소크라테스식의
+nobel|n|The Nobel Prize is a famous prize for great work in science, writing, or peace.|노벨(상)
+fahrenheit|n|Fahrenheit is a way to measure how hot or cold something is.|화씨(온도 단위)
+camembert|n|Camembert is a soft, round cheese from France.|카망베르 치즈
+asiad|n|Asiad is a short name for the Asian Games.|아시안 게임의 다른 이름
+flyology|n|Flyology is a word that Ada Lovelace made up. It means the study of flying.|비행학(에이다가 만든 말)
+hindenburg|n|The Hindenburg was a giant airship that caught fire in 1937.|힌덴부르크호(비행선)
+principia|n|The Principia is a famous science book by Isaac Newton.|프린키피아(뉴턴의 책)
+relatum|n|Relatum is the name of a group of artworks by Lee Ufan.|관계항(이우환의 작품 이름)
+mose|n|MOSE is a system of big gates that keeps high water out of Venice.|모세(베네치아의 방벽)
+photuris|n|Photuris is a kind of firefly.|포투리스(반딧불이의 한 종류)
+juno|n|Juno is a spacecraft that flew to Jupiter.|주노(목성 탐사선)
+mars|n|Mars is the red planet. It is the fourth planet from the Sun.|화성
+martian|adj|Martian means of the planet Mars.|화성의
+jupiter|n|Jupiter is the biggest planet. It is the fifth planet from the Sun.|목성
+saturn|n|Saturn is a big planet with rings around it.|토성
+uranus|n|Uranus is a cold planet far from the Sun.|천왕성
+neptune|n|Neptune is the planet that is farthest from the Sun.|해왕성
+venus|n|Venus is the second planet from the Sun. It is very hot.|금성
+pluto|n|Pluto is a small, icy world far from the Sun. It is called a dwarf planet.|명왕성
+europa|n|Europa is one of the moons of Jupiter.|유로파(목성의 위성)
+ganymede|n|Ganymede is the biggest moon of Jupiter.|가니메데(목성의 위성)
+zeus|n|Zeus was the king of the gods in old Greek stories.|제우스
+heracles|n|Heracles was a very strong hero in old Greek stories.|헤라클레스
+buddha|n|Buddha was a wise teacher who lived long ago. A Buddha statue shows him.|부처
+cu|n|Cu is the chemical symbol for copper.|구리의 원소 기호
+mg|n|Mg is the chemical symbol for magnesium.|마그네슘의 원소 기호
+na|n|Na is the chemical symbol for sodium.|나트륨의 원소 기호
+po|n|Po is the chemical symbol for polonium.|폴로늄의 원소 기호
+ra|n|Ra is the chemical symbol for radium.|라듐의 원소 기호
+inca|n|The Inca were people who had a great empire in South America long ago.|잉카|incas
+lydians|n|The Lydians were the people of Lydia, an old kingdom.|리디아 사람들|lydian
+jewish|adj|Jewish people are a group of people who share a very old history and religion.|유대인의
+latin|n|Latin is the language of old Rome. Many science words come from Latin.|라틴어
+soviet|adj|The Soviet Union was a very large country that had Russia in it. It ended in 1991.|소련의
+yorkers|n|New Yorkers are people who live in New York.|뉴욕 사람들|yorker
+america|n|America is another name for the United States. North America and South America are also two big lands.|미국, 아메리카 대륙
+africa|n|Africa is a very large land with many countries. It is south of Europe.|아프리카
+asia|n|Asia is the biggest land in the world. Korea, China, and Japan are in Asia.|아시아
+europe|n|Europe is a land with many countries, such as France, Italy, and Germany.|유럽
+atlantic|n|The Atlantic is the ocean between America and Europe.|대서양
+pacific|n|The Pacific is the biggest ocean in the world.|태평양
+caribbean|n|The Caribbean is a warm sea with many islands, near America.|카리브해
+english|n|English is the language you are reading now. English also means from England.|영어, 영국의
+se|other|Se-ri is a Korean name. Se-ri Pak is a famous golfer.|세리(사람 이름)|ri
+mono|other|Mono-ha is the name of a group of artists in Japan. It means "School of Things".|모노하(일본의 미술 모임)|ha
+dol|other|Dol hareubang are the stone grandfather statues of Jeju. Dol means stone in Korean.|돌하르방
+adai|other|Hafa Adai means hello in the Chamorro language of Guam.|하파 데이(괌의 인사말)
+chi|other|Chi-Chi was the name of a famous panda at the London Zoo.|치치(판다 이름)
+les|other|Les Demoiselles d'Avignon is the name of a famous painting by Picasso.|아비뇽의 처녀들(피카소의 그림)|demoiselles,d'avignon
+leave|v|To leave means to go away from a place.|떠나다
+founded|adj|Founded means started. A company is founded when someone starts it.|설립된
+winding|adj|A winding road or river has many turns.|구불구불한
+wound|adj|Wound means rolled or wrapped around something.|감긴
+building|n|A building is a place with walls and a roof, like a house or a school.|건물
+drawing|n|A drawing is a picture made with a pencil or a pen.|그림
+lasting|adj|Lasting means continuing for a long time.|오래가는
+shortly|adv|Shortly means soon.|곧
+fired|adj|If a person is fired, they lose their job.|해고된
+likely|adj|Likely means it will probably happen or is probably true.|~할 것 같은
+surprisingly|adv|Surprisingly means in a way that you did not expect.|놀랍게도
+coral|n|Coral is a hard, colorful thing in warm seas. It is made by tiny sea animals.|산호
+well|adv|Well means in a good way. "As well" means also. A well is also a deep hole for water.|잘, 또한, 우물
+season|n|A season is a part of the year, like summer or winter. A sports season is the months when a league plays.|계절, 시즌
+surface|n|The surface is the top or outside part of something.|표면
+property|n|Property is something that belongs to someone. A property is also a quality of a thing, like its color.|재산, 성질
+sense|n|A sense is a way your body learns about the world, like seeing or hearing. To sense means to notice or feel.|감각, 느끼다
+subject|n|A subject is what something is about. It is also something you study at school, like math.|주제, 과목
+record|n|A record is the best result ever. To record also means to write down or save something.|기록
+separate|adj|Separate means apart, not together. To separate means to move apart.|따로 떨어진, 분리하다|separates,separated,separating
+launch|v|To launch means to send something into the air, or to start something new.|발사하다, 시작하다
+guide|v|To guide means to show someone the way or how to do something.|안내하다
+galaxy|n|A galaxy is a huge group of stars in space. Galaxy is also the name of Samsung's phones.|은하, 갤럭시

@@ -1,0 +1,32 @@
+# Names that appear in the passages (2027-01-01). "kind: names" lines use one sentence pattern; "=" lines are written by hand.
+# Patterns are in src/dict_build.py.
+country: Argentina Australia Austria Belgium Bosnia Brazil Britain Canada China Croatia Egypt England France Germany Greece Hungary Iceland India Italy Jamaica Japan Korea Madagascar Mexico Mongolia Norway Poland Portugal Russia Serbia Singapore Spain Taiwan Tanzania Thailand Turkey Uruguay
+place: Agincourt Aichi Alaska Amsterdam Andes Anyang Athens Bahamas Bangkok Bangudae Barcelona Bermuda Boston Bulguksa Busan California Carolina Changwon Cheomseongdae Cheonmachong Crecy Daereungwon Dayton Delphi Everest Eyjafjallajokull Gamcheon Giza Gombe Goyang Guam Gwangan Gyeongju Gyeongsang Haeundae Hallasan Haman Heimaey Hongcheon Houston Incheon Ivrea Jagalchi Jeju Kanto Kinderdijk London Manhattan Mariana Massachusetts Melbourne Minneapolis Nagoya Naoshima Nashville Netherlands Nile Ohio Okinawa Olympia Omaha Oregon Orleans Osaka Paris Philippines Pinatubo Pohang Portland Rio Rome Rosario Rotterdam Sarajevo Seattle Seokguram Seoul Shanghai Songdo Sorbonne Springfield Stanford Sydney Syracuse Taehwa Tennessee Tokyo Tumon Ulsan Venice Versailles Virginia Warsaw Wayne Westman Xi'an Amazon
+kingdom: Silla Baekje Goguryeo Balhae Joseon
+person: Ada Adolf Allen Amundsen Ando Andre Andres Babbage Banzi Barbara Becquerel Ben Bernoulli Bezos Biasone Biden Bill Bowerman Braque Breton Buffett Byron Cai Carl Carles Carnegie Carolyn Chang Chanut Charles Chris Christian Chuck Chunchu Clara Claude Cleveland Curie Curry Dale Dali Daly Daniel Danny David Davidson Davy Descartes Dmitri Donald Ed Edward Eiji Eli Ella Emma Evan Ferdinand Ford Franz Fred Friedrich Galileo Gasol Gauss Gavrilo Genghis George Georges Gojong Goodall Greybeard Grover Gyebaek Han Hana Hathaway Henri Heungbu Hitler Humphry Inbee Isaac James Jane Jay Jeff Jensen Jianlian Jiho Joan Joe Johnson Jonah Joon Jordan Jun Khufu Kim Koroibos Laettner Larry Leakey Lee Lena Leo Lily Lionel Lopez Louis Lovelace Luigi Lun Maria Marie Massimo Max Menabrea Mendeleev Messi Mia Michael Mikan Min Mina Ming Minjun Morris Munmu Naismith Nakatsu Newton Nicholas Noah Nolbu Nora Orville Owen Pablo Pak Parker Pau Phil Picasso Pierre Piyaoui Plato Princip Rama Ravi Rene Rexach Rivera Roald Robert Rosa Ruby Rudolph Salvador Sam Satoshi Scott Sejong Seo Seondeok Sklodowska Socrates Sofia Sophie Sora Stephen Stukeley Tadao Tajiri Temujin Theo Tony Trump Ufan Warren Wilbur William Wilma Wright Wrights Yao Yi Yuna Yusin
+group: ABA Berkshire Celtics Daemyung FIBA FIFA Greenpeace Hawks Lakers NASA NBA KBL Nike Nvidia Onitsuka Pistons Samsung Skygunners Sono Toyota TSMC UNESCO UNICEF WWF Warriors Boosters Trinity Vivaldi Newell Arduino Arduinos
+month: January February April June July August September October November December
+day: Monday Tuesday Wednesday Thursday Friday Saturday Sunday
+nat: African=Africa American=America Americans=America Asian=Asia Australian=Australia Australians=Australia British=Britain Chinese=China Egyptian=Egypt Egyptians=Egypt European=Europe French=France German=Germany Germans=Germany Greek=Greece Greeks=Greece Icelander=Iceland Icelanders=Iceland Italian=Italy Japanese=Japan Korean=Korea Koreans=Korea Mongol=Mongolia Mongols=Mongolia Mongolian=Mongolia Mongolians=Mongolia Norwegian=Norway Russian=Russia Spanish=Spain Thai=Thailand Venetian=Venice Venetians=Venice
+= los,angeles | Los Angeles is a big city in California, in the United States. | 로스앤젤레스
+= san,francisco | San Francisco is a city by the sea in California, in the United States. | 샌프란시스코
+= hong,kong | Hong Kong is a big city by the sea in China. | 홍콩
+= york | New York is a very big city in the United States. | 뉴욕
+= kitty | Kitty Hawk is a small town by the sea in North Carolina, in the United States. | 키티호크
+= delhi | New Delhi is the capital city of India. | 뉴델리
+= petersburg | St. Petersburg is a big city in Russia. | 상트페테르부르크
+= coca,cola | Coca-Cola is a famous drink and the company that makes it. | 코카콜라
+= khan | Khan is a title for a great leader of the Mongols. | 칸(몽골의 지도자 칭호)
+= jung,kwan,jang | Jung Kwan Jang is a Korean company that makes red ginseng. | 정관장
+= qin,shi,huang | Qin Shi Huang was the first emperor of China. | 진시황
+= dusit,thani | Dusit Thani is the name of a hotel from Thailand. | 두짓타니
+= olympus,mons | Olympus Mons is a giant volcano on Mars. | 올림푸스 몬스(화성의 화산)
+= sk | SK hynix is a Korean company that makes memory chips. | SK하이닉스
+= t'way | T'way Air is a Korean airplane company. | 티웨이항공
+= tech | Tech is a short word for technology. It is in the names of some universities. | 기술(technology의 줄임말)
+= dutch | Dutch means from the Netherlands. It can also mean the people or the language of the Netherlands. | 네덜란드의, 네덜란드 사람
+= lydia | Lydia was a kingdom long ago, in the land that is now Turkey. | 리디아(옛 왕국)
+= biscuit | A biscuit is a small, flat, baked food. In one story, Biscuit is also a pet's name. | 비스킷
+= tang | The Tang dynasty ruled China long ago. | 당나라
+= byung,chul | Byung-chul is a Korean name. | 병철(사람 이름)
+place: Daegu

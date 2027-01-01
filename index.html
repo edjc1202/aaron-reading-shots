@@ -958,7 +958,7 @@ const REASONS = [
 ];
 const REASON_KO = {misread:'잘못 읽음', word:'모르는 단어', proof:'근거 확인 안 함', guess:'찍음'};
 const DEF = {thinkSec:10, readSecPerWord:0.3, gameTarget:100, hintMax:3};
-const HINT_KO = {aiShown:'뜻 확인(단어 카드 외)', notInList:'카드 외(횟수 소진)', shown:'뜻 확인', saved:'단어장에 없음(아빠와 확인)', noTimeout:'타임아웃 소진', blocked:'퀴즈 단어(차단)'};
+const HINT_KO = {aiShown:'뜻 확인(단어 카드 외)', notInList:'카드 외(횟수 소진)', shown:'뜻 확인', saved:'단어장에 없음(아빠와 확인)', noTimeout:'타임아웃 소진', missing:'사전에 없음(추가 필요)', blocked:'퀴즈 단어(차단)'};
 const LETTERS = ['A','B','C','D','E'];
 
 /* ============ state ============ */
@@ -977,7 +977,7 @@ function mergePassages(){
   passages = all.filter(p => (p.status !== 'draft' || p._approved) && p.status !== 'archived');
 }
 let DICT = {};
-fetch('dict.json', {cache:'no-store'}).then(r => r.ok ? r.json() : []).then(arr => { (arr || []).forEach(e => (e.forms || [e.word]).concat([e.word]).forEach(f => DICT[String(f).toLowerCase()] = e)); }).catch(() => {});
+fetch('dict.json', {cache:'no-store'}).then(r => r.ok ? r.json() : []).then(arr => { (arr || []).forEach(e => (e.forms || [e.word]).concat([e.word]).forEach(f => { DICT[String(f).toLowerCase()] = e; DICT[norm(f)] = e; })); }).catch(() => {});
 fetch('seasons.json', {cache:'no-store'}).then(r => r.ok ? r.json() : null).catch(() => null).then(man => {
   const files = (man && Array.isArray(man.files) && man.files.length) ? man.files : ['bank.json'];
   return Promise.all(files.map(fn => fetch(fn, {cache:'no-store'}).then(r => r.ok ? r.json() : []).catch(() => [])));
@@ -1084,7 +1084,7 @@ function needsProof(q){ return q.type !== 'main' && Array.isArray(q.evidence) &&
 function maxPoints(q, L){ return (L || 1) + (needsProof(q) ? 1 : 0); }
 function shuffle(a){ a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function todayKST(){ const d = new Date(Date.now() + 9*3600*1000); return d.toISOString().slice(0,10); }
-function norm(w){ return String(w||'').toLowerCase().replace(/[^a-z']/g,'').replace(/'s$/,''); }
+function norm(w){ return String(w||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z']/g,'').replace(/'s$|'$/,''); }
 function findGloss(p, word){
   const w = norm(word);
   for (const g of (p.glossary || [])) if ((g.forms || [g.word]).concat([g.word]).map(norm).includes(w)) return g;
@@ -1094,6 +1094,35 @@ function isBlocked(p, word){
   const w = norm(word);
   return (p.questions || []).some(q => q.type === 'vocab' && (q.target || []).map(norm).includes(w));
 }
+/* 2027-01-01 (Ed): a long press should find a meaning for almost every word.
+   Order: this passage's word cards -> dictionary -> base word ("logs" -> "log") -> other passages' cards. */
+const BASIC_WORDS = new Set('a about after all also am an and any are as at be because been but by can did do does first for from good had has have he her him his how i if in into is it its just me more most much my new no not now of on one or our out over people she so some than that the their them then there these they this to too two up us very was we were what when where which who will would could should only with you your yes hi hello ok okay please thank sorry funny happy son mine myself yourself movie film music football yesterday tomorrow birthday cake dance bathroom breakfast window sweet pink brown'.split(' '));
+function stems(k){
+  const o = [], add = (w, pos) => { if (w && w.length > 1 && w !== k && !o.some(x => x.w === w)) o.push({w, pos}); };
+  const dbl = b => b.length > 2 && b[b.length-1] === b[b.length-2] ? b.slice(0,-1) : null;
+  if (k.endsWith('ies')) add(k.slice(0,-3) + 'y');
+  if (k.endsWith('ves')){ add(k.slice(0,-3) + 'f'); add(k.slice(0,-3) + 'fe'); }
+  if (k.endsWith('es')) add(k.slice(0,-2));
+  if (k.endsWith('s')) add(k.slice(0,-1));
+  if (k.endsWith('ied')) add(k.slice(0,-3) + 'y', 'verb noun');
+  if (k.endsWith('ed')){ const b = k.slice(0,-2); add(b, 'verb noun'); add(k.slice(0,-1), 'verb noun'); add(dbl(b), 'verb noun'); }
+  if (k.endsWith('ing')){ const b = k.slice(0,-3); add(b, 'verb noun'); add(b + 'e', 'verb noun'); add(dbl(b), 'verb noun'); }
+  if (k.endsWith('ily')) add(k.slice(0,-3) + 'y', 'adjective');
+  if (k.endsWith('ly')) add(k.slice(0,-2), 'adjective');
+  if (k.endsWith('iest')) add(k.slice(0,-4) + 'y', 'adjective');
+  if (k.endsWith('ier')) add(k.slice(0,-3) + 'y', 'adjective');
+  if (k.endsWith('est')){ const b = k.slice(0,-3); add(b, 'adjective'); add(k.slice(0,-2), 'adjective'); add(dbl(b), 'adjective'); }
+  if (k.endsWith('er')){ const b = k.slice(0,-2); add(b, 'adjective'); add(k.slice(0,-1), 'adjective'); add(dbl(b), 'adjective'); }
+  return o;
+}
+function stemHit(key, get){ for (const s of stems(key)){ if (s.w.length < 3) continue; const g = get(s.w); if (g && (!s.pos || !g.pos || s.pos.split(' ').includes(g.pos))) return g; } return null; }
+function cardGloss(p, raw){ return findGloss(p, raw) || stemHit(norm(raw), w => findGloss(p, w)); }
+function dictGloss(raw){
+  const key = norm(raw); if (!key) return null;
+  const exact = DICT[key] || DICT[String(raw).toLowerCase()]; if (exact || BASIC_WORDS.has(key)) return exact || null;
+  return stemHit(key, w => DICT[w]) || glossAnywhere(raw) || stemHit(key, w => glossAnywhere(w));
+}
+function isBasicWord(raw){ const k = norm(raw); return k.length < 2 || BASIC_WORDS.has(k) || stems(k).some(s => BASIC_WORDS.has(s.w)); }
 function glossAnywhere(word){
   for (const p of passages){ const g = findGloss(p, word); if (g) return g; }
   return null;
@@ -1663,14 +1692,14 @@ function renderSteps(){
 function renderPassage(){
   const box = $('passage'); box.innerHTML = '';
   box.appendChild(el('h2',null, P.p.title));
-  box.appendChild(el('div',{class:'hinttip'}, '💡 Don\'t know a word? Press and hold it. (Timeouts (words): ' + hintMax() + ')'));
+  box.appendChild(el('div',{class:'hinttip'}, '💡 Don\'t know a word? Press and hold it.' + (hintMax() === Infinity ? '' : ' (Timeouts (words): ' + hintMax() + ')')));
   let gi = 0;
   (P.p.paragraphs || []).forEach((para, pi) => {
     const txt = el('div',{class:'ptext'});
     para.forEach(s => {
       const n = ++gi;
       const span = el('span',{class:'s','data-n':n});
-      String(s).split(/([A-Za-z][A-Za-z']*)/).forEach((part, i) => {
+      String(s).split(/([A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF][A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u00FF']*)/).forEach((part, i) => {
         if (!part) return;
         span.appendChild(i % 2 === 1 ? el('span',{class:'w','data-w':part}, part) : document.createTextNode(part));
       });
@@ -2413,13 +2442,14 @@ $('quitBtn').addEventListener('click', () => {
 
 /* ============ WORD HINTS (press and hold) ============ */
 let suppressClick = false;
-function hintMax(){ const v = Number(settings.hintMax); return isFinite(v) && v >= 0 ? v : DEF.hintMax; }
+/* 2027-01-01 (Ed): word timeouts are not limited; every use is counted and saved. A parent can still set a limit (0 = no limit). */
+function hintMax(){ const v = Number(settings.hintLimit); return isFinite(v) && v > 0 ? v : Infinity; }
+function timeoutText(){ const m = hintMax(), u = P ? P.timeoutsUsed : 0; return m === Infinity ? '⏸ Timeouts (words) used: ' + u : '⏸ Timeouts (words) left: ' + Math.max(0, m - u); }
 function renderTimeouts(){
   renderMyWords();
   const t = $('timeouts'); if (!P){ t.textContent=''; return; }
-  const left = Math.max(0, hintMax() - P.timeoutsUsed);
-  t.textContent = '⏸ Timeouts (words): ' + left;
-  t.classList.toggle('empty', left === 0);
+  t.textContent = timeoutText();
+  t.classList.toggle('empty', P.timeoutsUsed >= hintMax());
 }
 (function(){
   const box = $('passage'); let timer = null, target = null, sx = 0, sy = 0;
@@ -2467,7 +2497,7 @@ function hideHint(){ $('hintpop').style.display = 'none'; }
 function openHint(wEl){
   if (!P) return;
   const raw = wEl.dataset.w, key = norm(raw);
-  const g = findGloss(P.p, raw);
+  const g = cardGloss(P.p, raw);
   const word = g ? g.word : key;
   const prev = P.hints.find(h => norm(h.word) === norm(word) && h.result === 'shown');
   const pop = $('hintpop'); pop.innerHTML = '';
@@ -2484,11 +2514,14 @@ function openHint(wEl){
     if (!P.hints.some(h => norm(h.word) === norm(word))) rec = {word, result:'noTimeout'};
   } else {
     const prevAi = P.hints.find(h => norm(h.word) === key && h.result === 'aiShown');
-    const dg = DICT[key] || DICT[raw.toLowerCase()];
-    if (dg && (prevAi || P.timeoutsUsed < hintMax())){
-      if (dg.pos) pop.querySelector('.hw').appendChild(el('span',{class:'hpos'}, ' ' + dg.pos));
+    const dg = dictGloss(raw);
+    const prevDict = dg && P.hints.find(h => norm(h.word) === norm(dg.word) && h.result === 'aiShown');
+    if (isBasicWord(raw) && !dg){
+      pop.appendChild(el('div',{class:'hnote'}, '💡 This is a very common word, so it is not in the dictionary. Ask Dad if you are not sure!'));
+    } else if (dg && (prevDict || prevAi || P.timeoutsUsed < hintMax())){
+      if (dg.pos && dg.pos !== 'name' && dg.pos !== 'other') pop.querySelector('.hw').appendChild(el('span',{class:'hpos'}, ' ' + dg.pos));
       pop.appendChild(el('div',{class:'hen'}, '🇺🇸 ' + dg.en));
-      if (!prevAi){ P.timeoutsUsed++; rec = {word: dg.word, result:'aiShown', gloss: {word: dg.word, pos: dg.pos, en: dg.en, ko: dg.ko}, src:'dict'}; }
+      if (!prevAi && !prevDict){ P.timeoutsUsed++; rec = {word: dg.word, result:'aiShown', gloss: {word: dg.word, pos: dg.pos, en: dg.en, ko: dg.ko}, src:'dict'}; }
       document.querySelectorAll('.w').forEach(x => { if (norm(x.dataset.w) === key) x.classList.add('looked'); });
     } else if (prevAi || P.timeoutsUsed < hintMax()){
       if (!prevAi) P.timeoutsUsed++;
@@ -2498,7 +2531,10 @@ function openHint(wEl){
       lookupWord(raw, sentence).then(gl => {
         slot.remove();
         const foot = pop.querySelector('.hfoot');
-        if (!gl){ pop.insertBefore(el('div',{class:'hnote'}, '😅 I could not look it up right now. Try reading the sentence again! (No timeout used)'), foot); if (!prevAi) P.timeoutsUsed--; const fs = foot && foot.querySelector('span'); if (fs) fs.textContent = '⏸ Timeouts (words) left: ' + Math.max(0, hintMax() - P.timeoutsUsed); renderTimeouts(); return; }
+        if (!gl){
+          pop.insertBefore(el('div',{class:'hnote'}, '📝 This word is not in the dictionary yet. I saved it so Dad can add it. Read the sentence again and guess! (No timeout used)'), foot);
+          if (!prevAi && P){ P.timeoutsUsed--; if (!P.hints.some(h => norm(h.word) === key && h.result === 'missing')) P.hints.push({word: key, result:'missing', phase: P.phase === 'read' ? 'read' : 'question', at: Math.round(elapsed())}); }
+          const fs = foot && foot.querySelector('span'); if (fs) fs.textContent = timeoutText(); renderTimeouts(); return; }
         if (gl.pos) pop.querySelector('.hw').appendChild(el('span',{class:'hpos'}, ' ' + gl.pos));
         pop.insertBefore(el('div',{class:'hen'}, '🇺🇸 ' + gl.en), foot);
         if (!prevAi && P){ P.hints.push({word: gl.word || key, result:'aiShown', gloss: gl, phase: P.phase === 'read' ? 'read' : 'question', at: Math.round(elapsed())}); renderMyWords(); }
@@ -2511,8 +2547,7 @@ function openHint(wEl){
   }
   if (rec){ rec.phase = P.phase === 'read' ? 'read' : 'question'; rec.at = Math.round(elapsed()); P.hints.push(rec); }
   if (g) document.querySelectorAll('.w').forEach(x => { if (norm(x.dataset.w) === key) x.classList.add('looked'); });
-  const left = Math.max(0, hintMax() - P.timeoutsUsed);
-  pop.appendChild(el('div',{class:'hfoot'}, el('span',null, '⏸ Timeouts (words) left: ' + left), el('button',{onclick: hideHint}, 'Got it')));
+  pop.appendChild(el('div',{class:'hfoot'}, el('span',null, timeoutText()), el('button',{onclick: hideHint}, 'Got it')));
   pop.style.display = 'block';
   const r = wEl.getBoundingClientRect(), pw = pop.offsetWidth, ph = pop.offsetHeight;
   let x = Math.min(window.innerWidth - pw - 12, Math.max(12, r.left + r.width/2 - pw/2));
@@ -2634,7 +2669,7 @@ function parentWeekly(b){
    ['근거 문장 정확도', f1(acc(s.pc,s.pt)), '전주 ' + f1(acc(ps.pc,ps.pt))],
    ['평균 읽기 속도', avg(s.wpm) == null ? 'n.a.' : Math.round(avg(s.wpm)) + ' wpm', '적정 60–125 wpm'],
    ['Practice', s.pruns + '회', 'Quarter ' + s.qruns.length + '회'],
-   ['Pause · 단어 타임아웃', s.pauses + '회 · ' + s.timeouts + '회', 'Pause 합계 ' + mmss(s.pauseSec)]
+   ['Pause · 단어 타임아웃', s.pauses + '회 · ' + s.timeouts + '회' + (s.games ? ' (지문당 ' + (s.timeouts / s.games).toFixed(1) + '회)' : ''), 'Pause 합계 ' + mmss(s.pauseSec)]
   ].forEach(k => kpi.appendChild(el('div',{class:'kpi'}, el('div',{class:'kl'},k[0]), el('div',{class:'kv'},k[1]), el('div',{class:'ks'},k[2]))));
   b.appendChild(kpi);
   b.appendChild(el('h3',null,'문제 유형별 정답률 (Game)'));
@@ -2669,7 +2704,7 @@ function parentWeekly(b){
   const txt = ['▪ Aaron Reading Shots 주간 리포트 (' + from + ' ~ ' + to + ')',
     '  - Game ' + s.games + '회 (전주 ' + ps.games + '회), 정답률 ' + f1(acc(s.ok,s.tot)) + ', 근거 문장 ' + f1(acc(s.pc,s.pt)),
     '  - 평균 읽기 속도 ' + (aw == null ? 'n.a.' : Math.round(aw) + ' wpm') + ', Practice ' + s.pruns + '회 (Quarter ' + s.qruns.length + '회)',
-    '  - Pause ' + s.pauses + '회, 단어 타임아웃 ' + s.timeouts + '회', '', '▪ 시사점'].concat(ins.map(t => '  - ' + t)).join('\n');
+    '  - Pause ' + s.pauses + '회, 단어 타임아웃 ' + s.timeouts + '회' + (s.games ? ' (지문당 ' + (s.timeouts / s.games).toFixed(1) + '회)' : ''), '', '▪ 시사점'].concat(ins.map(t => '  - ' + t)).join('\n');
   b.appendChild(el('button',{class:'pbtn',style:'margin-top:1em', onclick: async () => { try { await navigator.clipboard.writeText(txt); toast('복사됨'); } catch(e){ toast('복사 실패'); } }}, '리포트 텍스트 복사 (메신저용)'));
 }
 function exportBackup(kind){
@@ -2910,6 +2945,13 @@ function parentWords(b){
     b.appendChild(el('p',{class:'muted'}, '다음 지문 단어 카드나 Book Class 단어 공부에 참고할 목록'));
     b.appendChild(el('p',null, ek.map(k => k + ' (' + extra[k] + '회)').join(', ')));
   }
+  const miss = {}; attempts.forEach(a => (a.hints||[]).forEach(x => { if (x.result === 'missing') miss[norm(x.word)] = (miss[norm(x.word)]||0) + 1; }));
+  const mk = Object.keys(miss).filter(k => !dictGloss(k));
+  if (mk.length){
+    b.appendChild(el('h2',null,'사전에 없어 뜻을 보여주지 못한 단어'));
+    b.appendChild(el('p',{class:'muted'}, '이 목록을 Claude에게 보내면 사전에 추가함. 추가된 단어는 목록에서 사라짐'));
+    b.appendChild(el('p',null, mk.map(k => k + ' (' + miss[k] + '회)').join(', ')));
+  }
   const bk = Object.keys(blocked);
   if (bk.length){
     b.appendChild(el('h2',null,'퀴즈 단어를 찾아보려 한 기록'));
@@ -2994,15 +3036,15 @@ function parentSettings(b){
   const think = el('input',{type:'number', min:0, max:60, step:1, value: settings.thinkSec});
   const rpw = el('input',{type:'number', min:0, max:2, step:0.05, value: settings.readSecPerWord});
   const goal = el('input',{type:'number', min:10, max:500, step:10, value: gameTarget()});
-  const hmax = el('input',{type:'number', min:0, max:10, step:1, value: hintMax()});
+  const hmax = el('input',{type:'number', min:0, max:30, step:1, value: hintMax() === Infinity ? 0 : hintMax()});
   b.appendChild(el('div',{class:'form'},
     el('label',null,'생각 시간 (초)'), think, el('span',{class:'note'},'문제가 뜬 뒤 보기 버튼이 열리기까지의 시간. 0이면 바로 열림'),
     el('label',null,'최소 읽기 시간 (초/단어)'), rpw, el('span',{class:'note'},'지문 단어 수 × 이 값이 지나야 문제로 넘어갈 수 있음 (최소 20초). 0.3이면 230단어 지문에 약 69초'),
 
-    el('label',null,'단어 힌트 (지문당 회)'), hmax, el('span',{class:'note'},'길게 눌러 뜻을 볼 수 있는 횟수. 어휘 문항의 대상 단어는 항상 차단됨'),
+    el('label',null,'단어 타임아웃 한도 (지문당 회)'), hmax, el('span',{class:'note'},'0이면 제한 없음(기본). 사용 횟수는 항상 기록됨. 어휘 문항의 대상 단어는 항상 차단됨'),
     el('span'), el('button',{class:'pbtn', onclick: async () => {
-      const v = { thinkSec: Number(think.value), readSecPerWord: Number(rpw.value), hintMax: Number(hmax.value) };
-      if ([v.thinkSec, v.readSecPerWord, v.hintMax].some(x => !isFinite(x))){ toast('숫자를 확인해 주세요'); return; }
+      const v = { thinkSec: Number(think.value), readSecPerWord: Number(rpw.value), hintLimit: Number(hmax.value) };
+      if ([v.thinkSec, v.readSecPerWord, v.hintLimit].some(x => !isFinite(x))){ toast('숫자를 확인해 주세요'); return; }
       try { await db.doc('config/settings').set(v); toast('저장됨'); } catch(e){ toast('저장 실패: ' + (e && e.code || 'error')); }
     }}, '저장'), el('span')
   ));
@@ -3914,7 +3956,7 @@ function parentLogicPreview(b){
     const w = e.target.closest && e.target.closest('#logic .lw'); if (!w) return;
     tgt = w; clearTimeout(timer);
     timer = setTimeout(() => {
-      const raw = tgt.dataset.w, k = norm(raw), d = (typeof DICT !== 'undefined' && (DICT[k] || DICT[raw.toLowerCase()])) || glossAnywhere(raw);
+      const raw = tgt.dataset.w, k = norm(raw), d = dictGloss(raw);
       if (LC && LC.cur && !LC.cur.words.includes(k)) LC.cur.words.push(k);
       toast(d && d.en ? '📒 ' + (d.word || k) + ': ' + d.en : '📒 ' + k + ': read the sentence again and guess!', 4000);
       tgt.classList.add('looked');
