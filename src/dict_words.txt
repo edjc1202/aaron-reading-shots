@@ -298,7 +298,7 @@ unit|n|A unit is one single part of something bigger.|단위, 장치
 unpack|v|To unpack means to take your things out of a bag or a box.|짐을 풀다
 unroll|v|To unroll means to open something that was rolled up.|펼치다
 unsaturated|adj|Unsaturated fat is a kind of fat that is usually liquid, like olive oil.|불포화(지방)의
-upper|adj|Upper means higher. To have the upper hand means to be winning.|위쪽의
+upper|adj|Upper means higher or nearer the top.|위쪽의
 upset|adj|Upset means unhappy or worried. An upset stomach feels sick.|속상한, (배가) 탈 난
 useful|adj|Useful means it helps you do something.|쓸모 있는
 value|n|The value of something is how much it is worth or how important it is.|가치

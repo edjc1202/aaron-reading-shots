@@ -1122,6 +1122,17 @@ function dictGloss(raw){
   const exact = DICT[key] || DICT[String(raw).toLowerCase()]; if (exact || BASIC_WORDS.has(key)) return exact || null;
   return stemHit(key, w => DICT[w]) || glossAnywhere(raw) || stemHit(key, w => glossAnywhere(w));
 }
+/* A quiz word stays hidden in all its shapes: "spin" when the quiz asks about "spins", "accident" when it asks about "by accident". */
+function isQuizWord(p, raw){
+  if (isBlocked(p, raw)) return true;
+  const k = norm(raw); if (!k || BASIC_WORDS.has(k)) return false;
+  const T = new Set(); (p.questions || []).forEach(q => { if (q.type === 'vocab') (q.target || []).forEach(t => { const ws = String(t).split(/\s+/).map(norm).filter(x => x && !BASIC_WORDS.has(x)); if (ws.length === 1) T.add(ws[0]); }); });   // an idiom with several real words is not blocked word by word
+  if (!T.size) return false;
+  if (T.has(k) || stems(k).some(x => T.has(x.w))) return true;
+  for (const t of T) if (stems(t).some(x => x.w === k)) return true;
+  const g = cardGloss(p, raw) || dictGloss(raw);
+  return !!g && (g.forms || []).concat([g.word]).some(f => T.has(norm(f)));
+}
 function isBasicWord(raw){ const k = norm(raw); return k.length < 2 || BASIC_WORDS.has(k) || stems(k).some(s => BASIC_WORDS.has(s.w)); }
 function glossAnywhere(word){
   for (const p of passages){ const g = findGloss(p, word); if (g) return g; }
@@ -2377,7 +2388,7 @@ function renderResult(r, state, code){
   const gl = r._gloss || [], seenTO = new Set(), toWords = [];
   (r.hints || []).forEach(x => {
     let g = null;
-    if (x.result === 'aiShown' && x.gloss) g = x.gloss;
+    if (x.result === 'aiShown' && x.gloss && x.gloss.pos !== 'name') g = x.gloss;
     else if (x.result === 'shown') g = gl.find(y => (y.forms || [y.word]).concat([y.word]).map(norm).includes(norm(x.word)));
     if (g && !seenTO.has(norm(g.word))){ seenTO.add(norm(g.word)); toWords.push(g); }
   });
@@ -2482,6 +2493,7 @@ function renderMyWords(){
   const seen = new Set(), items = [];
   (P.hints || []).forEach(h => {
     if (h.result !== 'shown' && h.result !== 'aiShown') return;
+    if (h.gloss && h.gloss.pos === 'name') return;
     const k = norm(h.word); if (seen.has(k)) return; seen.add(k);
     let en = h.gloss && h.gloss.en, w = (h.gloss && h.gloss.word) || h.word;
     if (!en){ const g = findGloss(P.p, h.word); if (g){ en = g.en; w = g.word; } }
@@ -2491,7 +2503,7 @@ function renderMyWords(){
   if (!items.length){ box.classList.remove('on'); return; }
   box.appendChild(el('span',{class:'mwh'}, '📒 My Words'));
   items.forEach(([w, en]) => box.appendChild(el('span',{class:'mwc'}, el('b',null, w), ': ' + en)));
-  box.classList.add('on');
+  box.classList.add('on'); box.scrollTop = box.scrollHeight;   // newest word in view, even after many lookups
 }
 function hideHint(){ $('hintpop').style.display = 'none'; }
 function openHint(wEl){
@@ -2503,7 +2515,7 @@ function openHint(wEl){
   const pop = $('hintpop'); pop.innerHTML = '';
   let rec = null;
   pop.appendChild(el('div',{class:'hw'}, raw, g && g.pos ? el('span',{class:'hpos'}, ' ' + g.pos) : null));
-  if (isBlocked(P.p, raw)){
+  if (isQuizWord(P.p, raw)){
     pop.appendChild(el('div',{class:'hnote'}, '🕵️ This is a quiz word! Read the sentences around it and figure it out like a detective.'));
     if (!P.hints.some(h => norm(h.word) === key && h.result === 'blocked')) rec = {word:key, result:'blocked'};
   } else if (g && (prev || P.timeoutsUsed < hintMax())){
@@ -2589,7 +2601,7 @@ function collectWords(){
       m.seen++; if (looked.has(k)) m.asked++; m.passages.add(a.title || a.passageId);
       if (a.date < m.first) m.first = a.date; if (a.date > m.last) m.last = a.date;
     });
-    (a.hints || []).filter(x => x.result === 'aiShown' && x.gloss).forEach(x => {
+    (a.hints || []).filter(x => x.result === 'aiShown' && x.gloss && x.gloss.pos !== 'name').forEach(x => {
       const k = norm(x.gloss.word || x.word);
       const m = map[k] || (map[k] = {word: x.gloss.word || x.word, gloss: x.gloss, seen:0, asked:0, passages:new Set(), first:a.date, last:a.date});
       m.seen++; m.asked++; m.passages.add(a.title || a.passageId);

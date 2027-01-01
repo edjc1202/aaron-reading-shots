@@ -699,9 +699,7 @@
  },
  {
   "word": "hoop",
-  "forms": [
-   "hoop"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A hoop is the round ring with a net that you throw the ball through in basketball.",
   "ko": "농구 골대: 농구에서 공을 던져 넣는 그물 달린 동그란 링이에요."
@@ -1529,8 +1527,8 @@
    "bark",
    "barking"
   ],
-  "pos": "verb",
-  "en": "To bark is to make the loud, short sound a dog makes.",
+  "pos": "",
+  "en": "Bark is the hard skin of a tree. To bark is to make the loud sound a dog makes.",
   "ko": "멍멍 짖다: 개가 크고 짧게 소리를 내는 거예요."
  },
  {
@@ -1736,9 +1734,7 @@
  },
  {
   "word": "bundle",
-  "forms": [
-   "bundle"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A bundle is a group of things tied or held together.",
   "ko": "묶음: 여러 개를 함께 묶어 놓은 것이에요."
@@ -1805,7 +1801,6 @@
  {
   "word": "sprint",
   "forms": [
-   "sprint",
    "sprinted"
   ],
   "pos": "verb",
@@ -2520,8 +2515,8 @@
    "flying",
    "flown"
   ],
-  "pos": "verb",
-  "en": "To fly means to move through the air.",
+  "pos": "",
+  "en": "To fly means to move through the air. A fly is also a small insect.",
   "ko": "날다: 공중으로 떠서 움직이는 거예요."
  },
  {
@@ -2641,7 +2636,6 @@
  {
   "word": "flip",
   "forms": [
-   "flip",
    "flipped"
   ],
   "pos": "verb",
@@ -2858,9 +2852,7 @@
  },
  {
   "word": "gather",
-  "forms": [
-   "gather"
-  ],
+  "forms": [],
   "pos": "verb",
   "en": "To gather means to collect things and bring them together.",
   "ko": "모으다: 여기저기 있는 것을 한데 거두는 거예요."
@@ -2989,8 +2981,8 @@
    "slipping",
    "slips"
   ],
-  "pos": "verb",
-  "en": "To slip means to put something somewhere quickly and quietly.",
+  "pos": "",
+  "en": "To slip means to slide and almost fall. To slip something somewhere means to put it there quietly.",
   "ko": "슬쩍 넣다: 아무도 모르게 살짝 집어넣는 거예요."
  },
  {
@@ -3100,7 +3092,6 @@
  {
   "word": "pound",
   "forms": [
-   "pound",
    "pounding"
   ],
   "pos": "verb",
@@ -3407,7 +3398,7 @@
    "conclusions"
   ],
   "pos": "noun",
-  "en": "A conclusion is what you decide after thinking. To jump to conclusions means to decide too fast.",
+  "en": "A conclusion is what you decide after thinking.",
   "ko": "결론: 생각한 끝에 내린 판단이에요."
  },
  {
@@ -3615,9 +3606,7 @@
  },
  {
   "word": "argue",
-  "forms": [
-   "argue"
-  ],
+  "forms": [],
   "pos": "verb",
   "en": "To argue means to say you do not agree, often in an angry way.",
   "ko": "따지다: 내 생각이 맞다고 화내며 말하는 거예요."
@@ -4413,8 +4402,8 @@
    "tipping",
    "tips"
   ],
-  "pos": "verb",
-  "en": "To tip over is to fall onto its side. A chair can tip over if you lean too far.",
+  "pos": "",
+  "en": "A tip is the end of something, or a helpful idea. To tip over is to fall onto its side.",
   "ko": "넘어지다: 한쪽으로 기울어져서 옆으로 쓰러지는 거예요."
  },
  {
@@ -5136,9 +5125,7 @@
  },
  {
   "word": "bean",
-  "forms": [
-   "bean"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A bean is a seed that grows in a pod. You can plant it or eat it.",
   "ko": "콩: 꼬투리 안에서 자라는 씨앗으로, 심거나 먹을 수 있어요."
@@ -5336,9 +5323,7 @@
  },
  {
   "word": "statue",
-  "forms": [
-   "statue"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A statue is a big shape of a person or animal made from stone or metal.",
   "ko": "동상: 돌이나 쇠로 사람이나 동물 모양을 크게 만든 거예요."
@@ -5607,8 +5592,8 @@
    "spots",
    "spotted"
   ],
-  "pos": "verb",
-  "en": "To spot means to see or notice something.",
+  "pos": "",
+  "en": "A spot is a small mark or a place. To spot means to see or notice something.",
   "ko": "발견하다: 무언가를 눈으로 찾아내는 거예요."
  },
  {
@@ -6343,8 +6328,8 @@
    "waved",
    "waves"
   ],
-  "pos": "noun",
-  "en": "A wave is moving water in the sea.",
+  "pos": "",
+  "en": "A wave is moving water in the sea. To wave means to move your hand to say hello or goodbye.",
   "ko": "파도: 바다에서 움직이는 물결이에요."
  },
  {
@@ -6472,12 +6457,11 @@
   "forms": [
    "point",
    "pointed",
-   "pointer",
    "pointing",
    "points"
   ],
-  "pos": "noun",
-  "en": "A point is one number of a score in a game.",
+  "pos": "",
+  "en": "A point is one number of a score in a game. A point is also a sharp end, or one idea that someone is explaining.",
   "ko": "점수, 점: 경기에서 얻는 점수예요."
  },
  {
@@ -6513,7 +6497,6 @@
  {
   "word": "layer",
   "forms": [
-   "lay",
    "layer",
    "lays",
    "layers"
@@ -6842,8 +6825,8 @@
    "crossing",
    "crossed"
   ],
-  "pos": "verb",
-  "en": "To cross is to go from one side to the other.",
+  "pos": "",
+  "en": "To cross is to go from one side to the other. A cross is also a shape like + or x.",
   "ko": "건너다: 한쪽에서 다른 쪽으로 가는 거예요."
  },
  {
@@ -6925,8 +6908,8 @@
    "resting",
    "rested"
   ],
-  "pos": "verb",
-  "en": "To rest is to lie or sit still on something.",
+  "pos": "",
+  "en": "To rest means to stop and relax. The rest means what is left.",
   "ko": "놓여 있다, 쉬다: 움직이지 않고 가만히 있는 거예요."
  },
  {
@@ -7108,8 +7091,8 @@
    "stepping",
    "steps"
   ],
-  "pos": "noun",
-  "en": "A step is one part of something that goes in order.",
+  "pos": "",
+  "en": "A step is one part of something that goes in order. A step is also one move of your foot.",
   "ko": "단계: 차례대로 하는 것 중 하나예요."
  },
  {
@@ -7202,8 +7185,8 @@
    "match",
    "matched"
   ],
-  "pos": "verb",
-  "en": "To match is to be the same or almost the same.",
+  "pos": "",
+  "en": "To match means to be the same. A match is also a game between two players or teams.",
   "ko": "일치하다: 서로 똑같거나 거의 같은 거예요."
  },
  {
@@ -7361,8 +7344,8 @@
    "planted",
    "plants"
   ],
-  "pos": "noun",
-  "en": "A plant is a living thing that grows in the ground.",
+  "pos": "",
+  "en": "A plant is a living thing that grows in the ground. A plant is also a big factory.",
   "ko": "식물: 땅에서 자라는 살아 있는 것이에요."
  },
  {
@@ -7484,8 +7467,8 @@
    "lined",
    "lines"
   ],
-  "pos": "noun",
-  "en": "A line of a train is the route it goes on.",
+  "pos": "",
+  "en": "A line is a long, thin mark. A line is also a row of people or things, or the route of a train.",
   "ko": "노선: 기차가 다니는 길이에요."
  },
  {
@@ -7561,8 +7544,8 @@
    "hardest",
    "hardly"
   ],
-  "pos": "adverb",
-  "en": "Hard means with lots of effort.",
+  "pos": "",
+  "en": "Hard means not soft. Hard also means not easy, or with lots of effort.",
   "ko": "열심히: 힘을 많이 들여서라는 뜻이에요."
  },
  {
@@ -7668,7 +7651,6 @@
  {
   "word": "deserve",
   "forms": [
-   "deserve",
    "deserved"
   ],
   "pos": "verb",
@@ -7679,7 +7661,6 @@
   "word": "farm",
   "forms": [
    "farm",
-   "farmer",
    "farming",
    "farms"
   ],
@@ -7703,8 +7684,8 @@
    "stick",
    "sticks"
   ],
-  "pos": "noun",
-  "en": "A stick is a thin piece of wood.",
+  "pos": "",
+  "en": "A stick is a thin piece of wood. To stick means to stay on something, like glue.",
   "ko": "막대기: 가느다란 나무 조각이에요."
  },
  {
@@ -7891,8 +7872,8 @@
    "stored",
    "stores"
   ],
-  "pos": "verb",
-  "en": "To store is to keep something to use later.",
+  "pos": "",
+  "en": "A store is a shop. To store means to keep something to use later.",
   "ko": "보관하다: 나중에 쓰려고 넣어 두는 거예요."
  },
  {
@@ -8108,9 +8089,7 @@
  },
  {
   "word": "palm",
-  "forms": [
-   "palm"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "Your palm is the inside of your hand.",
   "ko": "손바닥: 손의 안쪽 넓은 부분이에요."
@@ -8152,8 +8131,8 @@
    "landed",
    "lands"
   ],
-  "pos": "noun",
-  "en": "Land is the ground, not the sea.",
+  "pos": "",
+  "en": "Land is the ground, not the sea. To land means to come down to the ground.",
   "ko": "땅: 바다가 아닌 육지예요."
  },
  {
@@ -8184,8 +8163,8 @@
    "spring",
    "springs"
   ],
-  "pos": "noun",
-  "en": "Spring is the season when flowers start to grow.",
+  "pos": "",
+  "en": "Spring is the season when flowers start to grow. To spring means to jump up quickly.",
   "ko": "봄: 꽃이 피기 시작하는 계절이에요."
  },
  {
@@ -8378,8 +8357,8 @@
    "space",
    "spaces"
   ],
-  "pos": "noun",
-  "en": "A space is an empty spot.",
+  "pos": "",
+  "en": "A space is an empty spot. Space is also where the stars and planets are.",
   "ko": "빈자리: 비어 있는 곳이에요."
  },
  {
@@ -8431,8 +8410,8 @@
    "times",
    "timing"
   ],
-  "pos": "noun",
-  "en": "Times means how many more, like five times bigger.",
+  "pos": "",
+  "en": "Time is what clocks measure. Times also means how many more, like five times bigger.",
   "ko": "배: 몇 곱절인지 말하는 거예요."
  },
  {
@@ -8480,9 +8459,7 @@
  },
  {
   "word": "stem",
-  "forms": [
-   "stem"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A stem is the long thin part of a plant.",
   "ko": "줄기: 식물의 길고 가는 부분이에요."
@@ -8722,9 +8699,7 @@
  },
  {
   "word": "strip",
-  "forms": [
-   "strip"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A strip is a long, thin piece.",
   "ko": "가느다란 조각: 길고 얇은 조각이에요."
@@ -8756,8 +8731,8 @@
    "rock",
    "rocks"
   ],
-  "pos": "noun",
-  "en": "A rock is a hard piece of stone.",
+  "pos": "",
+  "en": "A rock is a hard piece of stone. To rock means to move gently from side to side.",
   "ko": "바위, 돌: 단단한 돌이에요."
  },
  {
@@ -8778,8 +8753,8 @@
    "falls",
    "fell"
   ],
-  "pos": "verb",
-  "en": "To fall is to come down.",
+  "pos": "",
+  "en": "To fall is to come down. Fall is also the season after summer.",
   "ko": "떨어지다: 위에서 아래로 내려오는 거예요."
  },
  {
@@ -8917,8 +8892,8 @@
    "present",
    "presents"
   ],
-  "pos": "noun",
-  "en": "A present is a gift.",
+  "pos": "",
+  "en": "A present is a gift. The present also means now.",
   "ko": "선물: 누군가에게 주는 선물이에요."
  },
  {
@@ -9008,8 +8983,8 @@
    "checked",
    "checking"
   ],
-  "pos": "verb",
-  "en": "To check is to look again to be sure.",
+  "pos": "",
+  "en": "To check is to look again to be sure. In chess, check means the king is in danger.",
   "ko": "확인하다: 맞는지 다시 살펴보는 거예요."
  },
  {
@@ -9048,8 +9023,8 @@
   "forms": [
    "pitch"
   ],
-  "pos": "verb",
-  "en": "To pitch a tent is to set it up.",
+  "pos": "",
+  "en": "To pitch a tent is to set it up. To pitch is also to throw a ball.",
   "ko": "치다, 세우다: 텐트를 세우는 거예요."
  },
  {
@@ -9067,12 +9042,11 @@
   "forms": [
    "work",
    "worked",
-   "worker",
    "working",
    "works"
   ],
-  "pos": "verb",
-  "en": "To work is to do a job, or to act in a certain way.",
+  "pos": "",
+  "en": "To work means to do a job. If a thing works, it does what it should.",
   "ko": "일하다, 작동하다: 일을 하거나 움직이는 거예요."
  },
  {
@@ -9182,8 +9156,8 @@
    "passes",
    "passing"
   ],
-  "pos": "verb",
-  "en": "To pass is to go by or get ahead of someone.",
+  "pos": "",
+  "en": "To pass is to go by someone. In sports, to pass is to throw the ball to a teammate.",
   "ko": "지나가다, 앞지르다: 옆을 지나가거나 앞서는 거예요."
  },
  {
@@ -9325,8 +9299,8 @@
    "heading",
    "heads"
   ],
-  "pos": "noun",
-  "en": "Your head is the top part of your body.",
+  "pos": "",
+  "en": "Your head is the top part of your body. The head of a group is its leader.",
   "ko": "머리: 몸의 맨 위쪽 부분이에요."
  },
  {
@@ -10142,8 +10116,8 @@
    "holding",
    "holds"
   ],
-  "pos": "verb",
-  "en": "To hold out is to reach out your hand.",
+  "pos": "",
+  "en": "To hold means to keep something in your hands or arms. To hold also means to have something inside.",
   "ko": "내밀다: 손을 앞으로 뻗는 거예요."
  },
  {
@@ -10323,8 +10297,8 @@
    "shot",
    "shots"
   ],
-  "pos": "noun",
-  "en": "A shot is a throw of the ball at the basket.",
+  "pos": "",
+  "en": "A shot is a throw of the ball at the basket. A shot is also a try at something, or a photo.",
   "ko": "슛: 골대를 향해 공을 던지는 거예요."
  },
  {
@@ -10536,8 +10510,8 @@
    "letter",
    "letters"
   ],
-  "pos": "noun",
-  "en": "A letter is one of the ABCs, like A or B.",
+  "pos": "",
+  "en": "A letter is one of the ABCs, like A or B. A letter is also a message that you write and send to someone.",
   "ko": "글자: A나 B 같은 글자예요."
  },
  {
@@ -10645,8 +10619,8 @@
    "saves",
    "saving"
   ],
-  "pos": "verb",
-  "en": "To save is to keep something from being lost or hurt.",
+  "pos": "",
+  "en": "To save is to keep something from being lost or hurt. To save money is to keep it for later.",
   "ko": "구하다: 망가지거나 사라지지 않게 지키는 거예요."
  },
  {
@@ -10734,8 +10708,8 @@
    "bank",
    "banks"
   ],
-  "pos": "noun",
-  "en": "A bank is a place that keeps money safe.",
+  "pos": "",
+  "en": "A bank is a place that keeps money safe. A bank is also the land at the side of a river.",
   "ko": "저금통, 은행: 돈을 안전하게 모아 두는 곳이에요."
  },
  {
@@ -10774,8 +10748,8 @@
    "set",
    "sets"
   ],
-  "pos": "verb",
-  "en": "To set out is to start a trip.",
+  "pos": "",
+  "en": "To set means to put something in a place. A set is also a group of things that go together.",
   "ko": "출발하다: 길을 떠나는 거예요."
  },
  {
@@ -10914,8 +10888,8 @@
    "signed",
    "signs"
   ],
-  "pos": "verb",
-  "en": "To sign is to write your name or mark at the end.",
+  "pos": "",
+  "en": "A sign is something that shows or tells you something. To sign is to write your name.",
   "ko": "서명하다: 끝에 이름이나 표시를 남기는 거예요."
  },
  {
@@ -10955,8 +10929,8 @@
    "turning",
    "turns"
   ],
-  "pos": "verb",
-  "en": "To turn is to change into something else.",
+  "pos": "",
+  "en": "To turn means to move around or change direction. To turn into something means to become it.",
   "ko": "변하다: 다른 것으로 바뀌는 거예요."
  },
  {
@@ -11114,8 +11088,8 @@
    "watching",
    "watches"
   ],
-  "pos": "verb",
-  "en": "To watch is to look at something for a while.",
+  "pos": "",
+  "en": "To watch is to look at something for a while. A watch is also a small clock that you wear.",
   "ko": "보다: 한동안 지켜보는 거예요."
  },
  {
@@ -11265,8 +11239,8 @@
   "forms": [
    "iron"
   ],
-  "pos": "noun",
-  "en": "A waffle iron is a kitchen tool for making waffles.",
+  "pos": "",
+  "en": "Iron is a strong, heavy metal. An iron is also a hot tool, like a waffle iron.",
   "ko": "와플 굽는 틀: 와플을 만드는 부엌 도구예요."
  },
  {
@@ -11276,8 +11250,8 @@
    "ordered",
    "orders"
   ],
-  "pos": "noun",
-  "en": "Order is when things are put in the right line.",
+  "pos": "",
+  "en": "Order is when things are in the right line. An order is also something you ask for, or something you are told to do.",
   "ko": "순서: 물건들을 차례대로 놓는 거예요."
  },
  {
@@ -11330,8 +11304,8 @@
    "raised",
    "raises"
   ],
-  "pos": "verb",
-  "en": "To raise a family is to take care of babies until they grow up.",
+  "pos": "",
+  "en": "To raise means to lift something up or to make it bigger. To raise a child means to take care of the child.",
   "ko": "기르다: 아기를 다 자랄 때까지 돌보는 거예요."
  },
  {
@@ -11937,15 +11911,13 @@
    "note",
    "notes"
   ],
-  "pos": "noun",
-  "en": "A note is a few words written down.",
+  "pos": "",
+  "en": "A note is a few words written down. A note is also one sound in music.",
   "ko": "메모: 짧게 적어 둔 글이에요."
  },
  {
   "word": "partner",
-  "forms": [
-   "partner"
-  ],
+  "forms": [],
   "pos": "noun",
   "en": "A partner is someone who does something with you.",
   "ko": "짝, 파트너: 함께 일하는 사람이에요."
@@ -11955,12 +11927,11 @@
   "forms": [
    "play",
    "played",
-   "player",
    "playing",
    "plays"
   ],
-  "pos": "verb",
-  "en": "To play is to take part in a game or sport.",
+  "pos": "",
+  "en": "To play is to have fun with a game or a sport. To play music is to make it with an instrument.",
   "ko": "경기하다: 놀이나 운동을 하는 거예요."
  },
  {
@@ -11970,8 +11941,8 @@
    "run",
    "runs"
   ],
-  "pos": "verb",
-  "en": "To run can mean to go along from one place to another.",
+  "pos": "",
+  "en": "To run means to move fast on your feet. A machine or a business can also run, which means it works.",
   "ko": "뻗어 있다: 길이 한 곳에서 다른 곳까지 이어지는 거예요."
  },
  {
@@ -12069,8 +12040,8 @@
    "opened",
    "opening"
   ],
-  "pos": "verb",
-  "en": "To open is to start for the first time.",
+  "pos": "",
+  "en": "To open means to make something not closed. A shop opens when it starts to let people in.",
   "ko": "열다, 시작하다: 처음 문을 열고 시작하는 거예요."
  },
  {
@@ -12115,11 +12086,10 @@
  {
   "word": "even",
   "forms": [
-   "even",
-   "evening"
+   "even"
   ],
-  "pos": "adverb",
-  "en": "Even shows something is a surprise.",
+  "pos": "",
+  "en": "Even shows that something is a surprise. Even also means flat or equal.",
   "ko": "심지어: 놀랍게도 그것까지라는 뜻이에요."
  },
  {
@@ -12138,8 +12108,8 @@
    "second",
    "seconds"
   ],
-  "pos": "adjective",
-  "en": "Second means number two.",
+  "pos": "",
+  "en": "Second means number two. A second is also a very short time. Sixty seconds make one minute.",
   "ko": "두 번째의: 첫 번째 다음이에요."
  },
  {
@@ -12173,8 +12143,8 @@
    "means",
    "meant"
   ],
-  "pos": "verb",
-  "en": "To mean is to tell what a word or sign is saying.",
+  "pos": "",
+  "en": "To mean is to tell what a word or a sign is saying. Mean also means not kind.",
   "ko": "뜻하다: 말이나 신호가 무엇을 말하는지예요."
  },
  {
@@ -12202,8 +12172,8 @@
    "blocks",
    "blocked"
   ],
-  "pos": "verb",
-  "en": "To block is to stop something from getting past.",
+  "pos": "",
+  "en": "To block is to stop something from getting past. A block is also a hard piece of wood or stone.",
   "ko": "막다: 지나가지 못하게 가로막는 거예요."
  },
  {
@@ -12539,8 +12509,8 @@
    "fan",
    "fans"
   ],
-  "pos": "noun",
-  "en": "A fan is a machine that blows air.",
+  "pos": "",
+  "en": "A fan is a person who loves a team or a star. A fan is also a machine that blows air.",
   "ko": "선풍기: 바람을 만드는 기계예요."
  },
  {
@@ -12649,8 +12619,8 @@
    "fit",
    "fits"
   ],
-  "pos": "verb",
-  "en": "To fit together is to match like puzzle pieces.",
+  "pos": "",
+  "en": "To fit means to be the right size or to go together well. Fit also means healthy and strong.",
   "ko": "맞다: 퍼즐 조각처럼 딱 맞는 거예요."
  },
  {
@@ -13072,8 +13042,8 @@
    "track",
    "tracks"
   ],
-  "pos": "noun",
-  "en": "To keep track is to remember and count things.",
+  "pos": "",
+  "en": "A track is a path for running or for trains. To keep track means to remember and count.",
   "ko": "기록, 추적: 잊지 않게 세고 기억하는 거예요."
  },
  {
@@ -13203,8 +13173,8 @@
   "forms": [
    "table"
   ],
-  "pos": "noun",
-  "en": "Table salt is the salt you put on food.",
+  "pos": "",
+  "en": "A table is a piece of furniture with a flat top. A table is also a chart with rows, like the periodic table.",
   "ko": "식탁의: 식탁에서 쓰는 거예요."
  },
  {
@@ -13518,8 +13488,8 @@
    "leads",
    "leading"
   ],
-  "pos": "verb",
-  "en": "To lead is to be in charge of a group.",
+  "pos": "",
+  "en": "To lead is to be in front or in charge. The lead is how far ahead a team is.",
   "ko": "이끌다: 무리의 앞에서 이끄는 거예요."
  },
  {
@@ -13959,8 +13929,8 @@
   "forms": [
    "club"
   ],
-  "pos": "noun",
-  "en": "A club is a group of people who play or do things together.",
+  "pos": "",
+  "en": "A club is a group of people who do things together. A club is also a stick for hitting a ball in golf.",
   "ko": "클럽: 함께 운동하거나 활동하는 사람들의 모임이에요."
  },
  {
@@ -14565,8 +14535,8 @@
   "forms": [
    "hit"
   ],
-  "pos": "verb",
-  "en": "To hit is to touch something hard.",
+  "pos": "",
+  "en": "To hit is to touch something hard. A hit is also something that is very popular.",
   "ko": "부딪히다: 세게 닿는 거예요."
  },
  {
@@ -15072,8 +15042,8 @@
   "forms": [
    "yet"
   ],
-  "pos": "conjunction",
-  "en": "Yet means but.",
+  "pos": "",
+  "en": "Yet means but. Not yet means not at this time.",
   "ko": "그런데도: 하지만이라는 뜻이에요."
  },
  {
@@ -15447,8 +15417,8 @@
   "forms": [
    "around"
   ],
-  "pos": "preposition",
-  "en": "Around means on every side of something.",
+  "pos": "",
+  "en": "Around means on every side of something. Around also means about, like around ten o'clock.",
   "ko": "주위에: 어떤 것을 빙 둘러싸는 거예요."
  },
  {
@@ -15591,8 +15561,8 @@
   "forms": [
    "still"
   ],
-  "pos": "adverb",
-  "en": "Still means even now.",
+  "pos": "",
+  "en": "Still means even now. Still also means not moving.",
   "ko": "아직도: 지금도 그렇다는 뜻이에요."
  },
  {
@@ -15646,8 +15616,8 @@
   "forms": [
    "right"
   ],
-  "pos": "adverb",
-  "en": "Right means just or exactly.",
+  "pos": "",
+  "en": "Right means correct. Right is also the side opposite to left. Right here means exactly here.",
   "ko": "바로: 딱 그때라는 뜻이에요."
  },
  {
@@ -17599,8 +17569,8 @@
    "court",
    "courts"
   ],
-  "pos": "noun",
-  "en": "A court is a flat area where you play games like basketball.",
+  "pos": "",
+  "en": "A court is a place to play games like basketball. A court is also the place where a king or an emperor lives and works.",
   "ko": "코트, 경기장"
  },
  {
@@ -18156,8 +18126,8 @@
   "forms": [
    "bases"
   ],
-  "pos": "noun",
-  "en": "A base is a substance that often feels slippery, like soap.",
+  "pos": "",
+  "en": "A base is the bottom part of something. In science, a base is a substance that feels slippery, like soap.",
   "ko": "염기"
  },
  {
@@ -22593,7 +22563,7 @@
    "upperest"
   ],
   "pos": "adjective",
-  "en": "Upper means higher. To have the upper hand means to be winning.",
+  "en": "Upper means higher or nearer the top.",
   "ko": "위쪽의"
  },
  {
@@ -28894,8 +28864,7 @@
  {
   "word": "indoor",
   "forms": [
-   "indoor",
-   "indoors"
+   "indoor"
   ],
   "pos": "adjective",
   "en": "If a game is indoor, it is played inside a building, not outside in the cold or snow.",
