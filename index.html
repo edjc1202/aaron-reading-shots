@@ -337,6 +337,8 @@ body.pt.col #xword{background:radial-gradient(120% 80% at 50% 0%,#274469 0%,#1d3
 .xwbk{background:linear-gradient(160deg,#4a96d8,#2f74b8);color:#fff;border-radius:.8em;padding:.5em .9em;font-weight:700;font-size:1.05em;box-shadow:inset 0 .15em .15em #ffffff50,0 .25em 0 #1f548a}
 .xwpts{background:linear-gradient(160deg,#2a9aa0,#1b7379);border-radius:.8em;padding:.3em .8em;text-align:center;font-weight:800;font-size:1.25em;color:#ffd24a;box-shadow:inset 0 .12em .12em #ffffff40,0 .22em 0 #124f54;white-space:nowrap}
 .xwpts small{display:block;font-size:.6em;font-weight:600;color:#e6f6f4}
+.xwpts.xwbump{animation:xwbump .9s ease}
+@keyframes xwbump{0%{transform:scale(1)}30%{transform:scale(1.35)}60%{transform:scale(.95)}100%{transform:scale(1)}}
 .xwdots{display:flex;gap:.25em;padding:.4em 1em .2em}.xwdots i{flex:1;height:.6em;border-radius:.4em;background:#2f4d78;box-shadow:inset 0 .1em .1em #ffffff25,0 .1em .15em #0005}.xwdots i.on{background:#f6922e}.xwdots i.sw{background:#5fc08f}
 #xwMain{flex:1;min-height:0;overflow-y:auto;overflow-x:hidden;padding:.4em 1em 1.2em}
 .xwplay{display:flex;flex-direction:column;align-items:center;gap:.7em}
@@ -1080,7 +1082,9 @@ let pracView = null;
 function pracSeasons(){ return [...new Set(passages.concat(drafts).filter(p => !isGame(p)).map(seasonOf))].sort((a,b)=>a-b); }
 function pracGo(p){ if (seasonLocked(seasonOf(p))){ lockMsg(); return; } startPlay(p); }
 function pool(){ const ps = (pracView && pracSeasons().includes(pracView)) ? pracView : practiceSeason(); return passages.concat(drafts).filter(p => !isGame(p) && seasonOf(p) === ps); }
-function needsProof(q){ return q.type !== 'main' && Array.isArray(q.evidence) && q.evidence.length > 0; }
+/* proof step only where ONE sentence can prove the answer: not for whole-paragraph or whole-text questions */
+const NO_PROOF_TYPES = {main:1, summary:1, role:1, view:1, change:1, proof:1};
+function needsProof(q){ return !NO_PROOF_TYPES[q.type] && !q.noProof && Array.isArray(q.evidence) && q.evidence.length > 0; }
 function maxPoints(q, L){ return (L || 1) + (needsProof(q) ? 1 : 0); }
 function shuffle(a){ a = a.slice(); for (let i=a.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [a[i],a[j]]=[a[j],a[i]]; } return a; }
 function todayKST(){ const d = new Date(Date.now() + 9*3600*1000); return d.toISOString().slice(0,10); }
@@ -3657,7 +3661,7 @@ function xwType(ch){
   const me = XW;
   if (free.every((z, n) => XW.typed[n] === cur.w[z.k])){
     const z = st[cur.w] || {}, clean = !z.h && !z.p; xwSet(id, cur.w, {s: new Date().toISOString()}); XW.typed = []; xwPlay();
-    toast(clean ? 'SWISH! +' + XW_WORD : 'Good! +' + XW_WORD, 1300);
+    toast(clean ? 'SWISH! +' + XW_WORD : 'Good! +' + XW_WORD, 1300); { const pe = document.querySelector('#xword .xwpts'); if (pe) pe.classList.add('xwbump'); }
     cur.cells.forEach(([x, y]) => { const e = document.querySelector('#xwGrid [data-k="' + x + ',' + y + '"]'); if (e) e.classList.add('xwpop'); });
     if (xwCount(id) === b.words.length) setTimeout(() => ceremony([el('div',{class:'cbig'},'🏀'), el('div',{class:'ctitle'},'BOARD COMPLETE!'), el('div',{class:'csub'},'Season ' + b.season + ' ' + (b.pool === 'game' ? 'Game' : 'Practice') + ' Board · ' + b.words.length + ' words · +' + xwPts(id) + ' career PTS'), el('div',{class:'cnext'}, 'Swishes with no help: ' + b.words.filter(w => { const v = xwWords(id)[w.w]; return !v.h && !v.p; }).length + ' of ' + b.words.length)]), 900);
     else setTimeout(() => { if (XW !== me || XW.sel !== cur.i || !$('xword').classList.contains('on')) return; const nx = xwNext(b, cm, xwWords(id), cur.i); if (nx){ XW.sel = nx.i; XW.typed = []; xwPlay(); } }, 1700);

@@ -2447,7 +2447,8 @@
      7,
      10
     ],
-    "explain": "The passage tells about safety, hunting, and learning. It does not say anything about warm water."
+    "explain": "The passage tells about safety, hunting, and learning. It does not say anything about warm water.",
+    "noProof": true
    },
    {
     "qid": "q4",
@@ -2463,7 +2464,8 @@
     "answer": 2,
     "evidence": [
      11,
-     12
+     12,
+     13
     ],
     "explain": "The whistle is almost like a name, so dolphins can know who is who in the group."
    },

@@ -1704,7 +1704,8 @@
      16,
      17
     ],
-    "explain": "Paragraph 3 describes the plan: bubbles every day and three floats each lesson. Skipping lessons was not part of it."
+    "explain": "Paragraph 3 describes the plan: bubbles every day and three floats each lesson. Skipping lessons was not part of it.",
+    "noProof": true
    },
    {
     "qid": "q4",
@@ -1902,7 +1903,8 @@
      4,
      7
     ],
-    "explain": "The Princess was small, with only 30 rooms. The tallest building was the Dusit Thani hotel, opened later in 1970."
+    "explain": "The Princess was small, with only 30 rooms. The tallest building was the Dusit Thani hotel, opened later in 1970.",
+    "noProof": true
    },
    {
     "qid": "q4",

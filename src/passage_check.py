@@ -21,6 +21,8 @@ for p in d:
         if len(c)!=4 or len({x.strip().lower() for x in c})!=4: no(p,q['qid'],'choices')
         if not q['evidence'] and q['type']!='main': no(p,q['qid'],'no evidence')
         if any(not 1<=e<=len(S) for e in q['evidence']): no(p,q['qid'],'evidence out of range'); continue
+        # proof step is played only for one-sentence-provable types; more than 4 accepted sentences means the question is not that kind
+        if q['type'] not in ('main','summary','role','view','change','proof') and not q.get('noProof') and len(q['evidence'])>4: no(p,q['qid'],'proof step with %d accepted sentences: narrow it or set noProof'%len(q['evidence']))
         for n in re.findall(r'[Pp]aragraph (\d)',q['explain']):
             if q['evidence'] and int(n) not in [pr[e-1] for e in q['evidence']]: no(p,q['qid'],'explain names paragraph '+n)
         v=re.search(r'"(.+)" in paragraph (\d)',q['prompt'])

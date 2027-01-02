@@ -2718,7 +2718,8 @@
      15,
      16
     ],
-    "explain": "The passage names flag football, squash, cricket, and lacrosse. Ice hockey is not mentioned."
+    "explain": "The passage names flag football, squash, cricket, and lacrosse. Ice hockey is not mentioned.",
+    "noProof": true
    },
    {
     "qid": "q4",
@@ -5119,7 +5120,8 @@
      10,
      11
     ],
-    "explain": "The clownfish chases away fish and helps keep the anemone clean. It is the anemone, not the clownfish, that stings."
+    "explain": "The clownfish chases away fish and helps keep the anemone clean. It is the anemone, not the clownfish, that stings.",
+    "noProof": true
    },
    {
     "qid": "q4",
